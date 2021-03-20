@@ -1,0 +1,10 @@
+## Customisations
+
+
+[Title](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Title)
+
+[Message Display](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Message-area)
+
+[Image/Icon](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Icon)
+
+[Buttons and Button Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Buttons-and-button-behaviour)
