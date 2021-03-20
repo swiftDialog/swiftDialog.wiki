@@ -1,4 +1,3 @@
-# Customising the Dialog Title
 
 use the `--title` command line option to specify what you would like in the Dialog title area.
 
