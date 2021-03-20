@@ -46,7 +46,7 @@ Dialog has several built in icons. Using one of these will override the `--icon`
 
 Dialog also features icon overlays. Overlays are displayed at half the normal resolution and shifted to the bottom right of the main icon display area. Using this option you can combine images to display
 
-Overlay icons take all the same image types and locations as the `--icon` parameter and can be combines with the built in icons.
+Overlay icons take all the same image types and locations as the `--icon` parameter and can be used in conjunction with either the `--icon` parameter or with one the built in icons.
 
 e.g. `--cautionicon --overlayicon /Applications/Safari.app`
 ![caution icon with safari Overlay Icon](https://user-images.githubusercontent.com/3598965/111854381-16b2e800-8973-11eb-9cf9-c2b1d8d8b6b7.png)
