@@ -52,7 +52,7 @@ example 1 `--icon caution --overlayicon /Applications/Safari.app`
 
 ![caution icon with safari Overlay Icon](https://user-images.githubusercontent.com/3598965/111854381-16b2e800-8973-11eb-9cf9-c2b1d8d8b6b7.png)
 
-example 2 '--icon /Applications/Google\ Chrome.app --overlayicon warning'
+example 2 `--icon /Applications/Google\ Chrome.app --overlayicon warning`
 
 ![Chrome Icon with warning overlay](https://user-images.githubusercontent.com/3598965/111888622-2e9d7100-8a32-11eb-9693-e53bb2f42692.png)
 
