@@ -42,3 +42,13 @@ The action can also be modified using the `--infobuttonaction` option, so in add
 At this stage actions are limited to opening a URL in the users default browser:
 
 e.g. `--infobuttonaction "https://github.com/"`
+
+## Return Codes
+
+The following return codes are sent after each action. These can be ignored or used in a calling script for further action
+
+| Button Name | Optional | Hotkey | Return Code |
+| ----------- | -------- | ------ | ----------- |
+| button1     | No       | Enter  | 0           |
+| button2     | Yes      | Esc    | 2           |
+| infobutton  | Yes      |        | 3           |
