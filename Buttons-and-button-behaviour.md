@@ -37,6 +37,10 @@ The info button exits the Dialog app with exit code `3`
 
 The label of the info button can be modified with an arbitrary amount of text using the `--infobuttontext` option. When using this option you do not need to invoke the `--infobutton` option. Display of the button is implied if you are modifying the text label.
 
+e.g. `--infobuttontext "Click here for more details"`
+
+![Info Button text click for more details](https://user-images.githubusercontent.com/3598965/111854992-5cbd7b00-8976-11eb-9f3b-4e93c76db6f3.png)
+
 The action can also be modified using the `--infobuttonaction` option, so in addition to simply exiting the Dialog app you can perform an action
 
 At this stage actions are limited to opening a URL in the users default browser:
