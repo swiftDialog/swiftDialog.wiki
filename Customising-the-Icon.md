@@ -1,0 +1,52 @@
+Use the `--icon` command line option to specify what icon or image you would like in the Icon title area.
+
+e.g. `--icon /path/to/some/image.png`
+
+## Basic Use
+Dialog accepts images in `png` and `jpg` formats and displays the specified image in the icon display area.
+
+![Dialog showing image display area](https://user-images.githubusercontent.com/3598965/111853717-4e6c6080-8970-11eb-94cf-d1ca3b2805b4.png)
+
+Images will be resized to fit the image display area which is 170pt wide by 260pt high. 
+
+`png` is preferred however if `jpg` is specified the images will be presented with slightly rounded corners for a less harsh look.
+
+![Dialog showing image display area with rounded corners](https://user-images.githubusercontent.com/3598965/111853793-912e3880-8970-11eb-852f-3d5f7e5d2119.png)
+
+## Slightly more advanced use
+Dialog will accept an Application path and will use the applications icon as the image.
+
+e.g. `--icon /Applications/Safari.app`
+![Dialog showing image display area using Application icon](https://user-images.githubusercontent.com/3598965/111853901-e36f5980-8970-11eb-80e2-c3fca298627d.png)
+
+Dialog will also accept a URL to an image resource.
+
+e.g. `--icon "--icon "https://user-images.githubusercontent.com/3598965/111854068-84f6ab00-8971-11eb-935b-487f1a15b91f.png"`
+![Dialog displaying image from URL resource](https://user-images.githubusercontent.com/3598965/111854089-a5bf0080-8971-11eb-95fe-a720206bb10a.png)
+
+## Built in icons
+
+Dialog has several built in icons. Using one of these will override the `--icon` option
+
+`--infoicon`
+
+![Info Icon](https://user-images.githubusercontent.com/3598965/111854259-5e853f80-8972-11eb-9476-e2c5ceed3da9.png)
+
+`--cautionicon`
+
+![Caution Icon](https://user-images.githubusercontent.com/3598965/111854239-46adbb80-8972-11eb-9708-e864a71e3e0a.png)
+
+`--warningicon`
+
+![Warning Icon](https://user-images.githubusercontent.com/3598965/111854248-52997d80-8972-11eb-9f11-52a0b8a8d650.png)
+
+# Icon Overlays
+
+`--overlayicon`
+
+Dialog also features icon overlays. Overlays are displayed at half the normal resolution and shifted to the bottom right of the main icon display area. Using this option you can combine images to display
+
+Overlay icons take all the same image types and locations as the `--icon` parameter and can be combines with the built in icons.
+
+e.g. `--cautionicon --overlayicon /Applications/Safari.app`
+![caution icon with safari Overlay Icon](https://user-images.githubusercontent.com/3598965/111854381-16b2e800-8973-11eb-9cf9-c2b1d8d8b6b7.png)
