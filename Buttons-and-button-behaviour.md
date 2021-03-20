@@ -1,0 +1,44 @@
+Dialog can display up to three buttons.
+
+The buttons are displayed in the lower portion of the Dialog window
+
+![Dialog Button Area](https://user-images.githubusercontent.com/3598965/111854511-b4a6b280-8973-11eb-943d-e9843a6dc0fa.png)
+
+## Button 1 - The Default Button
+By default there is a single button displayed with the label "**OK**". The default button is always present, is mapped to the **_Enter_** key and exits the Dialog app with exit code `0`
+
+The label of the default button can be modified with an arbitrary amount of text using the `--button1text` option
+
+e.g. `--button1text "Enter to Continue"`
+
+![Button 1 text](https://user-images.githubusercontent.com/3598965/111854635-4f9f8c80-8974-11eb-9f3c-ddbc62880209.png)
+
+The action can also be modified using the `--button1action` option, so in addition to simply exiting the Dialog app you can perform an action
+
+At this stage actions are limited to opening a URL in the users default browser:
+
+e.g. `--button1action "https://github.com/"`
+
+## Button 2 - The Cancel Button
+The second button is hidden by default. It can be invoked using the `--button2` option which will display the button with the default label of **Cancel**" 
+The second button is mapped to the **_Esc_** key and exits the Dialog app with exit code `2`
+
+The label of the second button can be modified with an arbitrary amount of text using the `--button2text` option. When using this option you do not need to invoke the `--button2` option. Display of the button is implied if you are modifying the text label.
+
+e.g. `--button2text "I Don't Care"`
+
+![Button 2 I dont care](https://user-images.githubusercontent.com/3598965/111854834-7a3e1500-8975-11eb-8b00-e77756c9a917.png)
+
+Button 2 has no other actions implemented
+
+## The More Information Button
+The more info button is hidden by default. It can be invoked using the `--infobutton` option which will display the button with the default label of **More Information**" 
+The info button exits the Dialog app with exit code `3`
+
+The label of the info button can be modified with an arbitrary amount of text using the `--infobuttontext` option. When using this option you do not need to invoke the `--infobutton` option. Display of the button is implied if you are modifying the text label.
+
+The action can also be modified using the `--infobuttonaction` option, so in addition to simply exiting the Dialog app you can perform an action
+
+At this stage actions are limited to opening a URL in the users default browser:
+
+e.g. `--infobuttonaction "https://github.com/"`
