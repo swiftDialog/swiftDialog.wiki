@@ -11,7 +11,7 @@ There are a number of options available that can be used to customise what you w
 ### macOS
 Dialog is a universal binary app written using SwiftUI
 
-**It only supports macOS 11 and newer**
+  **It only supports macOS 11 and newer**
 
 ### Read more about:
 
