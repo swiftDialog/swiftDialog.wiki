@@ -26,17 +26,17 @@ e.g. `--icon "--icon "https://user-images.githubusercontent.com/3598965/11185406
 
 ## Built in icons
 
-Dialog has several built in icons. Using one of these will override the `--icon` option
+Dialog has several built in icons that can be used with the `--icon` option
 
-`--infoicon`
+`--icon info`
 
 ![Info Icon](https://user-images.githubusercontent.com/3598965/111854259-5e853f80-8972-11eb-9476-e2c5ceed3da9.png)
 
-`--cautionicon`
+`--icon caution`
 
 ![Caution Icon](https://user-images.githubusercontent.com/3598965/111854239-46adbb80-8972-11eb-9708-e864a71e3e0a.png)
 
-`--warningicon`
+`--icon warning`
 
 ![Warning Icon](https://user-images.githubusercontent.com/3598965/111854248-52997d80-8972-11eb-9f11-52a0b8a8d650.png)
 
@@ -46,7 +46,13 @@ Dialog has several built in icons. Using one of these will override the `--icon`
 
 Dialog also features icon overlays. Overlays are displayed at half the normal resolution and shifted to the bottom right of the main icon display area. Using this option you can combine images to display
 
-Overlay icons take all the same image types and locations as the `--icon` parameter and can be used in conjunction with either the `--icon` parameter or with one the built in icons.
+Overlay icons take all the same image types and locations as the `--icon` parameter including built-ins.
 
-e.g. `--cautionicon --overlayicon /Applications/Safari.app`
+example 1 `--icon caution --overlayicon /Applications/Safari.app`
+
 ![caution icon with safari Overlay Icon](https://user-images.githubusercontent.com/3598965/111854381-16b2e800-8973-11eb-9cf9-c2b1d8d8b6b7.png)
+
+example 2 '--icon /Applications/Google\ Chrome.app --overlayicon warning'
+
+![Chrome Icon with warning overlay](https://user-images.githubusercontent.com/3598965/111888622-2e9d7100-8a32-11eb-9693-e53bb2f42692.png)
+
