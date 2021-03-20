@@ -1,4 +1,4 @@
-Use the --message command line option to specify what you would like in the Dialog title area.
+Use the `--message` command line option to specify what you would like in the Dialog title area.
 
 e.g. `--message "This is the detail of an Important Message that you should read"`
 
