@@ -1,6 +1,8 @@
 # Getting Started with Dialog
 
-Dialog is fairly simple in its purpose and behaviour. It's job is to display a dialog to present information to a user and report the action the user took. 
+Dialog is fairly simple in its purpose and behaviour.
+
+Its job is to be called from a script to display a dialog to present information to a user and report the action the user took which can be later used for more script processing or simply used to display some piece of information.
 
 There are a number of options available that can be used to customise what you want to show.
 
