@@ -10,3 +10,13 @@ There are a number of options available that can be used to customise what you w
 Dialog is a universal binary app written using SwiftUI
 
 It only supports macOS 11
+
+Read more about:
+
+[Customising Dialog's Title](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Title)
+
+[Customising Dialog's Message Display](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Message-area)
+
+[Customising the image displayed in Dialog's Icon area](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Icon)
+
+[Customising the Buttons and Button Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Buttons-and-button-behaviour)
