@@ -11,5 +11,5 @@
 
 ## Operation
 
-[Command Line Options]https://github.com/bartreardon/Dialog-public/wiki/Command-Line-Options)
+[Command Line Options](https://github.com/bartreardon/Dialog-public/wiki/Command-Line-Options)
 
