@@ -8,3 +8,8 @@
 [Image/Icon](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Icon)
 
 [Buttons and Button Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Buttons-and-button-behaviour)
+
+## Operation
+
+[Command Line Options]https://github.com/bartreardon/Dialog-public/wiki/Command-Line-Options)
+
