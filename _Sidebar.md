@@ -9,7 +9,7 @@
 
 [Buttons and Button Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Buttons-and-button-behaviour)
 
-[Window Position and Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Window-Behaviour)
+[Window Size and Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Window-Size-and-Behaviour)
 
 ## Operation
 
