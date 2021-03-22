@@ -59,6 +59,10 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
                         Accepts URL
                         Default action if not specified is no action
 
+    --moveable          Let window me moved around the screen. Default is not moveable
+
+    --ontop             Make the window appear above all other windows even when not active
+
     --version           Prints the app version
     --help              Prints this text
 
