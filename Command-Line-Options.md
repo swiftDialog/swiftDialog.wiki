@@ -63,7 +63,12 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
 
     --ontop             Make the window appear above all other windows even when not active
 
+    --big               Makes the dialog 125% bigger than normal. More room for message text
+
+    --small             Makes the dialog 75% smaller. Less room for message text.
+
     --version           Prints the app version
+
     --help              Prints this text
 
     --showlicense       Display the Software License Agreement for Dialog
