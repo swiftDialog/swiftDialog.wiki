@@ -13,3 +13,21 @@ Use this option to force the dialog window to be always on top.
 `--moveable`
 
 Use this option to allow the window to be dragged around the screen.
+
+## Window Size
+
+You can change the size to be larger or smaller than the default depending if you have more or less to say in your message or want to display different sizes on different sized displays.
+Images are scaled accordingly. 
+Text font size remains the same.
+
+`--big`
+
+This makes the window appear ~25% bigger than normal increasing the appearance of the icon display area or
+
+![Dialog Window Big](https://user-images.githubusercontent.com/3598965/111984387-6bb35180-8b5f-11eb-944b-33e102f62b30.png)
+
+`--small`
+
+This makes the window appear ~25% smaller than normal
+
+![Dialog Window Small](https://user-images.githubusercontent.com/3598965/111984794-f3995b80-8b5f-11eb-9858-854c838483af.png)
