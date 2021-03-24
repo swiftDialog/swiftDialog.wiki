@@ -1,74 +1,93 @@
 Dialog is pretty boring by itself. Use the following commandline options to spruce it up a bit.
 
-    --title             Set the Dialog title
-                        Text over 40 characters gets truncated
+    -t, --title <text>
+                Set the Dialog title
+                Text over 40 characters gets truncated
+                Default Title is "An Important Message"
     
-    --message           Set the dialog message
-                        Message length is up to approximately 80 words
+    -m, --message <text>
+                Set the dialog message
+                Message length is up to approximately 80 words
     
-    --icon              Set the icon to display
-                        Acceptable Values:
-                        file path to png or jpg           -  "/file/path/image.[png|jpg]"
-                        file path to Application          -  "/Applications/Chess.app"
-                        URL of file resource              -  "https://someurl/file.[png|jpg]"
-                        builtin                           -  info | caution | warning
-                        if not specified, default icon will be used
-                        Images from either file or URL are displayed as roundrect if no transparancy
+    -i, --icon <file> | <url>
+                Set the icon to display
+                Acceptable Values:
+                file path to png or jpg           -  "/file/path/image.[png|jpg]"
+                file path to Application          -  "/Applications/Chess.app"
+                URL of file resource              -  "https://someurl/file.[png|jpg]"
+                builtin                           -  info | caution | warning
 
-    --overlayicon       Set an image to display as an overlay to --icon
-                        image is displayed at 1/2 resolution to the main image and positioned to the bottom right
-                        Acceptable Values:
-                        file path to png or jpg           -  "/file/path/image.[png|jpg]"
-                        file path to Application          -  "/Applications/Chess.app"
-                        URL of file resource              -  "https://someurl/file.[png|jpg]"
-                        builtin                           -  info | caution | warning
-                        
-    --infoicon          (Deprecated - use "--icon info" instead) Built in. Displays person with questionmark as the icon
+                if not specified, default icon will be used
+                Images from either file or URL are displayed as roundrect if no transparancy
 
-    --cautionicon       (Deprecated - use "--icon caution" instead) Built in. Displays yellow triangle with exclamation point
+    -y, --overlayicon <file> | <url>
+                Set an image to display as an overlay to --icon
+                image is displayed at 1/2 resolution to the main image and positioned to the bottom right
+                Acceptable Values:
+                file path to png or jpg           -  "/file/path/image.[png|jpg]"
+                file path to Application          -  "/Applications/Chess.app"
+                URL of file resource              -  "https://someurl/file.[png|jpg]"
+                builtin                           -  info | caution | warning
+    
+    -h, --hideicon
+                Hides the icon from view
+                Doing so increases the space available for message text to approximately 100 words
 
-    --warningicon       (Deprecated - use "--icon warning" instead) Built in. Displays red octagon with exclamation point
-            
-    --hideicon          hides the icon from view
-                        Doing so increases the space available for message text to approximately 100 words
+    --button1text <text>
+                Set the label for Button1
+                Default label is "    OK    "
+                Bound to <Enter> key
 
-    --button1text       Set the label for Button1
-                        Default label is "OK"
-                        Bound to <Enter> key
+    --button1action <url>
+                Set the action to take.
+                Accepts URL
+                Default action if not specified is no action
+                Return code when actioned is 0
 
-    --button1action     Set the action to take.
-                        Accepts URL
-                        Default action if not specified is no action
-                        Return code when actioned is 0
-
-    --button2           Displays button2 with default label of "Cancel"
+    -2, --button2
+                Displays button2 with default label of "Cancel"
         OR
-    --button2text       Set the label for Button1
-                        Bound to <ESC> key
 
-    --button2action     Return code when actioned is 2
-                        -- Setting Custom Actions For Button 2 Is Not Implemented at this time --
+    --button2text <text>
+                Set the label for Button1
+                Bound to <ESC> key
 
-    --infobutton        Displays button2 with default label of "More Information"
+    --button2action <url>
+                Return code when actioned is 2
+                -- Setting Custon Actions For Button 2 Is Not Implemented at this time --
+
+    -3, --infobutton
+                Displays info button with default label of "More Information"
+        
         OR
-    --infobuttontext    Set the label for Information Button
-                        If not specified, Info button will not be displayed
-                        Return code when actioned is 3
 
-    --infobuttonaction  Set the action to take.
-                        Accepts URL
-                        Default action if not specified is no action
+    --infobuttontext <text>
+                Set the label for Information Button
+                If not specified, Info button will not be displayed
+                Return code when actioned is 3
 
-    --moveable          Let window me moved around the screen. Default is not moveable
+    --infobuttonaction  <url>
+                Set the action to take.
+                Accepts URL
+                Default action if not specified is no action
 
-    --ontop             Make the window appear above all other windows even when not active
+    -o, --moveable
+                Let window me moved around the screen. Default is not moveable
 
-    --big               Makes the dialog 25% bigger than normal. More room for message text
+    -p, --ontop
+                Make the window appear above all other windows even when not active
 
-    --small             Makes the dialog 25% smaller. Less room for message text.
+    -b, --big
+                Makes the dialog 25% bigger than normal. More room for message text
 
-    --version           Prints the app version
+    -s, --small
+                Makes the dialog 25% smaller. Less room for message text.
 
-    --help              Prints this text
+    -v, --version
+                Prints the app version
 
-    --showlicense       Display the Software License Agreement for Dialog
+    -l, --showlicense
+                Display the Software License Agreement for Dialog
+
+    --help
+                Prints this text
