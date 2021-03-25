@@ -1,6 +1,10 @@
-Use the `--icon` command line option to specify what icon or image you would like in the Icon title area.
+Use the `-i` or `--icon` command line option to specify what icon or image you would like in the Icon title area.
 
-e.g. `--icon /path/to/some/image.png`
+Example:
+
+`--icon /path/to/some/image.png`
+
+`-i /path/to/some/image.png`
 
 ## Basic Use
 Dialog accepts images in `png` and `jpg` formats and displays the specified image in the icon display area.
@@ -21,7 +25,7 @@ e.g. `--icon /Applications/Safari.app`
 
 Dialog will also accept a URL to an image resource.
 
-e.g. `--icon "--icon "https://user-images.githubusercontent.com/3598965/111854068-84f6ab00-8971-11eb-935b-487f1a15b91f.png"`
+e.g. `--icon "https://user-images.githubusercontent.com/3598965/111854068-84f6ab00-8971-11eb-935b-487f1a15b91f.png"`
 ![Dialog displaying image from URL resource](https://user-images.githubusercontent.com/3598965/111854089-a5bf0080-8971-11eb-95fe-a720206bb10a.png)
 
 ## Built in icons
@@ -42,17 +46,25 @@ Dialog has several built in icons that can be used with the `--icon` option
 
 # Icon Overlays
 
-`--overlayicon`
+Use the `-y` or `--overlayicon ` command line option to specify what icon or image you would like as an overlay to the main icon.
 
-Dialog also features icon overlays. Overlays are displayed at half the normal resolution and shifted to the bottom right of the main icon display area. Using this option you can combine images to display
+Overlays are displayed at half the normal resolution and shifted to the bottom right of the main icon display area. Using this option you can combine images to display
 
 Overlay icons take all the same image types and locations as the `--icon` parameter including built-ins.
 
-example 1 `--icon caution --overlayicon /Applications/Safari.app`
+Example:
+
+`--icon caution --overlayicon /Applications/Safari.app`
+
+`-i caution -y /Applications/Safari.app`
 
 ![caution icon with safari Overlay Icon](https://user-images.githubusercontent.com/3598965/111854381-16b2e800-8973-11eb-9cf9-c2b1d8d8b6b7.png)
 
-example 2 `--icon /Applications/Google\ Chrome.app --overlayicon warning`
+Example 2:
+
+`--icon /Applications/Google\ Chrome.app --overlayicon warning`
+
+`-i /Applications/Google\ Chrome.app -y warning`
 
 ![Chrome Icon with warning overlay](https://user-images.githubusercontent.com/3598965/111888622-2e9d7100-8a32-11eb-9693-e53bb2f42692.png)
 
