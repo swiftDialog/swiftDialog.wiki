@@ -1,7 +1,11 @@
 
-use the `--title` command line option to specify what you would like in the Dialog title area.
+use the `-t` or `--title` command line option to specify what you would like in the Dialog title area.
 
-e.g. `--title "This is an Important Message"`
+Example:
+
+`--title "This is an Important Message"`
+
+`-t "This is an Important Message"`
 
 The title area is a fixed width bold area at the top of the Dialog window and can accept up to 40 characters of text including spaces. Text longer than 40 characters will be truncated
 
