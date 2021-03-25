@@ -4,13 +4,13 @@ Either option can be used independently of the other.
 
 ## Window Visibility
 
-`--ontop`
+`-p` or `--ontop`
 
 Use this option to force the dialog window to be always on top. 
 
 ## Window position
 
-`--moveable`
+`-o` or `--moveable`
 
 Use this option to allow the window to be dragged around the screen.
 
@@ -20,13 +20,13 @@ You can change the size to be larger or smaller than the default depending if yo
 Images are scaled accordingly. 
 Text font size remains the same.
 
-`--big`
+`-b` or `--big`
 
 This makes the window appear ~25% bigger than normal increasing the appearance of the icon display area or
 
 ![Dialog Window Big](https://user-images.githubusercontent.com/3598965/111984387-6bb35180-8b5f-11eb-944b-33e102f62b30.png)
 
-`--small`
+`-s` or `--small`
 
 This makes the window appear ~25% smaller than normal
 
