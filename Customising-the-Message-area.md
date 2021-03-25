@@ -1,6 +1,10 @@
-Use the `--message` command line option to specify what you would like in the Dialog title area.
+Use the `-m` or `--message` command line option to specify what you would like in the Dialog title area.
 
-e.g. `--message "This is the detail of an Important Message that you should read"`
+Example:
+
+`--message "This is the detail of an Important Message that you should read"`
+
+`-m "This is the detail of an Important Message that you should read"`
 
 The message area can take up either 2/3 of the width of the Dialog window or the full width if the icon area is not being shown
 
