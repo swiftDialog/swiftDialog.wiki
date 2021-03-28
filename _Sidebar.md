@@ -7,6 +7,8 @@
 
 [Image/Icon](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Icon)
 
+[Displaying Banner Images](https://github.com/bartreardon/Dialog-public/wiki/Displaying-Banner-Images)
+
 [Buttons and Button Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Buttons-and-button-behaviour)
 
 [Window Size and Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Window-Size-and-Behaviour)
