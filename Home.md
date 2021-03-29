@@ -9,9 +9,7 @@ There are a number of options available that can be used to customise what you w
 ## Requirements:
 
 ### macOS
-Dialog is a universal binary app written using SwiftUI
-
-  **It only supports macOS 11 and newer**
+Dialog is a universal binary app written using SwiftUI as such **it only supports macOS 11 and newer** at this point in time. There are curently no plans to port to earlier releases of macOS (onward and upward as they say).
 
 ### Read more about:
 
@@ -28,6 +26,15 @@ Dialog is a universal binary app written using SwiftUI
 
 # Support
 
+Dialog was started in part as a learning exercise in how to write applications using SwiftUI and partly to satisfy a need for a way to communicate information to mac users in a style that I liked.
+
 Support can be offered by [creating an issue](https://github.com/bartreardon/Dialog-public/issues). Feature requests are also welcome.
 
-You can reach the author over at the [Macadmins slack](https://www.macadmins.org/slack) (username @bartreardon - usually hanging out in #anzmac) however please limit any support queries or general questions to github, at the very least so your problem can be tracked and addressed. Thank you :)
+## Features that will _not_ be added or have no plans to add
+
+* Notifications - You should look to either [Yo](https://github.com/sheagcraig/yo) or [Notifier](https://github.com/dataJAR/Notifier), both excellent notification apps.
+* Any progress or onboarding type screens or data input.  
+
+# Contact
+
+You can reach the author over at the [Macadmins slack](https://www.macadmins.org/slack) (username @bartreardon - usually hanging out in #anzmac) however please limit any support queries or general questions to github, at the very least so your problem can be tracked and addressed. Thank you 😃
