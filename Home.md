@@ -21,4 +21,6 @@ Dialog is a universal binary app written using SwiftUI
 
 [Customising the image displayed in Dialog's Icon area](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Icon)
 
+[Adding a Banner Image](https://github.com/bartreardon/Dialog-public/wiki/Displaying-Banner-Images)
+
 [Customising the Buttons and Button Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Buttons-and-button-behaviour)
