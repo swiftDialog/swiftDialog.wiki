@@ -24,3 +24,10 @@ Dialog is a universal binary app written using SwiftUI
 [Adding a Banner Image](https://github.com/bartreardon/Dialog-public/wiki/Displaying-Banner-Images)
 
 [Customising the Buttons and Button Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Buttons-and-button-behaviour)
+
+
+# Support
+
+Support can be offered by [creating an issue](https://github.com/bartreardon/Dialog-public/issues). Feature requests are also welcome.
+
+You can reach the author over at the [Macadmins slack](https://www.macadmins.org/slack) (username @bartreardon - usually hanging out in #anzmac) however please limit any support queries or general questions to github, at the very least so your problem can be tracked and addressed. Thank you :)
