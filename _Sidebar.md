@@ -13,6 +13,8 @@
 
 [Window Size and Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Window-Size-and-Behaviour)
 
+[Full Screen](https://github.com/bartreardon/Dialog-public/wiki/Full-Screen)
+
 ## Operation
 
 [Command Line Options](https://github.com/bartreardon/Dialog-public/wiki/Command-Line-Options)
