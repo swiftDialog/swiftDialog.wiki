@@ -44,6 +44,12 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
                 Default action if not specified is no action
                 Return code when actioned is 0
 
+    --button1shellaction <command>
+                << EXPERIMENTAL >>
+                Runs the specified shell command using zsh
+                Command input and output is not sanitised or checked.
+                If your command fails, Dialog still exits 0
+
     -2, --button2
                 Displays button2 with default label of "Cancel"
         OR
