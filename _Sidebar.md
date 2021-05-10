@@ -19,3 +19,5 @@
 
 [Command Line Options](https://github.com/bartreardon/Dialog-public/wiki/Command-Line-Options)
 
+[Experimental - Run a Shell Command](https://github.com/bartreardon/Dialog-public/wiki/Experimental---Run-a-shell-command)
+
