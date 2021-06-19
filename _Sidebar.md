@@ -11,6 +11,8 @@
 
 [Buttons and Button Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Buttons-and-button-behaviour)
 
+[Provide list of selectable items](https://github.com/bartreardon/Dialog-public/wiki/Selectable-Lists)
+
 [Window Size and Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Window-Size-and-Behaviour)
 
 [Full Screen](https://github.com/bartreardon/Dialog-public/wiki/Full-Screen)
