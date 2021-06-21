@@ -1,5 +1,8 @@
 Dialog is pretty boring by itself. Use the following commandline options to spruce it up a bit.
 
+    Dialog version 1.3.0 ©2021 Bart Reardon
+
+    OPTIONS:
     -t, --title <text>
                 Set the Dialog title
                 Text over 40 characters gets truncated
@@ -20,6 +23,10 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
                 if not specified, default icon will be used
                 Images from either file or URL are displayed as roundrect if no transparancy
 
+    -f, --fullscreen
+                Uses full screen view.
+                In this view, only banner, title, icon and message are visible.
+
     -y, --overlayicon <file> | <url>
                 Set an image to display as an overlay to --icon
                 image is displayed at 1/2 resolution to the main image and positioned to the bottom right
@@ -32,6 +39,13 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
     -h, --hideicon
                 Hides the icon from view
                 Doing so increases the space available for message text to approximately 100 words
+
+    -n, --bannerimage <file> | <url>
+                Shows a banner image at the top of the dialog
+                Banners images fill the entire top width of the window and are resized to fill, positioned from
+                the top left corner of the image.
+                Specifying this option will imply --hideicon
+                Recommended Banner Image size is 850x150.
 
     --button1text <text>
                 Set the label for Button1
@@ -76,6 +90,27 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
                 Set the action to take.
                 Accepts URL
                 Default action if not specified is no action
+
+    --selecttitle <text>
+                Title for dropdown selection
+
+    --selectvalues <text><csv>
+                List of values to be displayed in the dropdown, specivied in CSV format
+                e.g. "Option 1,Option 2,Option 3"
+
+    --selectdefault <text>
+                Default option to be selected (must match one of the items in the list)
+
+                If specified, the selected option will be sent to stdout in two forms:
+                  SelectedOption - Outputs the text of the option seelcted
+                  SelectedIndex  - Outputs the index of the option selected, starting at 0
+
+                  example output b:
+                    SelectedOption: Option 1
+                    SelectedIndex: 0
+
+                Output of select items is only shown if Dialog's exit code is 0
+
 
     -o, --moveable
                 Let window me moved around the screen. Default is not moveable
