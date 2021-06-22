@@ -12,14 +12,14 @@ Dialog is currently offered in two variants. A `Dialog.app` bindle and a cli `di
 **At some point in the future, the `.app` bindle will probably go away. The command line utility app was introduced with v1.3.0`.**
 
 ### .APP
-The pkg installer from the [releases](https://github.com/bartreardon/Dialog-public/releases) page will install Dialog to `/Applications/Utilities/Dialog.app`.
+The Dialog.pkg installer from the [releases](https://github.com/bartreardon/Dialog-public/releases) page will install Dialog to `/Applications/Utilities/Dialog.app`.
 
 To call Dialog from your script, you will need to call the full path:
 
 `$ /Applications/Utilities/Dialog.app/Contents/MacOS/Dialog --title ...`
 
 ### CLI
-The pkg installer from the [releases](https://github.com/bartreardon/Dialog-public/releases) page will install Dialog to `/usr/local/bin/dialog` which should also be in the default `$PATH` on macOS
+The dialog_cli.pkg installer from the [releases](https://github.com/bartreardon/Dialog-public/releases) page will install Dialog to `/usr/local/bin/dialog` which should also be in the default `$PATH` on macOS
 
 To call dialog from your script, you can use the full path or rely on ~$PATH`
 
