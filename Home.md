@@ -7,7 +7,7 @@ Its job is to be called from a script to display a dialog to present information
 There are a number of options available that can be used to customise what you want to show.
 
 ## Running Dilog
-Dialog is currently offered in two variants. A `Dialog.app` bindle and a cli `dialog`. In both cases, all interaction in calling dialog is done via the CLI. Both variants otherwise operate exactly the same way
+Dialog is currently offered in two variants. A `Dialog.app` bundle and a cli `dialog`. In both cases, all interaction in calling dialog is done via the CLI. Both variants otherwise operate exactly the same way
 
 **At some point in the future, the `.app` bundle will probably go away. The command line utility app was introduced with v1.3.0`.**
 
