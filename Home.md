@@ -21,7 +21,7 @@ To call Dialog from your script, you will need to call the full path:
 ### CLI
 The **dialog_cli.pkg** installer from the [releases](https://github.com/bartreardon/Dialog-public/releases) page will install Dialog to `/usr/local/bin/dialog` which should also be in the default `$PATH` on macOS
 
-To call dialog from your script, you can use the full path or rely on ~$PATH`
+To call dialog from your script, you can use the full path or rely on `$PATH`
 
 `$ dialog --title ...`
 
