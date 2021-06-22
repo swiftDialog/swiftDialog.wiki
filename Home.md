@@ -29,7 +29,7 @@ or
 
 `$ /usr/local/bin/dialog --title ...`
 
-
+See the [Command Line Options](https://github.com/bartreardon/Dialog-public/wiki/Command-Line-Options) page for a full list of options available or call dialog with the `--help` option.
 
 ## Requirements:
 
