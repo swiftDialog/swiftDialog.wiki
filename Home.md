@@ -9,7 +9,7 @@ There are a number of options available that can be used to customise what you w
 ## Running Dilog
 Dialog is currently offered in two variants. A `Dialog.app` bindle and a cli `dialog`. In both cases, all interaction in calling dialog is done via the CLI. Both variants otherwise operate exactly the same way
 
-**At some point in the future, the `.app` bindle will probably go away. The command line utility app was introduced with v1.3.0`.**
+**At some point in the future, the `.app` bundle will probably go away. The command line utility app was introduced with v1.3.0`.**
 
 ### .APP
 The **Dialog.pkg** installer from the [releases](https://github.com/bartreardon/Dialog-public/releases) page will install Dialog to `/Applications/Utilities/Dialog.app`.
