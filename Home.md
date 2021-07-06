@@ -9,9 +9,9 @@ There are a number of options available that can be used to customise what you w
 ## Running Dilog
 Dialog is currently offered in two variants. A `Dialog.app` bundle and a cli `dialog`. In both cases, all interaction in calling dialog is done via the CLI. Both variants otherwise operate exactly the same way
 
-**At some point in the future, the `.app` bundle will probably go away. The command line utility app was introduced with v1.3.0`.**
+**As of v1.3.2, the `.app` bundle has gone away. The command line utility app was introduced with `v1.3.0`.**
 
-### .APP
+### .APP (v 1.3.1 or older)
 The **Dialog.pkg** installer from the [releases](https://github.com/bartreardon/Dialog-public/releases) page will install Dialog to `/Applications/Utilities/Dialog.app`.
 
 To call Dialog from your script, you will need to call the full path:
@@ -19,7 +19,7 @@ To call Dialog from your script, you will need to call the full path:
 `$ /Applications/Utilities/Dialog.app/Contents/MacOS/Dialog --title ...`
 
 ### CLI
-The **dialog_cli.pkg** installer from the [releases](https://github.com/bartreardon/Dialog-public/releases) page will install Dialog to `/usr/local/bin/dialog` which should also be in the default `$PATH` on macOS
+The **.pkg** installer from the [releases](https://github.com/bartreardon/Dialog-public/releases) page will install Dialog to `/usr/local/bin/dialog` which should also be in the default `$PATH` on macOS
 
 To call dialog from your script, you can use the full path or rely on `$PATH`
 
