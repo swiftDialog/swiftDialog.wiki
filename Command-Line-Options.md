@@ -124,6 +124,10 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
     -s, --small
                 Makes the dialog 25% smaller. Less room for message text.
 
+    -j, --json
+                Outputs any results in json format for easier processing
+                (currently limited to dropdown item selections)
+
     -v, --version
                 Prints the app version
 
