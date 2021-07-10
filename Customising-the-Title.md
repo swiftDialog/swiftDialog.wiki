@@ -1,12 +1,39 @@
+## Setting Title Text
 
 use the `-t` or `--title` command line option to specify what you would like in the Dialog title area.
 
 Example:
 
-`--title "This is an Important Message"`
+`--title "An Important Message"`
 
-`-t "This is an Important Message"`
+`-t "An Important Message"`
 
 The title area is a fixed width bold area at the top of the Dialog window and can accept up to 40 characters of text including spaces. Text longer than 40 characters will be truncated
 
-![Dialog Title](https://user-images.githubusercontent.com/3598965/111852888-d9e3f280-896c-11eb-9e66-b139b556f704.png)
+![image](https://user-images.githubusercontent.com/3598965/125153474-47739300-e197-11eb-8b46-85b3cb13194a.png)
+
+## Customising Title Font Properties
+
+Use the `--titlefont` command line option to set title font properties.
+
+Font properties are expressed in the form of `property=value` and multiple properties are separated by a comma
+
+Properties available for modification are:
+ * `colour=<hex_value>` (alternatly `color=<hex_value>`)
+   * specified in hex format, e.g. #00A4C7
+ * `size=<float>`
+   * accepts any float value, e.g. 30, 65, 72.3
+ * `weight=<text>`
+   * accepts any of thin, light, regular, medium, heavy or bold (default)
+
+You can utilise one or more and the order in which they are specified is not important. For instance if you only wished to modify the size, you could use the following:
+
+`--titlefont "size=60"`
+
+### Usage
+
+Example: `--titlefont "colour=#00A4C7,weight=light,size=60"`
+
+This example sets the colour to the value `#00A4C7`, weight to `light` and the font size to `60` and will appear like so:
+
+![image](https://user-images.githubusercontent.com/3598965/125153426-ef3c9100-e196-11eb-9f55-a9b31e0b1409.png)
