@@ -111,6 +111,24 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
 
                 Output of select items is only shown if Dialog's exit code is 0
 
+    --titlefont <text>
+                Lets you modify the title text of the dialog.
+
+                Can accept up to three parameters, in a comma seperated list, to modify font properties. 
+                
+                    color,colour=<hex_value>  - specified in hex format, e.g. #00A4C7
+
+                    size=<float>              - accepts any float value.
+
+                    weight=<text>             - accepts any of the following values:
+                        thin
+                        light
+                        regular
+                        medium
+                        heavy
+                        bold (default)
+
+                Example: "colour=#00A4C7,weight=light,size=60"
 
     -o, --moveable
                 Let window me moved around the screen. Default is not moveable
