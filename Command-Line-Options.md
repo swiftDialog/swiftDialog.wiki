@@ -1,6 +1,6 @@
 Dialog is pretty boring by itself. Use the following commandline options to spruce it up a bit.
 
-    Dialog version 1.3.0 ©2021 Bart Reardon
+    Dialog version 1.3.3 ©2021 Bart Reardon
 
     OPTIONS:
     -t, --title <text>
