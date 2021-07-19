@@ -44,13 +44,43 @@ Dialog has several built in icons that can be used with the `--icon` option
 
 ![Warning Icon](https://user-images.githubusercontent.com/3598965/111854248-52997d80-8972-11eb-9f11-52a0b8a8d650.png)
 
+## Using SF Symbols
+
+Dialog can also display any SF Symbol iconography https://developer.apple.com/sf-symbols/
+
+When Specifying SF Symbols for icon or overlay icon, additional parameters for colour and weight are available:
+
+  `"SF=sf.symbol.name,colour=<text><hex>,weight=<text>"`
+
+  `color,colour=<text><hex>`  specified in hex format, e.g. #00A4C7
+     Also accepts any of the standard Apple colours
+     `black`, `blue`, `gray`, `green`, `orange`, `pink`, `purple`, `red`, `white`, `yellow`
+     default if option is invalid is system `primary` colour
+
+     Special colour `"auto"`.
+       When used with a multicolor SF Symbol, the symbols default colour scheem will be used
+       ** If used with a monochrome SF Symbol **
+       ** it will default to black and will not respect dark mode **
+
+  `weight=<text>` accepts any of the following values:
+   * thin (default)
+   * light
+   * regular
+   * medium
+   * heavy
+   * bold
+
+e.g. `dialog -s -i SF=airplane.circle.fill,colour=auto`
+
+![image](https://user-images.githubusercontent.com/3598965/126090330-8dc612a9-419c-40f9-99e2-caf41d07903e.png)
+
 # Icon Overlays
 
 Use the `-y` or `--overlayicon ` command line option to specify what icon or image you would like as an overlay to the main icon.
 
 Overlays are displayed at half the normal resolution and shifted to the bottom right of the main icon display area. Using this option you can combine images to display
 
-Overlay icons take all the same image types and locations as the `--icon` parameter including built-ins.
+Overlay icons take all the same image types and locations as the `--icon` parameter including built-ins and SF Symbols
 
 Example:
 
