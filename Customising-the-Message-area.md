@@ -40,7 +40,7 @@ Examples:
 
 `dialog --message "\![Inline images are also supported](https://upload.wikimedia.org/wikipedia/commons/8/85/Logo-Test.png)"`
 
-**Caution** - When using inline images, you must escape the leading `!` otherwise your shell may interpret it as a command.
+**Caution** - When using inline images, you must escape the leading `!` as `\!` otherwise your shell may interpret it as a command.
 
 Suffice to say, things can get a bit crazy so use markdown sparingly
 
