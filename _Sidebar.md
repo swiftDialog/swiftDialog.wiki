@@ -13,6 +13,8 @@
 
 [Provide list of selectable items](https://github.com/bartreardon/Dialog-public/wiki/Selectable-Lists)
 
+[Text Entry](https://github.com/bartreardon/Dialog-public/wiki/Textfields)
+
 [Window Size and Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Window-Size-and-Behaviour)
 
 [Full Screen](https://github.com/bartreardon/Dialog-public/wiki/Full-Screen)
