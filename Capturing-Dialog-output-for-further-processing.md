@@ -4,7 +4,7 @@ There are several ways you can get output from Dialog or know what action a user
 
 The most basic dialog will always have at least one button which when clicked, will exit with a return code of `0`.
 
-The optional buttons, initiated via `--button2`, `--infobutton` (or derivatives), when clicked will give return code `2` or `3` depending on which one was clicked.
+The optional buttons, initiated via `--button2`, `--infobutton` (or [derivatives](https://github.com/bartreardon/Dialog-public/wiki/Buttons-and-button-behaviour)), when clicked will give return code `2` or `3` depending on which one was clicked.
 
 The following table details return codes are sent after each action.
 | Button Name | Optional | Hotkey | Return Code |
