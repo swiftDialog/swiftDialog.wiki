@@ -19,11 +19,12 @@
 
 [Full Screen](https://github.com/bartreardon/Dialog-public/wiki/Full-Screen)
 
-[Capturing Dialog output](https://github.com/bartreardon/Dialog-public/wiki/Capturing-Dialog-output-for-further-processing)
 
 ## Operation
 
 [Command Line Options](https://github.com/bartreardon/Dialog-public/wiki/Command-Line-Options)
+
+[Capturing Dialog output](https://github.com/bartreardon/Dialog-public/wiki/Capturing-Dialog-output-for-further-processing)
 
 [Experimental - Run a Shell Command](https://github.com/bartreardon/Dialog-public/wiki/Experimental---Run-a-shell-command)
 
