@@ -26,5 +26,7 @@
 
 [Capturing Dialog output](https://github.com/bartreardon/Dialog-public/wiki/Capturing-Dialog-output-for-further-processing)
 
+[Use with Jamf Pro](https://github.com/bartreardon/Dialog-public/wiki/Example-Jamf-Scripts)
+
 [Experimental - Run a Shell Command](https://github.com/bartreardon/Dialog-public/wiki/Experimental---Run-a-shell-command)
 
