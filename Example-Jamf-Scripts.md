@@ -62,4 +62,7 @@ case ${returncode} in
         ## Catch all processing
         ;;
 esac
+
+# make sure script exits cleanly otherwise Self Service will complain if it's anything other than 0
+exit 0 
 ```
