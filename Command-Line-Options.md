@@ -1,6 +1,7 @@
 Dialog is pretty boring by itself. Use the following commandline options to spruce it up a bit.
 
-    Dialog version 1.3.3 ©2021 Bart Reardon
+    
+    Dialog version 1.6.0 ©2021 Bart Reardon
 
     OPTIONS:
     -t, --title <text>
@@ -10,7 +11,17 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
     
     -m, --message <text>
                 Set the dialog message
-                Message length is up to approximately 80 words
+                Messages can be plain text or can include Markdown
+                Markdown follows the CommonMark Spec https://spec.commonmark.org/current/
+                The message can be of any length. If it is larger than the viewable area
+                The message contents will be presented in  scrolable area.
+
+    -g, --image  <file> | <url>
+                Display an image instead of a message.
+                Images will be resized to fit the available display area
+
+                --imagecaption <text>
+                    Text that will appear underneath the displayed image.
     
     -i, --icon <file> | <url>
                 Set the icon to display
@@ -18,15 +29,12 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
                 file path to png or jpg           -  "/file/path/image.[png|jpg]"
                 file path to Application          -  "/Applications/Chess.app"
                 URL of file resource              -  "https://someurl/file.[png|jpg]"
+                SF Symbol                         -  "SF=sf.symbol.name"
                 builtin                           -  info | caution | warning
 
                 if not specified, default icon will be used
                 Images from either file or URL are displayed as roundrect if no transparancy
-
-    -f, --fullscreen
-                Uses full screen view.
-                In this view, only banner, title, icon and message are visible.
-
+    
     -y, --overlayicon <file> | <url>
                 Set an image to display as an overlay to --icon
                 image is displayed at 1/2 resolution to the main image and positioned to the bottom right
@@ -34,8 +42,38 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
                 file path to png or jpg           -  "/file/path/image.[png|jpg]"
                 file path to Application          -  "/Applications/Chess.app"
                 URL of file resource              -  "https://someurl/file.[png|jpg]"
+                SF Symbol                         -  "SF=sf.symbol.name"
                 builtin                           -  info | caution | warning
+
+            When Specifying SF Symbols for icon or overlay icon, additional parameters for colour and weight are available:
+            additionl parameters are seperated by comma
+
+                "SF=sf.symbol.name,colour=<text><hex>,weight=<text>"
+
+                SF Symbols - visit https://developer.apple.com/sf-symbols/ for details on over 3,100 symbols
+
+                color,colour=<text><hex>          - specified in hex format, e.g. #00A4C7
+                bgcolor,bgcolour=<text><hex>
+                                                  Also accepts any of the standard Apple colours
+                                                  black, blue, gray, green, orange, pink, purple, red, white, yellow
+                                                  default if option is invalid is system primary colour
+
+                                                  bgcolour, bgcolor will set the background colour of the icon overlay
+                                                    when SF Symbols are used
+
+                                                  - Special colour "auto".
+                                                  When used with a multicolor SF Symbol, the symbols
+                                                    default colour scheem will be used
+                                                  ** If used with a monochrome SF Symbol **
+                                                  ** it will default to black and will not respect dark mode **
+
+                weight=<text>                     - accepts any of the following values:
+                                                   thin (default), light, regular, medium, heavy, bold
     
+    -f, --fullscreen
+                Uses full screen view.
+                In this view, only banner, title, icon and message are visible.
+
     -h, --hideicon
                 Hides the icon from view
                 Doing so increases the space available for message text to approximately 100 words
@@ -49,7 +87,7 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
 
     --button1text <text>
                 Set the label for Button1
-                Default label is "    OK    "
+                Default label is "OK"
                 Bound to <Enter> key
 
     --button1action <url>
@@ -111,12 +149,22 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
 
                 Output of select items is only shown if Dialog's exit code is 0
 
+    --textfield <text>
+                Present a textfield with the specified label
+                When Dialog exits the contents of the textfield will be presented as <text> : <user_input>
+                in plain or as json using [-j, --json] option
+                Multiple textfields can be specified (up to 8).
+
+
     --titlefont <text>
                 Lets you modify the title text of the dialog.
 
                 Can accept up to three parameters, in a comma seperated list, to modify font properties. 
                 
-                    color,colour=<hex_value>  - specified in hex format, e.g. #00A4C7
+                    color,colour=<text><hex>  - specified in hex format, e.g. #00A4C7
+                                                Also accepts any of the standard Apple colours
+                                                black, blue, gray, green, orange, pink, purple, red, white, yellow
+                                                default if option is invalid is system primary colour
 
                     size=<float>              - accepts any float value.
 
@@ -129,6 +177,21 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
                         bold (default)
 
                 Example: "colour=#00A4C7,weight=light,size=60"
+
+    --width <number>
+                Sets the width of the dialog window to the specified width in points
+
+    --height <number>
+                Sets the height of the dialog window to the specified height in points
+
+    --timer (<seconds>)
+                Replaces default button with a timer countdown after which dialog will close with exit code 4
+                Default timer value is 10 seconds
+                Optional value <seconds> can be specified to the desired value
+
+                If used in conjuction with --button1text the default button
+                will be displayed but will be disabled for the first 3 seconds of the timer, after which it
+                becomes active and can be used to dismiss dialog with the standard button 1 exit code of 0
 
     -o, --moveable
                 Let window me moved around the screen. Default is not moveable
@@ -144,7 +207,11 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
 
     -j, --json
                 Outputs any results in json format for easier processing
-                (currently limited to dropdown item selections)
+                (for dropdown item selections and textfield responses)
+
+    -d, --ignorednd
+                Will ignore user Do Not Disturb setting
+                    (only works in macOS 11)
 
     -v, --version
                 Prints the app version
