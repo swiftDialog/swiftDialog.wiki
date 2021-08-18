@@ -44,6 +44,25 @@ Examples:
 
 Suffice to say, things can get a bit crazy so use markdown sparingly
 
+## Displaying Images (New from v1.6.0)
+
+Images can be displayed in place of a message
+
+```
+-g, --image  <file> | <url>
+  Display an image instead of a message.
+  Images will be resized to fit the available display area
+
+    --imagecaption <text>
+    Text that will appear underneath the displayed image.
+```
+
+Any supported image format can be passed in either as a `<file>` or `<url>`
+
+Example:
+
+<img width="932" alt="image" src="https://user-images.githubusercontent.com/3598965/129476046-5b0cdef0-346b-4af6-a0eb-e8e72c72715d.png">
+
 
 
 
