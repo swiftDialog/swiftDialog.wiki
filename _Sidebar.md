@@ -5,7 +5,7 @@
 
 [Message Display](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Message-area)
 
-[Image/Icon](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Icon)
+[Icon](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Icon)
 
 [Displaying Banner Images](https://github.com/bartreardon/Dialog-public/wiki/Displaying-Banner-Images)
 
