@@ -6,12 +6,15 @@ The most basic dialog will always have at least one button which when clicked, w
 
 The optional buttons, initiated via `--button2`, `--infobutton` (or [derivatives](https://github.com/bartreardon/Dialog-public/wiki/Buttons-and-button-behaviour)), when clicked will give return code `2` or `3` depending on which one was clicked.
 
-The following table details return codes are sent after each action.
+The following return codes are sent after each action. These can be ignored or used in a calling script for further action
 | Button Name | Optional | Hotkey | Return Code |
 | ----------- | -------- | ------ | ----------- |
 | button1     | No       | Enter  | 0           |
 | button2     | Yes      | Esc    | 2           |
 | infobutton  | Yes      |        | 3           |
+| \<timer\>   | Yes      |        | 4           |
+
+
 
 To process the return code on your script simply capture the result from `$?` in bash or via your chosen scripting language.
 
