@@ -1,3 +1,13 @@
+##### Table of Contents 
+ - [Basic Use](#basic-use)
+ - [Slightly More Advanced Use](#slightly-more-advanced-use)
+ - [Built in Icons](#built-in-icons)
+ - [Using SF Symbols](#using-sf-symbols)
+ - [Icon Overlays](#icon-overlays)
+
+***
+
+
 Use the `-i` or `--icon` command line option to specify what icon or image you would like in the Icon title area.
 
 Example:
