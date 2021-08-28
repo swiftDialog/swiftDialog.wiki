@@ -1,24 +1,13 @@
 # Getting Started with Dialog
 
-Dialog is fairly simple in its purpose and behaviour.
+Dialog's purpose is intended as a helper utility for macadmins to use via script to display a dialog to present information to a user and report the action the user took which can be later used for more script processing or simply used to display some piece of information.
 
-Its job is to be called from a script to display a dialog to present information to a user and report the action the user took which can be later used for more script processing or simply used to display some piece of information.
+Dialog accepts input from the command line with one or more [command line options](https://github.com/bartreardon/Dialog-public/wiki/Command-Line-Options) to tell Dialog what to display and how to display it.
 
-There are a number of options available that can be used to customise what you want to show.
+There are a number of options available that can be used to customise what you want to show that can range from the very simplistic informational display to more complex processing with text entry, dropdown list, image display and more.
 
-## Running Dilog
-Dialog is currently offered in two variants. A `Dialog.app` bundle and a cli `dialog`. In both cases, all interaction in calling dialog is done via the CLI. Both variants otherwise operate exactly the same way
+## Running Dialog
 
-**As of v1.3.2, the `.app` bundle has gone away. The command line utility app was introduced with `v1.3.0`.**
-
-### .APP (v 1.3.1 or older)
-The **Dialog.pkg** installer from the [releases](https://github.com/bartreardon/Dialog-public/releases) page will install Dialog to `/Applications/Utilities/Dialog.app`.
-
-To call Dialog from your script, you will need to call the full path:
-
-`$ /Applications/Utilities/Dialog.app/Contents/MacOS/Dialog --title ...`
-
-### CLI
 The **.pkg** installer from the [releases](https://github.com/bartreardon/Dialog-public/releases) page will install Dialog to `/usr/local/bin/dialog` which should also be in the default `$PATH` on macOS
 
 To call dialog from your script, you can use the full path or rely on `$PATH`
@@ -29,7 +18,9 @@ or
 
 `$ /usr/local/bin/dialog --title ...`
 
-See the [Command Line Options](https://github.com/bartreardon/Dialog-public/wiki/Command-Line-Options) page for a full list of options available or call dialog with the `--help` option.
+At the most basic level, dialog can simply use the `--title` and `--message` command line options to present a dialog with the desired message.
+
+Dialog can perform much more than that though and you should  read the [Command Line Options](https://github.com/bartreardon/Dialog-public/wiki/Command-Line-Options) page for a full list of options available or call dialog with the `--help` option.
 
 ## Requirements:
 
