@@ -23,9 +23,11 @@ Positions window in the upper right, upper left, lower right or lower left of th
 This is the only feature that is not currently part of dialogs standard options but is implemented for jamfHelper compatibility. 
 
 #### `-title "string"`
+Converted to `--title`
 Sets the window's title to the specified string
 
 #### `-heading "string"` and `-description "string"`
+converted to `--message`
 Both `-heading` and `-description` are merged into dialogs `--message` option. `-heading` is converted into a markdown heading 4 `####` then a blank newline followed by `-description`
 
 #### `-icon path`
@@ -37,7 +39,6 @@ converted to `--button1text`
 
 **_Changed behaviour:_** Dialog always shows the default button which is different to how jamfHelper works. The default button text is `OK`
 
-
 #### `-button2 "string"`
 converted to `--button2text`
 
@@ -47,7 +48,8 @@ Converted to `--alignment`
 The only options implemented are `right` `centre` and `left`
 
 #### `-timeout int` and `-countdown`
-Converted to `--timer`. `-countdown` is always implied as dialog always shows the timer bar
+Converted to `--timer`.
+`-countdown` is always implied as dialog always shows the timer bar
 timeout with no timer bar is not implemented in dialog.
 
 <br/>
