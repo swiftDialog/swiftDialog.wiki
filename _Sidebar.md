@@ -30,5 +30,7 @@
 
 [Use with Jamf Pro](https://github.com/bartreardon/Dialog-public/wiki/Example-Jamf-Scripts)
 
+[jamfHelper Support](https://github.com/bartreardon/Dialog-public/wiki/jamfHelper-support)
+
 [Experimental - Run a Shell Command](https://github.com/bartreardon/Dialog-public/wiki/Experimental---Run-a-shell-command)
 
