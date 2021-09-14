@@ -24,23 +24,26 @@ This is the only feature that is not currently part of dialogs standard options 
 
 #### `-title "string"`
 Converted to `--title`
+
 Sets the window's title to the specified string
 
 #### `-heading "string"` and `-description "string"`
-converted to `--message`
+Converted to `--message`
+
 Both `-heading` and `-description` are merged into dialogs `--message` option. `-heading` is converted into a markdown heading 4 `####` then a blank newline followed by `-description`
 
 #### `-icon path`
 Converted to `--icon`
+
 If not present, forces dialogs `--hideicon` option to match jamfHelpers behaviour of displaying with no idon if one is not specified
 
 #### `-button1 "string"`
-converted to `--button1text`
+Converted to `--button1text`
 
 **_Changed behaviour:_** Dialog always shows the default button which is different to how jamfHelper works. The default button text is `OK`
 
 #### `-button2 "string"`
-converted to `--button2text`
+Converted to `--button2text`
 
 #### `-alignDescription [right | left | center | justified | natural]`
 Converted to `--alignment`
@@ -49,6 +52,7 @@ The only options implemented are `right` `centre` and `left`
 
 #### `-timeout int` and `-countdown`
 Converted to `--timer`.
+
 `-countdown` is always implied as dialog always shows the timer bar
 timeout with no timer bar is not implemented in dialog.
 
