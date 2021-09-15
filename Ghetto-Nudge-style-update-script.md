@@ -1,4 +1,4 @@
-If you want to nudge people to update their version of macOS 11+ then oyu should use [Nudge](https://github.com/macadmins/nudge).
+If you want to nudge people to update their version of macOS 11+ then you should use [Nudge](https://github.com/macadmins/nudge).
 
 If you're in a rush though this is a basic script that will issue a prompt to get the user to run software update. 
 
