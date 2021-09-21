@@ -1,14 +1,34 @@
 Dialog is pretty boring by itself. Use the following commandline options to spruce it up a bit.
 
     
-    Dialog version 1.6.0 ©2021 Bart Reardon
+    Dialog version 1.7.2 ©2021 Bart Reardon
 
     OPTIONS:
+
+    ** Basic Options - - - - - - - - - - - - - - - -
+
     -t, --title <text>
                 Set the Dialog title
                 Text over 40 characters gets truncated
                 Default Title is "An Important Message"
-    
+
+    --titlefont <text>
+                Lets you modify the title text of the dialog.
+
+                Can accept up to three parameters, in a comma seperated list, to modify font properties.
+                
+                    color,colour=<text><hex>  - specified in hex format, e.g. #00A4C7
+                                                Also accepts any of the standard Apple colours
+                                                black, blue, gray, green, orange, pink, purple, red, white, yellow
+                                                default if option is invalid is system primary colour
+
+                    size=<float>              - accepts any float value.
+
+                    weight=[thin | light | regular | medium | heavy | bold]
+                        default is bold
+
+                Example: "colour=#00A4C7,weight=light,size=60"
+
     -m, --message <text>
                 Set the dialog message
                 Messages can be plain text or can include Markdown
@@ -16,13 +36,17 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
                 The message can be of any length. If it is larger than the viewable area
                 The message contents will be presented in  scrolable area.
 
+    --alignment [left | centre | center | right]
+                Set the message alignment.
+                Default is 'left'
+
     -g, --image  <file> | <url>
                 Display an image instead of a message.
                 Images will be resized to fit the available display area
 
                 --imagecaption <text>
                     Text that will appear underneath the displayed image.
-    
+
     -i, --icon <file> | <url>
                 Set the icon to display
                 Acceptable Values:
@@ -34,7 +58,9 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
 
                 if not specified, default icon will be used
                 Images from either file or URL are displayed as roundrect if no transparancy
-    
+
+                "none" can also be specified to not display an icon but maintain layout (see also --hideicon)
+
     -y, --overlayicon <file> | <url>
                 Set an image to display as an overlay to --icon
                 image is displayed at 1/2 resolution to the main image and positioned to the bottom right
@@ -54,36 +80,25 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
 
                 color,colour=<text><hex>          - specified in hex format, e.g. #00A4C7
                 bgcolor,bgcolour=<text><hex>
-                                                  Also accepts any of the standard Apple colours
-                                                  black, blue, gray, green, orange, pink, purple, red, white, yellow
-                                                  default if option is invalid is system primary colour
+                                                    Also accepts any of the standard Apple colours
+                                                    black, blue, gray, green, orange, pink, purple, red, white, yellow
+                                                    default if option is invalid is system primary colour
 
-                                                  bgcolour, bgcolor will set the background colour of the icon overlay
+                                                    bgcolour, bgcolor will set the background colour of the icon overlay
                                                     when SF Symbols are used
 
-                                                  - Special colour "auto".
-                                                  When used with a multicolor SF Symbol, the symbols
+                                                    - Special colour "auto".
+                                                    When used with a multicolor SF Symbol, the symbols
                                                     default colour scheem will be used
-                                                  ** If used with a monochrome SF Symbol **
-                                                  ** it will default to black and will not respect dark mode **
+                                                    ** If used with a monochrome SF Symbol **
+                                                    ** it will default to black and will not respect dark mode **
 
                 weight=<text>                     - accepts any of the following values:
-                                                   thin (default), light, regular, medium, heavy, bold
-    
-    -f, --fullscreen
-                Uses full screen view.
-                In this view, only banner, title, icon and message are visible.
+                                                    thin (default), light, regular, medium, heavy, bold
 
     -h, --hideicon
                 Hides the icon from view
-                Doing so increases the space available for message text to approximately 100 words
-
-    -n, --bannerimage <file> | <url>
-                Shows a banner image at the top of the dialog
-                Banners images fill the entire top width of the window and are resized to fill, positioned from
-                the top left corner of the image.
-                Specifying this option will imply --hideicon
-                Recommended Banner Image size is 850x150.
+                Doing so increases the space available for message text
 
     --button1text <text>
                 Set the label for Button1
@@ -129,6 +144,19 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
                 Accepts URL
                 Default action if not specified is no action
 
+    ** Advanced Options - - - - - - - - - - - - - - - -
+
+    -f, --fullscreen
+                Uses full screen view.
+                In this view, only banner, title, icon and message are visible.
+
+    -n, --bannerimage <file> | <url>
+                Shows a banner image at the top of the dialog
+                Banners images fill the entire top width of the window and are resized to fill, positioned from
+                the top left corner of the image.
+                Specifying this option will imply --hideicon
+                Recommended Banner Image size is 850x150.
+
     --selecttitle <text>
                 Title for dropdown selection
 
@@ -140,10 +168,10 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
                 Default option to be selected (must match one of the items in the list)
 
                 If specified, the selected option will be sent to stdout in two forms:
-                  SelectedOption - Outputs the text of the option seelcted
-                  SelectedIndex  - Outputs the index of the option selected, starting at 0
+                    SelectedOption - Outputs the text of the option seelcted
+                    SelectedIndex  - Outputs the index of the option selected, starting at 0
 
-                  example output b:
+                    example output b:
                     SelectedOption: Option 1
                     SelectedIndex: 0
 
@@ -156,33 +184,35 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
                 Multiple textfields can be specified (up to 8).
 
 
-    --titlefont <text>
-                Lets you modify the title text of the dialog.
+    -bg, --background <file>
+                Displays the selected file as a background image.
+                If the image is larger than the default dialog size (820x380) and no window size options are given (specifically window height),
+                the dialog window height will be adjusted so the image fills the entire window width, 820 by default or if specified using --width
 
-                Can accept up to three parameters, in a comma seperated list, to modify font properties. 
+    -ba, --bgalpha <number>
+                Number between 0 and 1
+                0 is fully transparant
+                1 is fully opaque
+                Default is 0.5
                 
-                    color,colour=<text><hex>  - specified in hex format, e.g. #00A4C7
-                                                Also accepts any of the standard Apple colours
-                                                black, blue, gray, green, orange, pink, purple, red, white, yellow
-                                                default if option is invalid is system primary colour
+    -bp, --bgposition [topleft | left | bottomleft | top | center/cetre | bottom | topright | right | bottomright]
+                Positions the background image in the window.
+                Default is center
 
-                    size=<float>              - accepts any float value.
+    -bf, --bgfill [fill | fit]
+                fill - resizes the image to fill the entire window. Image will be truncated if necessary
+                fit  - resizes the image to fit the window but will not truncate
+                Default is none which will display the image at its native resolution
 
-                    weight=<text>             - accepts any of the following values:
-                        thin
-                        light
-                        regular
-                        medium
-                        heavy
-                        bold (default)
-
-                Example: "colour=#00A4C7,weight=light,size=60"
 
     --width <number>
                 Sets the width of the dialog window to the specified width in points
 
     --height <number>
                 Sets the height of the dialog window to the specified height in points
+
+    --position [topleft | left | bottomleft | top | center/centre | bottom | topright | right | bottomright]
+                Poitions the dialog window a the the defined location on the screen
 
     --timer (<seconds>)
                 Replaces default button with a timer countdown after which dialog will close with exit code 4
@@ -192,6 +222,7 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
                 If used in conjuction with --button1text the default button
                 will be displayed but will be disabled for the first 3 seconds of the timer, after which it
                 becomes active and can be used to dismiss dialog with the standard button 1 exit code of 0
+
 
     -o, --moveable
                 Let window me moved around the screen. Default is not moveable
@@ -205,14 +236,28 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
     -s, --small
                 Makes the dialog 25% smaller. Less room for message text.
 
+
     -j, --json
                 Outputs any results in json format for easier processing
                 (for dropdown item selections and textfield responses)
 
     -d, --ignorednd
                 Will ignore user Do Not Disturb setting
-                    (only works in macOS 11)
+                    (Do Not Disturb detection only works in macOS 11)
 
+
+    -jh, --jh
+                Switches all command line options to accept jamfHelper style options
+                Useful for using as a drop in replacement for jamfHelper in existing scripts
+                    replace "/path/to/jamfHelper" with "/path/to/dialog -jh"
+                Does not (yet) support the following:
+                    -windowType hud
+                    -showDelayOptions
+                    -alignDescription, -alignHeading, -alignCountdown
+                    -iconSize
+                Dialog will do its best to display jamfHelper content in a dialog-esque way.
+                Any unsupported display options will be ignored.
+                    
     -v, --version
                 Prints the app version
 
