@@ -2,6 +2,8 @@
 
 Images can be displayed in the background as part of the main dialog window which can be used to imprint a watermark or other image behind the regular dialog content.
 
+![image](https://user-images.githubusercontent.com/3598965/134165003-5cc40029-1a74-4163-865c-0630bc2ba7bb.png)
+
 Backgrounds can be controlled with the following controls:
 
 ### `--background`
