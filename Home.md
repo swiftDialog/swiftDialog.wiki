@@ -49,7 +49,6 @@ Support can be offered by [creating an issue](https://github.com/bartreardon/Dia
 ## Features that will _not_ be added or have no plans to add
 
 * Notifications - You should look to either [Yo](https://github.com/sheagcraig/yo) or [Notifier](https://github.com/dataJAR/Notifier), both excellent notification apps.
-* Any progress or onboarding type screens or data input.  
 
 # Contact
 
