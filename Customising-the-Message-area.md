@@ -63,6 +63,29 @@ Example:
 
 <img width="932" alt="image" src="https://user-images.githubusercontent.com/3598965/129476046-5b0cdef0-346b-4af6-a0eb-e8e72c72715d.png">
 
+
+## Displaying Videos (New from v1.8.0)
+
+Videos can be displayed in place of a message. When specified, the default Dialog size will switch to 900x600 to accomodate a 16:9 ratio video. Custom sizes can be specified using the `--width` and `--height` modifiers.
+
+```
+--video  <file> | <url>
+  Display a video instead of a message.
+  Videos will be resized to fit the available display area (depending on video resolution, some letterboxing may occur)
+
+    --videocaption <text>
+    Text that will appear underneath the displayed video.
+
+    --autoplay
+    Video will start playing automatically on launch without requiring the user to press play
+```
+
+Any video format supported by Quicktime should be viewable. If using a URL, the full path to the video resource must be used. **Youtube links or similar are not supported**.
+
+Example: `--title "Video Demo" --video /Users/Shared/Videos/day4session3.mp4`
+
+![image](https://user-images.githubusercontent.com/3598965/137574168-5b0501ee-2a6f-4ec9-840c-0fb5d62b72c8.png)
+
 ## Modifying message font, colour and size (New from v1.8.0)
 
 `--messagefont <text>`
