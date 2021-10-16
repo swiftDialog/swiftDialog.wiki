@@ -25,6 +25,10 @@ Properties available for modification are:
    * accepts any float value, e.g. 30, 65, 72.3
  * `weight=<text>`
    * accepts any of thin, light, regular, medium, heavy or bold (default)
+ * `name=<fontname>`
+   * accepts a font name or family. list of available names can be determined with `--listfonts` or by consulting the macOS Font Book application.
+
+ > **CAUTION :** Be careful when mixing font names and weights. When specifying a font or font family by name, certain weights may not be available. If this occurs, the font weight specified will be ignored.
 
 You can utilise one or more and the order in which they are specified is not important. For instance if you only wished to modify the size, you could use the following:
 
@@ -32,8 +36,14 @@ You can utilise one or more and the order in which they are specified is not imp
 
 ### Usage
 
-Example: `--titlefont "colour=#00A4C7,weight=light,size=60"`
+Example 1: `--titlefont "colour=#00A4C7,weight=light,size=60"`
 
 This example sets the colour to the value `#00A4C7`, weight to `light` and the font size to `60` and will appear like so:
 
 ![image](https://user-images.githubusercontent.com/3598965/125153426-ef3c9100-e196-11eb-9f55-a9b31e0b1409.png)
+
+Example 2: `--titlefont "name=Chalkboard-Bold,colour=#D054A0,size=40"`
+
+This example sets the colour to the value `#D054A0 `, size to `40` and use the font name "Chalkboard-Bold":
+
+![image](https://user-images.githubusercontent.com/3598965/137573955-4e09550f-963f-432d-8a6a-968f8af9c4af.png)
