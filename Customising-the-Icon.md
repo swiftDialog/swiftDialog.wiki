@@ -108,3 +108,20 @@ Example 2:
 
 ![Chrome Icon with warning overlay](https://user-images.githubusercontent.com/3598965/111888622-2e9d7100-8a32-11eb-9693-e53bb2f42692.png)
 
+# Icon Size (new in v1.8.0)
+
+`--iconsize <float>` Will re-size the icon to the specified width. The default width is `170`
+
+Example 1:
+
+`--icon caution --overlayicon /Applications/Safari.app --iconsize 300`
+
+![image](https://user-images.githubusercontent.com/3598965/137573508-a2eb2dfc-cf46-4009-8783-66d8e2040724.png)
+
+
+Example 2:
+
+`--icon /Applications/Firefox.app --iconsize 100 -s`
+
+![image](https://user-images.githubusercontent.com/3598965/137573587-0e11823b-dc12-4756-ab4c-8442c4d5f050.png)
+
