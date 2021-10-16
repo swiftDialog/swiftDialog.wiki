@@ -1,7 +1,7 @@
 Dialog is pretty boring by itself. Use the following commandline options to spruce it up a bit.
 
     
-    Dialog version 1.7.2 ©2021 Bart Reardon
+    Dialog version 1.8.0 ©2021 Bart Reardon
 
     OPTIONS:
 
@@ -24,11 +24,15 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
 
                     size=<float>              - accepts any float value.
 
+                    font=<fontname>           - accepts a font name or family
+                                                list of available names can be determined with --listfonts
+
                     weight=[thin | light | regular | medium | heavy | bold]
                         default is bold
 
-                Example: "colour=#00A4C7,weight=light,size=60"
-
+                Example1: "colour=#00A4C7,weight=light,size=60"
+                Example2: "name=Chalkboard,colour=#FFD012,size=40"
+    
     -m, --message <text>
                 Set the dialog message
                 Messages can be plain text or can include Markdown
@@ -40,6 +44,29 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
                 Set the message alignment.
                 Default is 'left'
 
+    --messagefont <text>
+                Lets you modify the message text of the dialog.
+
+                Can accept up to three parameters, in a comma seperated list, to modify font properties.
+                
+                    color,colour=<text><hex>  - specified in hex format, e.g. #00A4C7
+                                                Also accepts any of the standard Apple colours
+                                                black, blue, gray, green, orange, pink, purple, red, white, yellow
+                                                default if option is invalid is system primary colour
+
+                    size=<float>              - accepts any float value.
+
+                    font=<fontname>           - accepts a font name or family
+                                                list of available names can be determined with --listfonts
+
+                    weight=[thin | light | regular | medium | heavy | bold]
+                        default is regular
+
+                Example1: "colour=#00A4C7,weight=light,size=60"
+                Example2: "name=Chalkboard,colour=#FFD012,size=40"
+
+                ## CAUTION : Results may be unexpected when mixing font names and weights with markdown
+    
     -g, --image  <file> | <url>
                 Display an image instead of a message.
                 Images will be resized to fit the available display area
@@ -47,6 +74,18 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
                 --imagecaption <text>
                     Text that will appear underneath the displayed image.
 
+    --video  <file> | <url>
+                Display a video instead of a message.
+                Videos will be resized to fit the available display area without clipping the video
+                Default dialog window size is changed to 900.0 x 600.0
+                
+
+                --videocaption <text>
+                    Text that will appear underneath the displayed video.
+
+                --autoplay
+                    Will force the video to start playing automatically.
+    
     -i, --icon <file> | <url>
                 Set the icon to display
                 Acceptable Values:
@@ -60,6 +99,10 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
                 Images from either file or URL are displayed as roundrect if no transparancy
 
                 "none" can also be specified to not display an icon but maintain layout (see also --hideicon)
+
+    --iconsize
+                Will render the icon with the specified size.
+                Default size is 170
 
     -y, --overlayicon <file> | <url>
                 Set an image to display as an overlay to --icon
@@ -80,26 +123,26 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
 
                 color,colour=<text><hex>          - specified in hex format, e.g. #00A4C7
                 bgcolor,bgcolour=<text><hex>
-                                                    Also accepts any of the standard Apple colours
-                                                    black, blue, gray, green, orange, pink, purple, red, white, yellow
-                                                    default if option is invalid is system primary colour
+                                                  Also accepts any of the standard Apple colours
+                                                  black, blue, gray, green, orange, pink, purple, red, white, yellow
+                                                  default if option is invalid is system primary colour
 
-                                                    bgcolour, bgcolor will set the background colour of the icon overlay
+                                                  bgcolour, bgcolor will set the background colour of the icon overlay
                                                     when SF Symbols are used
 
-                                                    - Special colour "auto".
-                                                    When used with a multicolor SF Symbol, the symbols
+                                                  - Special colour "auto".
+                                                  When used with a multicolor SF Symbol, the symbols
                                                     default colour scheem will be used
-                                                    ** If used with a monochrome SF Symbol **
-                                                    ** it will default to black and will not respect dark mode **
+                                                  ** If used with a monochrome SF Symbol **
+                                                  ** it will default to black and will not respect dark mode **
 
                 weight=<text>                     - accepts any of the following values:
-                                                    thin (default), light, regular, medium, heavy, bold
+                                                   thin (default), light, regular, medium, heavy, bold
 
     -h, --hideicon
                 Hides the icon from view
                 Doing so increases the space available for message text
-
+    
     --button1text <text>
                 Set the label for Button1
                 Default label is "OK"
@@ -137,14 +180,17 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
     --infobuttontext <text>
                 Set the label for Information Button
                 If not specified, Info button will not be displayed
-                Return code when actioned is 3
 
     --infobuttonaction  <url>
                 Set the action to take.
                 Accepts URL
                 Default action if not specified is no action
 
-    ** Advanced Options - - - - - - - - - - - - - - - -
+    --quitoninfo
+                Will tell Dialog to quit when the info button is selected
+                Return code when actioned is 3
+
+** Advanced Options - - - - - - - - - - - - - - - -
 
     -f, --fullscreen
                 Uses full screen view.
@@ -168,10 +214,10 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
                 Default option to be selected (must match one of the items in the list)
 
                 If specified, the selected option will be sent to stdout in two forms:
-                    SelectedOption - Outputs the text of the option seelcted
-                    SelectedIndex  - Outputs the index of the option selected, starting at 0
+                  SelectedOption - Outputs the text of the option seelcted
+                  SelectedIndex  - Outputs the index of the option selected, starting at 0
 
-                    example output b:
+                  example output b:
                     SelectedOption: Option 1
                     SelectedIndex: 0
 
@@ -186,8 +232,6 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
 
     -bg, --background <file>
                 Displays the selected file as a background image.
-                If the image is larger than the default dialog size (820x380) and no window size options are given (specifically window height),
-                the dialog window height will be adjusted so the image fills the entire window width, 820 by default or if specified using --width
 
     -ba, --bgalpha <number>
                 Number between 0 and 1
@@ -223,6 +267,9 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
                 will be displayed but will be disabled for the first 3 seconds of the timer, after which it
                 becomes active and can be used to dismiss dialog with the standard button 1 exit code of 0
 
+    --hidetimerbar
+                Will hide the timer bar. Dialog will close after time specified by --timer
+                Default OK button is displayed. This is to prevent persistant or unclosable dialogs of unknown duration.
 
     -o, --moveable
                 Let window me moved around the screen. Default is not moveable
