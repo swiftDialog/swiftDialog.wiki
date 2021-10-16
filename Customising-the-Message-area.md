@@ -63,6 +63,30 @@ Example:
 
 <img width="932" alt="image" src="https://user-images.githubusercontent.com/3598965/129476046-5b0cdef0-346b-4af6-a0eb-e8e72c72715d.png">
 
+## Modifying message font, colour and size (New from v1.8.0)
 
+`--messagefont <text>`
+                
+Lets you modify the message text of the dialog. Can accept up to three parameters, in a comma seperated list, to modify font properties.
+                
+`color,colour=<text><hex>` 
 
+> `<text>` can be any of the standard Apple colours black, blue, gray, green, orange, pink, purple, red, white, yellow. The default if option is invalid is system primary colour (usually black if in light mode or white if in dark mode)
 
+> `<hex>` is specified in hex format, e.g. #00A4C7
+                                     
+`size=<float>` accepts any float value (e.g. 15.7, 20, 32.0)
+
+`font=<fontname>` accepts a font name or family. list of available names can be determined from the macOS Font Book app or alternately, run dialog with the `--listfonts` parameter and it will print out a lost of font families and font names
+
+**CAUTION** : Results may be unexpected when mixing font names and weights with markdown. For best results, only specify a font family, that way when using **bold** or _italics_, the markdown renderer will be able to use the correct font style. If you are specific about a font name, e.g. `font=Arial-BoldMT` then markdown will not render any additional modifications if they are not present in the font definition.
+
+`weight=<weight> accepts one of thin, light, regular, medium, heavy or bold. The default is regular
+
+Example1: `"colour=#00A4C7,weight=light,size=40"`
+
+![image](https://user-images.githubusercontent.com/3598965/137573341-60d94943-0087-4e28-a65d-2eabdc5a3e0b.png)
+
+Example2: `"name=Chalkboard,colour=#FF3012,size=25"`
+
+![image](https://user-images.githubusercontent.com/3598965/137573359-1eda56d1-7c18-41e9-981c-d2253661adf7.png)
