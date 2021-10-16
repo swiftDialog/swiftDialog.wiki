@@ -36,8 +36,11 @@ Example:
 Button 2 has no other actions implemented
 
 ## The More Information Button
-The more info button is hidden by default. It can be invoked using the `-3` or `--infobutton` option which will display the button with the default label of **More Information**" 
-The info button exits the Dialog app with exit code `3`
+The more info button is hidden by default. It can be invoked using the `-3` or `--infobutton` option which will display the button with the default label of **More Information**"
+
+In version 1.8.0 or later clicking the More Information button will only process the `--infobuttonaction` action and Dialog will not automatically exit.
+ - In versions prior to 1.8.0 The info button exits the Dialog app with exit code `3` when clicked
+ - The previous behaviour can be restored by using the `--quitoninfo` option.
 
 The label of the info button can be modified with an arbitrary amount of text using the `--infobuttontext` option. When using this option you do not need to invoke the `--infobutton` option. Display of the button is implied if you are modifying the text label.
 
