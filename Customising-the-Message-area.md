@@ -84,7 +84,7 @@ Any video format supported by Quicktime should be viewable. If using a URL, the 
 
 Example: `--title "Video Demo" --video /Users/Shared/Videos/day4session3.mp4`
 
-![image](https://user-images.githubusercontent.com/3598965/137574168-5b0501ee-2a6f-4ec9-840c-0fb5d62b72c8.png)
+![image](https://user-images.githubusercontent.com/3598965/138063195-19011cc7-840f-4701-9209-8405ffabcbeb.png)
 
 ## Modifying message font, colour and size (New from v1.8.0)
 
