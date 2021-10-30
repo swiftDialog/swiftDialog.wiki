@@ -16,11 +16,6 @@ With an icon being displayed the message area is 80 characters wide. Without an 
 
 ![Dialog Message Display showing 90x9 message area](https://user-images.githubusercontent.com/3598965/111853334-b457e880-896e-11eb-99e4-9022ed06a376.png)
 
-The only formatting option supported at this stage is adding newlines
-
-e.g. `--message "This is the detail of an Important Message that you should read\nThis is some more detail on a new line\n\nEntering two \\n characters will help space things out"`
-
-![Dialog Message Display example using newlines](https://user-images.githubusercontent.com/3598965/111853451-2b8d7c80-896f-11eb-8397-e54c92cf4056.png)
 
 ## Markdown support (New from v1.5.0)
 
@@ -28,7 +23,13 @@ In version 1.5.0 or newer you can specify markdown in your message text to modif
 
 Supported markdown follows the [CommonMark Spec](https://spec.commonmark.org/current/)
 
-Examples:
+### Newlines
+
+In Markdown due to the [definition](https://daringfireball.net/projects/markdown/syntax#p) of how paragraphs and line breaks are handled, a single `\n` is not sufficient to create a new line. You should end a line with **two spaces**, and then a `\n` or you can trigger a new paragraph with a double `\n\n`
+
+### Examples:
+
+`dialog --message "Line 1  \nLine2  \nLine 3\n\nParagraph 2"`
 
 `dialog --message "Text can include **bold** and _italics_`
 
@@ -42,7 +43,7 @@ Examples:
 
 **Caution** - When using inline images, you must escape the leading `!` as `\!` otherwise your shell may interpret it as a command.
 
-Suffice to say, things can get a bit crazy so use markdown sparingly
+Suffice to say, things can get a bit crazy so use markdown with caution
 
 ## Displaying Images (New from v1.6.0)
 
