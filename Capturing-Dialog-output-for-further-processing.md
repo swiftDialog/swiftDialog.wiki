@@ -18,7 +18,10 @@ The following return codes are sent after each action. These can be ignored or u
 
 To process the return code on your script simply capture the result from `$?` in bash or via your chosen scripting language.
 
+Example, processing return codes in `zsh`:
+
 ```zsh
+#!/bin/zsh
 dialog ...<options_here>
 case $? in
   0)
