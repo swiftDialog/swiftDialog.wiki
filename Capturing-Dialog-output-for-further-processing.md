@@ -18,6 +18,41 @@ The following return codes are sent after each action. These can be ignored or u
 
 To process the return code on your script simply capture the result from `$?` in bash or via your chosen scripting language.
 
+```zsh
+dialog ...<options_here>
+case $? in
+  0)
+  echo "Pressed OK"
+  # Button 1 processing here
+  ;;
+  2)
+  echo "Pressed Cancel Button (button 2)"
+  # Button 2 processing here
+  ;;
+  3)
+  echo "Pressed Info Button (button 3)"
+  # Button 3 processing here
+  ;;
+  4)
+  echo "Timer Expired"
+  # Timer ran out code here
+  ;;
+  20)
+  echo "Do Not Disturb is enabled"
+  # Do Not Disturb Processing here
+  ;;
+  201)
+  echo "Image resource not found"
+  ;;
+  202)
+  echo "Image for icon not found"
+  ;;
+  *)
+  echo "Something else happened"
+  ;;
+esac
+```
+
 
 ## stdout
 
