@@ -32,11 +32,13 @@ This makes the window appear ~25% smaller than normal
 
 ![Dialog Window Small](https://user-images.githubusercontent.com/3598965/111984794-f3995b80-8b5f-11eb-9858-854c838483af.png)
 
-## Custom Window Sizes (available from v1.6.0)
+## Custom Window Sizes (v1.6.0+)
 
 Dialog can now be any size you want instead of the default, `--small` or `--big` options.
 
-`--width` and `--height` can be used to define the dialog size of choice. Content will resize to fit. 
+`--width` and `--height` can be used to define the dialog size of choice. Content will resize to fit.
+
+v1.9.0+ support the use of `%` as a function of the current screen size, e.g. `--width 50%` will set the dialog width to 50% of the current screen resolution.
 
 ![image](https://user-images.githubusercontent.com/3598965/129476080-a708fe71-c566-4caf-8323-899e5dbdcc2b.png)
 
