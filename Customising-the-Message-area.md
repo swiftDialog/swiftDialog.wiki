@@ -17,7 +17,7 @@ With an icon being displayed the message area is 80 characters wide. Without an 
 ![Dialog Message Display showing 90x9 message area](https://user-images.githubusercontent.com/3598965/111853334-b457e880-896e-11eb-99e4-9022ed06a376.png)
 
 
-## Markdown support (New from v1.5.0)
+## Markdown support (v1.5.0+)
 
 In version 1.5.0 or newer you can specify markdown in your message text to modify the presentation.
 
@@ -45,7 +45,7 @@ In Markdown due to the [definition](https://daringfireball.net/projects/markdown
 
 Suffice to say, things can get a bit crazy so use markdown with caution
 
-## Displaying Images (New from v1.6.0)
+## Displaying Images (v1.6.0+)
 
 Images can be displayed in place of a message
 
@@ -64,8 +64,15 @@ Example:
 
 <img width="932" alt="image" src="https://user-images.githubusercontent.com/3598965/129476046-5b0cdef0-346b-4af6-a0eb-e8e72c72715d.png">
 
+### Multiple Images (v1.9.0+)
 
-## Displaying Videos (New from v1.8.0)
+Specifying more than one `--image` will display the images in a carousel with next/previous chevrons and indication of which image in the sequence is being displayed.
+
+<img width="932" alt="image" src="https://user-images.githubusercontent.com/3598965/148642555-96247bff-8d95-414d-bf96-1fe28e27ed9c.png">
+
+In addition to displaying the images statically, you can use `--autoplay <sec>` to have the next image display after the specified number of seconds (default is 10). A progress indicator will show beneath the image display to indicate when the next transition will occur. After the last image is shown the display will reset and start from the first image.
+
+## Displaying Videos (v1.8.0+)
 
 Videos can be displayed in place of a message. When specified, the default Dialog size will switch to 900x600 to accomodate a 16:9 ratio video. Custom sizes can be specified using the `--width` and `--height` modifiers.
 
@@ -87,7 +94,7 @@ Example: `--title "Video Demo" --video /Users/Shared/Videos/day4session3.mp4`
 
 ![image](https://user-images.githubusercontent.com/3598965/138063195-19011cc7-840f-4701-9209-8405ffabcbeb.png)
 
-## Modifying message font, colour and size (New from v1.8.0)
+## Modifying message font, colour and size (v1.8.0+)
 
 `--messagefont <text>`
                 
