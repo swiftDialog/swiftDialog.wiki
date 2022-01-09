@@ -70,13 +70,13 @@ Most options will be passed through as string values requiring quotes for the sp
 
 There are a number of options that are not available to be used from JSON as they do not make sense in a deployed context. They are:
 
-`--jh` - used as a drop in replacement to accept JamfHelper command line options.
-`--listfonts` - used during prototyping to display a list of fonts available
-`--help` - displays help text and exits. Used during prototyping
-`--demo` - displays a dialog using nothing but the default settings. Used during prototyping
-`--version` - outputs dialog version info and exits.
-`--showlicense` - prints license info and exits
-`--coffee` - prints coffee info and exits
+* `--jh` - used as a drop in replacement to accept JamfHelper command line options.
+* `--listfonts` - used during prototyping to display a list of fonts available
+* `--help` - displays help text and exits. Used during prototyping
+* `--demo` - displays a dialog using nothing but the default settings. Used during prototyping
+* `--version` - outputs dialog version info and exits.
+* `--showlicense` - prints license info and exits
+* `--coffee` - prints coffee info and exits
 
 ## Example: generating json in python and passing in as a file or a string
 
