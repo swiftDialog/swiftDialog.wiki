@@ -1,6 +1,6 @@
 (v1.9.0+)
 
-Instead of using numerous command line options for construction complex dialogs, you can use the `--jsonfile` option to define parameters. 
+Instead of using numerous command line options for construction complex dialogs, you can use the `--jsonfile` or `--jsonstring` options to define parameters. 
 
 The JSON format uses the same options as specified on the command line with a few exceptions and considerations.
 
@@ -64,4 +64,47 @@ Most options will be passed through as string values requiring quotes for the sp
   "hidetimerbar" : 0
   "quitoninfo" : 0
 }
+```
+
+## Example: generating json in python and passing in as a file or a string
+
+```python
+#!/usr/bin/python3
+
+import json
+import os
+
+# set to false to generate an intermediate json file
+# set to true to pass generated json in as a string
+stringinput = True
+
+dialog_app = "/Library/Application Support/Dialog/Dialog.app/Contents/MacOS/Dialog"
+
+contentDict = {"title" : "An Important Message", 
+            "titlefont" : "name=Chalkboard,colour=#3FD0a2,size=40",
+            "message" : "This is a **very important** messsage and you _should_ read it carefully\n\nThis is on a new line",
+            "icon" : "/Applications/Safari.app",
+            "hideicon" : 0,
+            "infobutton" : 1,
+            "quitoninfo" : 1
+            }
+
+jsonString = json.dumps(contentDict)
+
+if stringinput:
+    print("Using string Input")
+    os.system("'{}' --jsonstring '{}'".format(dialog_app, jsonString))
+else:
+    print("Using file Input")
+    
+    # create a temporary file
+    jsonTMPFile = "/tmp/dialog.json"
+    f = open(jsonTMPFile, "w")
+    f.write(jsonString)
+    f.close()
+
+    os.system("'{}' --jsonfile {}".format(dialog_app, jsonTMPFile))
+
+    # clean up
+    os.remove(jsonTMPFile)
 ```
