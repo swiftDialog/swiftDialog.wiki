@@ -46,10 +46,10 @@ Dialog was started in part as a learning exercise in how to write applications u
 
 Support can be offered by [creating an issue](https://github.com/bartreardon/Dialog-public/issues). Feature requests are also welcome.
 
-## Features that will _not_ be added or have no plans to add
+## Features that will probably not be added or have no plans to add
 
 * Notifications - You should look to either [Yo](https://github.com/sheagcraig/yo) or [Notifier](https://github.com/dataJAR/Notifier), both excellent notification apps.
 
 # Contact
 
-You can reach the author over at the [Macadmins slack](https://www.macadmins.org/slack) (username @bartreardon - usually hanging out in #anzmac) however please limit any support queries or general questions to github, at the very least so your problem can be tracked and addressed. Thank you 😃
+You can reach the author over at the [Macadmins slack](https://www.macadmins.org/slack) in the #dialog channel (username @bartreardon - usually hanging out in #anzmac) however please limit any support queries or general questions to github, at the very least so your problem can be tracked and addressed. Thank you 😃
