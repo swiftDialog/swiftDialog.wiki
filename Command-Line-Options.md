@@ -1,5 +1,7 @@
 Dialog is pretty boring by itself. Use the following commandline options to spruce it up a bit.
 
+you can also optionally configure dialog using [JSON](https://github.com/bartreardon/Dialog/wiki/Using-JSON-to-specify-Dialog-options) 
+
     
     Dialog version 1.8.0 ©2021 Bart Reardon
 
