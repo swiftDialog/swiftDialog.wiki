@@ -26,6 +26,8 @@
 
 [Command Line Options](https://github.com/bartreardon/Dialog-public/wiki/Command-Line-Options)
 
+[Setting options with JSON](https://github.com/bartreardon/Dialog/wiki/Using-JSON-to-specify-Dialog-options)
+
 [Capturing Dialog output](https://github.com/bartreardon/Dialog-public/wiki/Capturing-Dialog-output-for-further-processing)
 
 [Use with Jamf Pro](https://github.com/bartreardon/Dialog-public/wiki/Example-Jamf-Scripts)
