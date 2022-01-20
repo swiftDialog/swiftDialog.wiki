@@ -14,7 +14,7 @@ Commands take the same format as they would if used on the command line or via j
 |---|-|
 |`title: <text>`.             |Updates the dialog title with the specified `<text>`|
 |`message: <text>`            |Updates the dialog title with the specified `<text>` (care must be taken sending newlines which should be escaped e.g. `\\n`.<br />Be cautious as `echo` in zsh will interpret the newlines. this can be avoided by using `/bin/echo` instead|
-|`progress: <int>`            |When Dialog is initiated with the `--progress` command line option, this will update the progress value|
+|`progress: <int>/<text>`     |When Dialog is initiated with the `--progress` command line option, this will update the progress value<br />If an integer value is sent, this will move the progress bar to that value of steps<br />Other options are: <br /> * `increment` - increments the progress by one<br /> * `reset` - resets the progress bar to 0<br /> * `complete` - maxes out the progress bar|
 |`progresstext: <text>`       |Will update the label associated with the progress bar|
 |`button1: [disabled/enabled]`|Will enable or disable the default button|
 |`button1text: <text>`        |Changes the button 1 label to the value in `<text>`|
@@ -28,6 +28,6 @@ The following command line options are also available for use
 
 |Command|Action|
 |-|-|
-|`--statuslogfile <path>`|Lets you provide an alternate path to read status commands from. The default is `/var/tmp/dialog.log`|
-|`--progress <int>`|Shows a progress bar with `<int>` number of increments.<br />The progress bar is updated by sending `progress: <int>` commands to the status log file.<br /><br />e.g. if you launch dialog with `--progress 100` then sending a `progress: 20` command will set the progress bar 20 increments|
+|`--commandfile <path>`|Lets you provide an alternate path to read status commands from. The default is `/var/tmp/dialog.log`|
+|`--progress <int>`|Shows a progress bar with `<int>` number of increments.<br /><br />The progress bar is updated by sending `progress: ...` commands to the status log file.<br />e.g. if you launch dialog with `--progress 100` then sending a `progress: 20` command will set the progress bar 20 increments|
 |`--blurscreen`|Will blur out the screen contents behind the dialog window making them unavailable|
