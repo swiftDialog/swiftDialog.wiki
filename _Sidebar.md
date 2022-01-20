@@ -34,3 +34,5 @@
 
 [Experimental - Run a Shell Command](https://github.com/bartreardon/Dialog-public/wiki/Experimental---Run-a-shell-command)
 
+[Sending updates to a running dialog](https://github.com/bartreardon/Dialog/wiki/Updating-Dialog-with-new-content--(v1.9.0))
+
