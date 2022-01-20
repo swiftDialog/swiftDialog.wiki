@@ -1,0 +1,33 @@
+**_This is preview content and is subject to change. Requires Dialog 1.9.0 Preview 3 or later_**
+
+Some dialog content can be updated on the fly after it has been launched. This is facilitated by sending commands to a command file which Dialog will read and interpret.
+
+Commands can be sent in the following manner:
+
+`/bin/echo "<command>: <value>" >> /var/tmp/dialog.log` 
+
+## Available Commands
+
+Commands take the same format as they would if used on the command line or via json input
+
+|Command|Effect|
+|---|-|
+|`title: <text>`.             |Updates the dialog title with the specified `<text>`|
+|`message: <text>`            |Updates the dialog title with the specified `<text>` (care must be taken sending newlines which should be escaped e.g. `\\n`.<br />Be cautious as `echo` in zsh will interpret the newlines. this can be avoided by using `/bin/echo` instead|
+|`progress: <int>`            |When Dialog is initiated with the `--progress` command line option, this will update the progress value|
+|`progresstext: <text>`       |Will update the label associated with the progress bar|
+|`button1: [disabled/enabled]`|Will enable or disable the default button|
+|`button1text: <text>`        |Changes the button 1 label to the value in `<text>`|
+|`button2text: <text>`        |Changes the button 2 label to the value in `<text>`|
+|`infobuttontext: <text>`     |Changes the info button label to the value in `<text>`|
+|`icon: <path/url>`           |Changes the displayed icon|
+
+## Additional Command line options
+
+The following command line options are also available for use
+
+|Command|Action|
+|-|-|
+|`--statuslogfile <path>`|Lets you provide an alternate path to read status commands from. The default is `/var/tmp/dialog.log`|
+|`--progress <int>`|Shows a progress bar with `<int>` number of increments.<br />The progress bar is updated by sending `progress: <int>` commands to the status log file.<br /><br />e.g. if you launch dialog with `--progress 100` then sending a `progress: 20` command will set the progress bar 20 increments|
+|`--blurscreen`|Will blur out the screen contents behind the dialog window making them unavailable|
