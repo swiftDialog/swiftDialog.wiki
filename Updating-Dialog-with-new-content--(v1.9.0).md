@@ -14,6 +14,8 @@ Commands take the same format as they would if used on the command line or via j
 |---|-|
 |`title: <text>`.             |Updates the dialog title with the specified `<text>`|
 |`message: <text>`            |Updates the dialog title with the specified `<text>` (care must be taken sending newlines which should be escaped e.g. `\\n`.<br />Be cautious as `echo` in zsh will interpret the newlines. this can be avoided by using `/bin/echo` instead|
+|`image: <path/url>`          |Displays the selected image|
+|`imagecaption: <text>`       |Displays the specified text underneath any displayed image|
 |`progress: <int>/<text>`     |When Dialog is initiated with the `--progress` command line option, this will update the progress value<br />If an integer value is sent, this will move the progress bar to that value of steps<br />Other options are: <br /> * `increment` - increments the progress by one<br /> * `reset` - resets the progress bar to 0<br /> * `complete` - maxes out the progress bar|
 |`progresstext: <text>`       |Will update the label associated with the progress bar|
 |`button1: [disable/enable]`  |Will enable or disable the default button|
