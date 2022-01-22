@@ -21,6 +21,7 @@ Commands take the same format as they would if used on the command line or via j
 |`button2text: <text>`        |Changes the button 2 label to the value in `<text>`|
 |`infobuttontext: <text>`     |Changes the info button label to the value in `<text>`|
 |`icon: <path/url>`           |Changes the displayed icon|
+|`quit:                       |Quits dialog with exit code 5|
 
 ## Additional Command line options
 
