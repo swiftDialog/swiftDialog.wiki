@@ -10,7 +10,7 @@ Commands can be sent in the following manner:
 
 Commands take the same format as they would if used on the command line or via json input
 
-|Command|Effect|
+|Command &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Effect|
 |---|-|
 |`title: <text>`.             |Updates the dialog title with the specified `<text>`|
 |`message: <text>`            |Updates the dialog title with the specified `<text>` (care must be taken sending newlines which should be escaped e.g. `\\n`.<br />Be cautious as `echo` in zsh will interpret the newlines. this can be avoided by using `/bin/echo` instead|
