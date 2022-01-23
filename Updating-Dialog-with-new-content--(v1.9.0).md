@@ -34,3 +34,4 @@ The following command line options are also available for use
 |`--commandfile <path>`|Lets you provide an alternate path to read status commands from. The default is `/var/tmp/dialog.log`|
 |`--progress <int>`|Shows a progress bar with `<int>` number of increments.<br /><br />The progress bar is updated by sending `progress: ...` commands to the status log file.<br />e.g. if you launch dialog with `--progress 100` then sending a `progress: 20` command will set the progress bar 20 increments<br /><br />Specifying no value for `<int>` will start the progress bar in indeterminate mode with a default step count of 100 |
 |`--blurscreen`|Will blur out the screen contents behind the dialog window making them unavailable|
+|`--button1disabled`|Will disable button1 on launch|
