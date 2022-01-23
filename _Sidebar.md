@@ -15,6 +15,8 @@
 
 [Text Entry](https://github.com/bartreardon/Dialog-public/wiki/Textfields)
 
+[Checkboxes](https://github.com/bartreardon/Dialog/wiki/Checkboxes)
+
 [Timer with Progress Bar](https://github.com/bartreardon/Dialog-public/wiki/Timer-and-Progress-Bar)
 
 [Window Size and Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Window-Size-and-Behaviour)
