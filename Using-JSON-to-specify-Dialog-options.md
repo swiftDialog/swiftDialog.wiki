@@ -42,12 +42,12 @@ Checkboxes can be specified as check and/or disabled. The default is `"disabled"
 ```json
 {
   "checkbox" : [
-	  {"label" : "Option 1", "checked" : true, "disabled" : true},
-	  {"label" : "Option 2", "checked" : true},
-	  {"label" : "Option 3", "checked" : false},
-	  {"label" : "Option 4", "checked" : true, "disabled" : true},
-	  {"label" : "Option 5", "checked" : false},
-	  {"label" : "Option 6", "checked" : true}
+	  {"label" : "Option 1", "checked" : true, "disabled" : true },
+	  {"label" : "Option 2", "checked" : true },
+	  {"label" : "Option 3", "checked" : false },
+	  {"label" : "Option 4", "checked" : true, "disabled" : true },
+	  {"label" : "Option 5", "checked" : false },
+	  {"label" : "Option 6", "checked" : true }
 	]
 }
 ```
