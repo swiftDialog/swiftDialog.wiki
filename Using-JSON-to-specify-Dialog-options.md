@@ -37,6 +37,21 @@ For example to specify multiple images and image captions, use a `image` array w
 }
 ```
 
+Checkboxes can be specified as check and/or disabled. The default is `"disabled" : false` and doesn't need to be specified
+
+```json
+{
+  "checkbox" : [
+	  {"label" : "Option 1", "checked" : true, "disabled" : true},
+	  {"label" : "Option 2", "checked" : true},
+	  {"label" : "Option 3", "checked" : false},
+	  {"label" : "Option 4", "checked" : true, "disabled" : true},
+	  {"label" : "Option 5", "checked" : false},
+	  {"label" : "Option 6", "checked" : true}
+	]
+}
+```
+
 For multiple `textfield` options, specify a single textfield with the names of the fields as an array
 
 ```json
