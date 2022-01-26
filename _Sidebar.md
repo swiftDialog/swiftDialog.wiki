@@ -40,3 +40,7 @@
 
 [Sending updates to a running dialog](https://github.com/bartreardon/Dialog/wiki/Updating-Dialog-with-new-content--(v1.9.0))
 
+## Demo
+
+https://github.com/bartreardon/Dialog/wiki/Demo-Script---Select-and-Install-Applications
+
