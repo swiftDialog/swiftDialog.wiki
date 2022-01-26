@@ -3,11 +3,10 @@ Dialog is pretty boring by itself. Use the following commandline options to spru
 you can also optionally configure dialog using [JSON](https://github.com/bartreardon/Dialog/wiki/Using-JSON-to-specify-Dialog-options) 
 
     
-    Dialog version 1.8.0 ©2021 Bart Reardon
+**Dialog version 1.9.0 ©2022 Bart Reardon**
 
-    OPTIONS:
 
-    ** Basic Options - - - - - - - - - - - - - - - -
+## Basic Options
 
     -t, --title <text>
                 Set the Dialog title
@@ -162,6 +161,10 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
                 Command input and output is not sanitised or checked.
                 If your command fails, Dialog still exits 0
 
+    --button1disabled
+                Launches dialig with button1 disabled
+                To re-enable, send `buton1: enable` to the dialog command file.
+
     -2, --button2
                 Displays button2 with default label of "Cancel"
         OR
@@ -192,11 +195,22 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
                 Will tell Dialog to quit when the info button is selected
                 Return code when actioned is 3
 
-** Advanced Options - - - - - - - - - - - - - - - -
+## Advanced Options
 
     -f, --fullscreen
                 Uses full screen view.
-                In this view, only banner, title, icon and message are visible.
+                In this view, only banner, title, icon and the message area are visible.
+
+    --blurscreen
+                Will blur the background of the display while dialog is showing
+
+    --progress <int>
+                Makes an interactive progress bar visible with <int> steps.
+                To increment the progress bar send "progress: <int>" command to the dialog command file
+
+    --commandfile <file>
+                Sets the path to the command file Dialog will read from to receive updates
+                Default file is /var/log/dialog.log
 
     -n, --bannerimage <file> | <url>
                 Shows a banner image at the top of the dialog
@@ -229,11 +243,19 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
                 Present a textfield with the specified label
                 When Dialog exits the contents of the textfield will be presented as <text> : <user_input>
                 in plain or as json using [-j, --json] option
-                Multiple textfields can be specified (up to 8).
+                Multiple textfields can be specified as required.
+
+    --checkbox <text>
+                Present a checkbox with the specified label
+                When Dialog exits the status of the checkbox will be presented as <text> : [true|false]
+                in plain or as json using [-j, --json] option
+                Multiple checkboxes can be specified as required.
 
 
     -bg, --background <file>
                 Displays the selected file as a background image.
+                If the image is larger than the default dialog size (820x380) and no window size options are given (specifically window height),
+                the dialog window height will be adjusted so the image fills the entire window width, 820 by default or if specified using --width
 
     -ba, --bgalpha <number>
                 Number between 0 and 1
@@ -285,10 +307,46 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
     -s, --small
                 Makes the dialog 25% smaller. Less room for message text.
 
-
     -j, --json
                 Outputs any results in json format for easier processing
                 (for dropdown item selections and textfield responses)
+
+    --jsonfile <file>
+                Use JSON formatted data file as input instead of command line paramaters
+
+                Uses the same naming convention as the long form command line options
+                e.g.
+                {
+                    "title" : "Title here",
+                    "message" : "Message here"
+                }
+
+                "image" and "checkbox" can accept an array of multiple values
+                e.g.
+                {
+                    "checkbox" : [{
+                        "label" : "Option 1",
+                        "checked" : true,
+                        "disabled" : true
+                    },
+                    ...]
+                    "image": [{
+                        "imagename": "<image>",
+                        "caption": "<caption>"
+                    },
+                    ...]
+                }
+
+                "textfield" can specify multiple valuse as a simple array:
+                e.g.
+                {
+                    "textfield": ["Text Entry 1", "Text Entry 2", "Text Entry 3"]
+                }
+
+    --jsonstring <text>
+                Same data format as --jsonfile but passed in as a string on the command line without
+                requiring an intermediate file.
+                
 
     -d, --ignorednd
                 Will ignore user Do Not Disturb setting
