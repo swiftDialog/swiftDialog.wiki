@@ -42,5 +42,5 @@
 
 ## Demo
 
-https://github.com/bartreardon/Dialog/wiki/Demo-Script---Select-and-Install-Applications
+[Select and Install Applications](https://github.com/bartreardon/Dialog/wiki/Demo-Script---Select-and-Install-Applications)
 
