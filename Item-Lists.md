@@ -45,5 +45,14 @@ Clearing a list removes all entries and statuses associated with it.
 
 ## Example
 
+
+`echo "list: Test item 1, Test item 2, Test item 3" >> /var/tmp/dialog.log`
+
+`echo "listitem: Test item 1: Complete ✅" >> /var/tmp/dialog.log`
+
+`echo "listitem: Test item 2: There was an error processing this item ❌" >> /var/tmp/dialog.log`
+
+`echo "listitem: Test item 3: wait" >> /var/tmp/dialog.log`
+
 ![image](https://user-images.githubusercontent.com/3598965/151486051-967e760e-f164-467f-8bd6-dcccba3c7504.png)
 
