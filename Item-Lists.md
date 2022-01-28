@@ -1,0 +1,49 @@
+(v1.9.1+)
+
+Item lists let you display a reasonable number of items in an ordered list. If the list extends beyond the visible area, the list becomes scrollable.
+
+Lists can be present on a dialog with any of the existing options except for images which use the entire message display.
+
+There are three ways to create an Item list:
+
+### Command line
+
+Specify one or more `--listitem <text>` entries as a command line argument. The list will be constructed in the order given
+
+### JSON
+
+When using JSON as a configuration source, specify items as a one dimensional array
+
+```json
+{
+  "listitem" : ["Item 1", "Item 2", "Item 3"]
+}
+```
+
+### As a command sent to the command file
+
+Send items as coma separated values
+
+`echo "list: Item 1, Item 2, Item 3" >> /var/tmp/dialog.log`
+
+
+## Updating an existing list
+
+Entries in an already displayed list can be updated with a status by sending commands to the command file.
+
+The format required is `echo list: <list name>: <status text> >> /var/tmp/dialog.log`
+
+ - `<list name>` must match the list item name and is case sensitive
+ - `<status text>` can be any unicode text string
+  - If sent the status `wait` then a wait indicator will be shown instead of text
+
+## Removing a list
+
+An existing list can be removed by sending the command `list: clear` to the command file.
+
+Clearing a list removes all entries and statuses associated with it.
+
+## Example
+
+![image](https://user-images.githubusercontent.com/3598965/151486051-967e760e-f164-467f-8bd6-dcccba3c7504.png)
+
