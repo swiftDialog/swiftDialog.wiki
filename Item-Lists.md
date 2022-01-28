@@ -7,11 +7,11 @@ Lists can be present on a dialog with any of the existing customisation options 
 <hr />
 There are three ways to create an Item list:
 
-### Command line
+### 1) Command line
 
 Specify one or more `--listitem <text>` entries as a command line argument. The list will be constructed in the order given
 
-### JSON
+### 2) JSON
 
 When using JSON as a configuration source, specify items as a one dimensional array
 
@@ -21,7 +21,7 @@ When using JSON as a configuration source, specify items as a one dimensional ar
 }
 ```
 
-### As a command sent to the command file
+### 3) As a command sent to the command file
 
 Send items as coma separated values
 
