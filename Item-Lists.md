@@ -2,8 +2,9 @@
 
 Item lists let you display a reasonable number of items in an ordered list. If the list extends beyond the visible area, the list becomes scrollable.
 
-Lists can be present on a dialog with any of the existing options except for images which use the entire message display.
+Lists can be present on a dialog with any of the existing customisation options except for images which use the entire message display.
 
+<hr />
 There are three ways to create an Item list:
 
 ### Command line
