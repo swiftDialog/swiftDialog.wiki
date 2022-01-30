@@ -1,14 +1,16 @@
 **_This is preview content and is subject to change. Requires Dialog 1.9.0 Preview 3 or later_**
 
 Some dialog content can be updated on the fly after it has been launched. This is facilitated by sending commands to a command file which Dialog will read and interpret.
-<br /><br />
 
-> **Dialog will need to be launched in the background in order for you to be able to send commands to it (assuming you're calling and commanding dialog from the same script. <br />
-To do this and allow time for dialog to initiate before sending commands, use the following: <br />
-`/usr/local/bin/dialog & sleep 0.1` <br />
-This will launch dialog, background it and sleep for 100 milliseconds which should be enough time to avoid any race conditions. <br />**
+<hr />
 
-<br /><br />
+Dialog will need to be launched in the background in order for you to be able to send commands to it (assuming you're calling and commanding dialog from the same script. To do this and allow time for dialog to initiate before sending commands, use the following:
+
+`/usr/local/bin/dialog & sleep 0.1`
+
+This will launch dialog, background it and sleep for 100 milliseconds which should be enough time to avoid any race conditions.
+
+
 Commands can be sent in the following manner:
 
 `/bin/echo "<command>: <value>" >> /var/tmp/dialog.log` 
