@@ -14,6 +14,11 @@ Use this option to force the dialog window to be always on top.
 
 Use this option to allow the window to be dragged around the screen.
 
+`--position [topleft | left | bottomleft | top | center/centre | bottom | topright | right | bottomright]`
+
+Positions the dialog window a the the defined location on the screen
+
+
 ## Window Size
 
 You can change the size to be larger or smaller than the default depending if you have more or less to say in your message or want to display different sizes on different sized displays.
