@@ -136,3 +136,13 @@ Changes the icon position to be centred
 Can also be changed using the command file while swiftDialog is running
 
 `echo "icon: centre" >> /var/tmp/dialog.log`
+
+## Hiding the icon
+
+The icon can be removed entirely with either one of the following commands:
+
+`--hideicon`
+
+or
+
+`--icon none` (v1.10+)
