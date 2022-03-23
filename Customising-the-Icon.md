@@ -17,30 +17,30 @@ Example:
 `-i /path/to/some/image.png`
 
 ## Basic Use
-Dialog accepts images in `png` and `jpg` formats and displays the specified image in the icon display area.
+swiftDialog accepts images in `png` and `jpg` formats and displays the specified image in the icon display area.
 
-![Dialog showing image display area](https://user-images.githubusercontent.com/3598965/111853717-4e6c6080-8970-11eb-94cf-d1ca3b2805b4.png)
+![swiftDialog showing image display area](https://user-images.githubusercontent.com/3598965/111853717-4e6c6080-8970-11eb-94cf-d1ca3b2805b4.png)
 
 Images will be resized to fit the image display area which is 170pt wide by 260pt high. 
 
 `png` is preferred however if `jpg` is specified the images will be presented with slightly rounded corners for a less harsh look.
 
-![Dialog showing image display area with rounded corners](https://user-images.githubusercontent.com/3598965/111853793-912e3880-8970-11eb-852f-3d5f7e5d2119.png)
+![swiftDialog showing image display area with rounded corners](https://user-images.githubusercontent.com/3598965/111853793-912e3880-8970-11eb-852f-3d5f7e5d2119.png)
 
 ## Slightly more advanced use
-Dialog will accept an Application path and will use the applications icon as the image.
+swiftDialog will accept an Application path and will use the applications icon as the image.
 
 e.g. `--icon /Applications/Safari.app`
-![Dialog showing image display area using Application icon](https://user-images.githubusercontent.com/3598965/111853901-e36f5980-8970-11eb-80e2-c3fca298627d.png)
+![swiftDialog showing image display area using Application icon](https://user-images.githubusercontent.com/3598965/111853901-e36f5980-8970-11eb-80e2-c3fca298627d.png)
 
-Dialog will also accept a URL to an image resource.
+swiftDialog will also accept a URL to an image resource.
 
 e.g. `--icon "https://user-images.githubusercontent.com/3598965/111854068-84f6ab00-8971-11eb-935b-487f1a15b91f.png"`
-![Dialog displaying image from URL resource](https://user-images.githubusercontent.com/3598965/111854089-a5bf0080-8971-11eb-95fe-a720206bb10a.png)
+![swiftDialog displaying image from URL resource](https://user-images.githubusercontent.com/3598965/111854089-a5bf0080-8971-11eb-95fe-a720206bb10a.png)
 
 ## Built in icons
 
-Dialog has several built in icons that can be used with the `--icon` option
+swiftDialog has several built in icons that can be used with the `--icon` option
 
 `--icon info`
 
@@ -56,7 +56,7 @@ Dialog has several built in icons that can be used with the `--icon` option
 
 ## Using SF Symbols
 
-Dialog can also display any SF Symbol iconography https://developer.apple.com/sf-symbols/
+swiftDialog can also display any SF Symbol iconography https://developer.apple.com/sf-symbols/
 
 When Specifying SF Symbols for icon or overlay icon, additional parameters for colour and weight are available:
 
@@ -84,7 +84,7 @@ e.g. `dialog -s -i SF=airplane.circle.fill,colour=auto`
 
 ![image](https://user-images.githubusercontent.com/3598965/126090330-8dc612a9-419c-40f9-99e2-caf41d07903e.png)
 
-# Icon Overlays
+## Icon Overlays
 
 Use the `-y` or `--overlayicon ` command line option to specify what icon or image you would like as an overlay to the main icon.
 
@@ -108,7 +108,7 @@ Example 2:
 
 ![Chrome Icon with warning overlay](https://user-images.githubusercontent.com/3598965/111888622-2e9d7100-8a32-11eb-9693-e53bb2f42692.png)
 
-# Icon Size (new in v1.8.0)
+## Icon Size (new in v1.8.0)
 
 `--iconsize <float>` Will re-size the icon to the specified width. The default width is `170`
 
@@ -125,3 +125,14 @@ Example 2:
 
 ![image](https://user-images.githubusercontent.com/3598965/137573587-0e11823b-dc12-4756-ab4c-8442c4d5f050.png)
 
+## Icon Position (1.10+)
+
+`--centreicon` or `--centericon`
+
+Changes the icon position to be centred 
+
+![image](https://user-images.githubusercontent.com/3598965/159693524-551b863d-33db-4af0-b971-a9a08161d525.png)
+
+Can also be changed using the command file while swiftDialog is running
+
+`echo "icon: centre" >> /var/tmp/dialog.log`
