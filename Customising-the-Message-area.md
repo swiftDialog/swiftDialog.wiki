@@ -94,7 +94,11 @@ Example: `--title "Video Demo" --video /Users/Shared/Videos/day4session3.mp4`
 
 ![image](https://user-images.githubusercontent.com/3598965/138063195-19011cc7-840f-4701-9209-8405ffabcbeb.png)
 
-## Modifying message font, colour and size (v1.8.0+)
+## Modifying message font, colour, size and alignment (v1.8.0+)
+
+`--alignment [left | centre | center | right]`
+
+Set the message alignment. Default is 'left'
 
 `--messagefont <text>`
                 
