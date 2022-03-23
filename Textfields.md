@@ -75,3 +75,54 @@ Favourite Colour : Red
 }
 ```
 
+## Textfields Properties (v1.10+)
+
+Textfields can have one or more of three properties:
+
+ - `secure`
+ - `required`
+ - `prompt` (only available in macOS 12+)
+
+#### Secure
+
+`secure` creates a field that hides the input as it is being typed. A lock icon indicates a field has this property.
+
+_as a note of caution, if using a secure field to accept passwords, be aware that the entered string will still appear in cleartext when returned to stdout_ 
+
+![image](https://user-images.githubusercontent.com/3598965/159697347-e1c5d102-2064-4f8d-a767-a17ef0ed6c7e.png)
+
+#### Required
+
+`required` creates a field that must be filled in before swiftDialog will exit. If a field is not filled, a highlight will appear indicating which field(s) require input. The title will be appended with an `*` character and the text `Required fields` will appear as a subtext to the list of text fields.
+
+![image](https://user-images.githubusercontent.com/3598965/159698383-db0647f3-ddbd-43cf-ac85-78814cf0c070.png)
+
+
+![image](https://user-images.githubusercontent.com/3598965/159698462-a9199a76-4bcf-4825-908c-48845a6c6cb2.png)
+
+#### Prompt
+
+`prompt="<prompt_text>` will inset some prompt text into the textfield. This text is not returned to stdout and disappears once you start typing in the text field area
+
+![image](https://user-images.githubusercontent.com/3598965/159698757-80fb613e-05e9-461a-a257-c18c6630520e.png)
+
+** Prompt text is macOS 12 only and is not supported on secure fields.
+
+
+### Use
+
+The added properties are optional and can be invoked on the command line with:
+
+`--textfield <field_label>,secure,required,prompt="<promt_text>"`
+
+or in json with:
+
+```json
+{
+  "textfield" : [
+    {"title" : "<field_label>", "secure" : true, "required" : true, "prompt" : "<prompt_text>" }
+  ]
+}
+```
+
+ 
