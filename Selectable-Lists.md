@@ -70,3 +70,48 @@ pass through grep and awk to obtain the value you want to process
 or
 
 ` | grep "SelectedIndex" | awk -F ": " '{print $NF}'`
+
+## Adding multiple select lists (v1.10+)
+
+To add multiple select lists, simply specify multiple instances of `--selectvalues` `--selecttitle` and `--selectdefault`. The title and default will be assigned in the order they are given.
+
+### json format
+
+the json format give a more robust way to specify multiple select lists using the `selectitems` key followed by an array, creating the various lists of items and specifying any defaults.
+
+The format is as follows:
+
+```json
+"selectitems" : [
+    {"title" : "Select 1", "values" : ["one","two","three"]},
+    {"title" : "Select 2", "values" : ["red","green","blue"], "default" : "red"}
+]
+```
+
+![image](https://user-images.githubusercontent.com/3598965/159696316-72484fd8-b7a5-45c1-b27c-0bf30fb14ede.png)
+
+### multi select output
+
+when using multiple select lists the output is modified to allow parsing the various named lists. for example, if using the json above and selecting "two" and "red" will result in the following output:
+
+```
+Select 1 : two
+Select 1 index : 1
+Select 2 : red
+Select 2 index : 0
+```
+
+if sending output in json format it would result in the following:
+
+```json
+{
+  "Select 1" : {
+    "selectedIndex" : 1,
+    "selectedValue" : "two"
+  },
+  "Select 2" : {
+    "selectedIndex" : 0,
+    "selectedValue" : "red"
+  }
+}
+```
