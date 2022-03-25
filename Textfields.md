@@ -111,7 +111,7 @@ _as a note of caution, if using a secure field to accept passwords, be aware tha
 
 ### Use
 
-The added properties are optional and can be invoked on the command line with:
+The added properties are optional and can be invoked on the command line by separating the properties with a comma (no spaces). For example:
 
 `--textfield <field_label>,secure,required,prompt="<promt_text>"`
 
