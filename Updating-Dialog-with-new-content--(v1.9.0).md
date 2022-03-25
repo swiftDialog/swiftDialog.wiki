@@ -21,8 +21,8 @@ Commands take the same format as they would if used on the command line or via j
 
 |Command &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Effect|
 |---|-|
-|`title: <text>`.             |Updates the dialog title with the specified `<text>`|
-|`title: none`.             |Hides the title area|
+|`title: <text>`             |Updates the dialog title with the specified `<text>`|
+|`title: none`.            |Hides the title area|
 |`message: <text>`            |Updates the dialog title with the specified `<text>` (care must be taken sending newlines which should be escaped e.g. `\\n`.<br />Be cautious as `echo` in zsh will interpret the newlines. this can be avoided by using `/bin/echo` instead|
 |`image: <path/url>`          |Displays the selected image|
 |`imagecaption: <text>`       |Displays the specified text underneath any displayed image|
