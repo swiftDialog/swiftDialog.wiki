@@ -29,6 +29,7 @@ Commands take the same format as they would if used on the command line or via j
 |`progress: <int>/<text>`     |When Dialog is initiated with the `--progress` command line option, this will update the progress value<br />If an integer value is sent, this will move the progress bar to that value of steps<br />Other options are: <br /> * `increment` - increments the progress by one<br /> * `reset` - resets the progress bar to 0<br /> * `complete` - maxes out the progress bar|
 |`progresstext: <text>`       |Will update the label associated with the progress bar|
 |`list: <text/csv>`           |Create a list from the provided comma separated items|
+|`list: clear`           |Clears the list and removes it from display|
 |`listitem: <item>: [<text>/wait]` |Update the named item with the additional status text `<text>` or display a spinning wait cursor|
 |`button1: [disable/enable]`  |Will enable or disable the default button|
 |`button1text: <text>`        |Changes the button 1 label to the value in `<text>`|
