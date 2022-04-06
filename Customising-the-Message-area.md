@@ -112,9 +112,9 @@ Lets you modify the message text of the dialog. Can accept up to three parameter
                                      
 `size=<float>` accepts any float value (e.g. 15.7, 20, 32.0)
 
-`font=<fontname>` accepts a font name or family. list of available names can be determined from the macOS Font Book app or alternately, run dialog with the `--listfonts` parameter and it will print out a lost of font families and font names
+`name=<fontname>` accepts a font name or family. list of available names can be determined from the macOS Font Book app or alternately, run dialog with the `--listfonts` parameter and it will print out a lost of font families and font names
 
-**CAUTION** : Results may be unexpected when mixing font names and weights with markdown. For best results, only specify a font family, that way when using **bold** or _italics_, the markdown renderer will be able to use the correct font style. If you are specific about a font name, e.g. `font=Arial-BoldMT` then markdown will not render any additional modifications if they are not present in the font definition.
+**CAUTION** : Results may be unexpected when mixing font names and weights with markdown. For best results, only specify a font family, that way when using **bold** or _italics_, the markdown renderer will be able to use the correct font style. If you are specific about a font name, e.g. `name=Arial-BoldMT` then markdown will not render any additional modifications if they are not present in the font definition.
 
 `weight=<weight> accepts one of thin, light, regular, medium, heavy or bold. The default is regular
 
