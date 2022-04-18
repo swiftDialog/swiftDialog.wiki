@@ -44,5 +44,27 @@
 
 ## Examples
 
-[Select and Install Applications](https://github.com/bartreardon/swiftDialog/wiki/Demo-Script---Select-and-Install-Applications)
+[swiftDialog Scripts GitHub page](https://github.com/bartreardon/swiftDialog-scripts)
+
+## Examples from other admins
+
+### [Dan Snelson](https://github.com/dan-snelson/dialog-scripts)
+
+[Display Message](https://github.com/dan-snelson/dialog-scripts/tree/main/Display%20Message)
+
+[Setup You Mac](https://github.com/dan-snelson/dialog-scripts/tree/main/Setup%20Your%20Mac)
+
+### [Adam Codega](https://github.com/acodega/dialog-scripts)
+
+[MDM Apps Deploy](https://github.com/acodega/dialog-scripts/blob/main/MDMAppsDeploy.sh)
+
+[Computer NAme from Input](https://github.com/acodega/dialog-scripts/blob/main/computerNameFromInput.sh)
+
+[Dialog check and install](https://github.com/acodega/dialog-scripts/blob/main/dialogCheckFunction.sh)
+
+
+
+
+
+
 
