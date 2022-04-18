@@ -1,46 +1,48 @@
 ## Customisations
 
 
-[Title](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Title)
+[Title](https://github.com/bartreardon/swiftDialog/wiki/Customising-the-Title)
 
-[Message Display](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Message-area)
+[Message Display](https://github.com/bartreardon/swiftDialog/wiki/Customising-the-Message-area)
 
-[Icon](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Icon)
+[Icon](https://github.com/bartreardon/swiftDialog/wiki/Customising-the-Icon)
 
-[Displaying Banner Images](https://github.com/bartreardon/Dialog-public/wiki/Displaying-Banner-Images)
+[Displaying Banner Images](https://github.com/bartreardon/swiftDialog/wiki/Displaying-Banner-Images)
 
-[Buttons and Button Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Buttons-and-button-behaviour)
+[Buttons and Button Behaviour](https://github.com/bartreardon/swiftDialog/wiki/Buttons-and-button-behaviour)
 
-[Provide list of selectable items](https://github.com/bartreardon/Dialog-public/wiki/Selectable-Lists)
+[Provide list of selectable items](https://github.com/bartreardon/swiftDialog/wiki/Selectable-Lists)
 
-[Text Entry](https://github.com/bartreardon/Dialog-public/wiki/Textfields)
+[Text Entry](https://github.com/bartreardon/swiftDialog/wiki/Textfields)
 
 [Checkboxes](https://github.com/bartreardon/Dialog/wiki/Checkboxes)
 
-[Timer with Progress Bar](https://github.com/bartreardon/Dialog-public/wiki/Timer-and-Progress-Bar)
+[Timer with Progress Bar](https://github.com/bartreardon/swiftDialog/wiki/Timer-and-Progress-Bar)
 
-[Window Size and Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Window-Size-and-Behaviour)
+[Window Size and Behaviour](https://github.com/bartreardon/swiftDialog/wiki/Window-Size-and-Behaviour)
 
-[Full Screen](https://github.com/bartreardon/Dialog-public/wiki/Full-Screen)
+[Full Screen](https://github.com/bartreardon/swiftDialog/wiki/Full-Screen)
+
+[Lists](https://github.com/bartreardon/swiftDialog/wiki/Item-Lists)
 
 
 ## Operation
 
-[Command Line Options](https://github.com/bartreardon/Dialog-public/wiki/Command-Line-Options)
+[Command Line Options](https://github.com/bartreardon/swiftDialog/wiki/Command-Line-Options)
 
 [Setting options with JSON](https://github.com/bartreardon/Dialog/wiki/Using-JSON-to-specify-Dialog-options)
 
-[Capturing Dialog output](https://github.com/bartreardon/Dialog-public/wiki/Capturing-Dialog-output-for-further-processing)
+[Capturing Dialog output](https://github.com/bartreardon/swiftDialog/wiki/Capturing-Dialog-output-for-further-processing)
 
-[Use with Jamf Pro](https://github.com/bartreardon/Dialog-public/wiki/Example-Jamf-Scripts)
+[Use with Jamf Pro](https://github.com/bartreardon/swiftDialog/wiki/Example-Jamf-Scripts)
 
-[jamfHelper Support](https://github.com/bartreardon/Dialog-public/wiki/jamfHelper-support)
+[jamfHelper Support](https://github.com/bartreardon/swiftDialog/wiki/jamfHelper-support)
 
-[Experimental - Run a Shell Command](https://github.com/bartreardon/Dialog-public/wiki/Experimental---Run-a-shell-command)
+[Experimental - Run a Shell Command](https://github.com/bartreardon/swiftDialog/wiki/Experimental---Run-a-shell-command)
 
-[Sending updates to a running dialog](https://github.com/bartreardon/Dialog/wiki/Updating-Dialog-with-new-content--(v1.9.0))
+[Sending updates to a running dialog](https://github.com/bartreardon/swiftDialog/wiki/Updating-Dialog-with-new-content--(v1.9.0))
 
 ## Examples
 
-[Select and Install Applications](https://github.com/bartreardon/Dialog/wiki/Demo-Script---Select-and-Install-Applications)
+[Select and Install Applications](https://github.com/bartreardon/swiftDialog/wiki/Demo-Script---Select-and-Install-Applications)
 
