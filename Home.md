@@ -52,4 +52,4 @@ Support can be offered by [creating an issue](https://github.com/bartreardon/Dia
 
 # Contact
 
-You can reach the author over at the [Macadmins slack](https://www.macadmins.org/slack) in the #dialog channel (username @bartreardon - usually hanging out in #anzmac) however please limit any support queries or general questions to github, at the very least so your problem can be tracked and addressed. Thank you 😃
+You can reach the author over at the [Macadmins slack](https://www.macadmins.org/slack) in the #swiftdialog channel (username @bartreardon - usually hanging out in #anzmac) however please limit any support queries or general questions to github, at the very least so your problem can be tracked and addressed. Thank you 😃
