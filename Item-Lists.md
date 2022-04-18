@@ -15,11 +15,35 @@ Specify one or more `--listitem <text>` entries as a command line argument. The 
 
 When using JSON as a configuration source, specify items as a one dimensional array
 
+#### Basic
+
+The basic method is an easy way to initiate a list of items with no status set.
+
 ```json
 {
   "listitem" : ["Item 1", "Item 2", "Item 3"]
 }
 ```
+
+#### Advanced
+
+Advanced lets you initialise a list and optionally set a status and status text 
+
+```json
+{
+  "listitem" : [
+    {"title" : "Item One", "status" : "pending", "statustext" : "Pending"},
+    {"title" : "Item Two", "status" : "wait", "statustext" : "Waiting"},
+    {"title" : "Item Three", "status" : "success", "statustext" : "Winning"}
+  ]
+}
+```
+
+##### Status options
+
+The list items status can be one of `wait`, `success`, `fail`, `error` or `pending` and will display an apropriate icon in the status area.
+
+
 
 ### 3) As a command sent to the command file
 
@@ -32,11 +56,30 @@ Send items as coma separated values
 
 Entries in an already displayed list can be updated with a status by sending commands to the command file.
 
-The format required is `echo list: <list name>: <status text> >> /var/tmp/dialog.log`
+
+#### Basic
+
+The basic syntax required is:
+
+`echo list: <list name>: <status text> >> /var/tmp/dialog.log`
 
  - `<list name>` must match the list item name and is case sensitive
  - `<status text>` can be any unicode text string
-  - If sent the status `wait` then a wait indicator will be shown instead of text
+   - If sent one of the supported status keywords then a wait indicator will be shown instead of text
+  
+#### Advanced
+
+The advanced syntax lets you update the status text and status indicator as well as reference the list item by index. Keywords are separated in a comma separated list (this does mean that the `title` and `statustext` entries cannot contain text with a comma present):
+
+`listitem: [title: <title>|index: <index>], status: <status>, statustext: <text>`
+
+`<index>` starts at 0
+
+e.g.
+
+`listitem: index 0, status: complete, statustext: Item 1 on the list has completed`
+
+
 
 ## Removing a list
 
@@ -44,7 +87,7 @@ An existing list can be removed by sending the command `list: clear` to the comm
 
 Clearing a list removes all entries and statuses associated with it.
 
-## Example
+## Examples
 
 
 `echo "list: Test item 1, Test item 2, Test item 3" >> /var/tmp/dialog.log`
@@ -60,4 +103,8 @@ Then sending the following commands will update the list status
 `echo "listitem: Test item 3: wait" >> /var/tmp/dialog.log`
 
 ![image](https://user-images.githubusercontent.com/3598965/151486051-967e760e-f164-467f-8bd6-dcccba3c7504.png)
+
+#### Advanced JSON format
+
+![image](https://user-images.githubusercontent.com/3598965/163742836-22fd32e8-8010-467f-a518-b4d348619698.png)
 
