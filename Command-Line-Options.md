@@ -5,13 +5,15 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
     
 **Dialog version 1.9.0 ©2022 Bart Reardon**
 
+OPTIONS:
 
-## Basic Options
+## Basic Options 
 
     -t, --title <text>
                 Set the Dialog title
-                Text over 40 characters gets truncated
+                Text beyond the length of the title area will get truncated
                 Default Title is "An Important Message"
+                Use keyword "none" to disable the title area entirely
 
     --titlefont <text>
                 Lets you modify the title text of the dialog.
@@ -25,7 +27,7 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
 
                     size=<float>              - accepts any float value.
 
-                    font=<fontname>           - accepts a font name or family
+                    name=<fontname>           - accepts a font name or family
                                                 list of available names can be determined with --listfonts
 
                     weight=[thin | light | regular | medium | heavy | bold]
@@ -57,7 +59,7 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
 
                     size=<float>              - accepts any float value.
 
-                    font=<fontname>           - accepts a font name or family
+                    name=<fontname>           - accepts a font name or family
                                                 list of available names can be determined with --listfonts
 
                     weight=[thin | light | regular | medium | heavy | bold]
@@ -104,6 +106,9 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
     --iconsize
                 Will render the icon with the specified size.
                 Default size is 170
+
+    --centreicon
+                re-positions the icon to be in the centre, between the title and message areas
 
     -y, --overlayicon <file> | <url>
                 Set an image to display as an overlay to --icon
@@ -195,7 +200,7 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
                 Will tell Dialog to quit when the info button is selected
                 Return code when actioned is 3
 
-## Advanced Options
+## Advanced Options 
 
     -f, --fullscreen
                 Uses full screen view.
@@ -207,6 +212,10 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
     --progress <int>
                 Makes an interactive progress bar visible with <int> steps.
                 To increment the progress bar send "progress: <int>" command to the dialog command file
+
+    --progresstext <text>
+                Initiate the progress text are with some useful content.
+                To update progress text send "progresstext: <text>" command to the dialog command file
 
     --commandfile <file>
                 Sets the path to the command file Dialog will read from to receive updates
@@ -239,11 +248,33 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
 
                 Output of select items is only shown if Dialog's exit code is 0
 
-    --textfield <text>
+                Multiple dropdown caluse, titles and default selections can be specified as required.
+                Associations are made in the order they are presented on the command line
+                Or use json formatting for more direct control. for example:
+                
+                "selectitems" : [
+                    {"title" : "Select 1", "values" : ["one","two","three"]},
+                    {"title" : "Select 2", "values" : ["red","green","blue"], "default" : "red"}
+                ]
+
+                When using multiple dropdown lists, output will be in the form:
+                <title> : <value>
+                <title> index : <index_value>
+
+    --textfield <text>(,required,secure,prompt="<text>")
                 Present a textfield with the specified label
                 When Dialog exits the contents of the textfield will be presented as <text> : <user_input>
                 in plain or as json using [-j, --json] option
                 Multiple textfields can be specified as required.
+
+                Modifiers available to text fields are:
+                    secure   - Presends a secure input area. Contents of the textfield will not be shown on screen
+                    required - Dialog will not exit until the field is populated
+                    prompt   - Pre-fill the field with some prompt text (prompt text will not be returned, macOS 12+ only, macOS 11 safe)
+
+                modifiers can be combined e.g. --textfield <text>,secure,required
+                                           or  --textfield <text>,required,prompt="<text>"
+                (secure fields cannot have the prompt modifier applied)
 
     --checkbox <text>
                 Present a checkbox with the specified label
@@ -251,6 +282,38 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
                 in plain or as json using [-j, --json] option
                 Multiple checkboxes can be specified as required.
 
+    --listitem <text>
+                Creates a list item with the specified text as the item title.
+                Multiple items can be added by specifying --listitem multiple times
+
+                Alternatly, specify a list item with either of the follwoing JSON formats:
+                Simple:
+                {
+                  "listitem" : ["Item One", "Item Two", "Item Three", "Item Four", "Item Five"]
+                }
+
+                Advanced:
+                {
+                  "listitem" : [
+                    {"title" : "<text>", "status" : "<status>", "statustext" : "<text>"},
+                    {"title" : "<text>", "status" : "<status>", "statustext" : "<text>"}
+                  ]
+                }
+                
+                <status> can be one of "wait", "success", "fail", "error" or "pending"
+                and will display an apropriate icon in the status area.
+
+                Updates to items in the list can be sent to the command file specified by --commandfile:
+                Clear an existing list:
+                    list: clear
+                Create a new list:
+                    list: <csv>
+                Update a list item (simple):
+                    listitem: <title>: [<text>|<status>]
+                Update a list item (advanced):
+                    listitem: [title: <title>|index: <index>], status: <status>, statustext: <text>
+                
+                <index> starts at 0
 
     -bg, --background <file>
                 Displays the selected file as a background image.
@@ -373,3 +436,4 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
 
     --help
                 Prints this text
+
