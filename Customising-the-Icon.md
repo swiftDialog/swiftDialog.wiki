@@ -4,6 +4,9 @@
  - [Built in Icons](#built-in-icons)
  - [Using SF Symbols](#using-sf-symbols)
  - [Icon Overlays](#icon-overlays)
+ - [Icon Size](#icon-size-new-in-v180)
+ - [Hiding the Icon](#hiding-the-icon)
+ - [Setting Light or Dark mode icons](#setting-dark-or-light-icons-depending-if-the-ui-is-in-dark-mode-or-light-mode)
 
 ***
 
@@ -146,3 +149,50 @@ The icon can be removed entirely with either one of the following commands:
 or
 
 `--icon none` (v1.10+)
+
+## Setting dark or light icons depending if the UI is in dark mode or light mode
+
+Except for some SF Symbols, swiftDialog doesn't have any built in functionality for switching between dark and light mode icons.
+
+Setting icon based on UI settings though can be achieved in the calling script:
+
+**zsh / bash** (thanks to [mm2270](https://github.com/mm2270))
+
+```bash
+#!/bin/zsh
+
+icon_path_dark="/path/to/icondark.png"
+icon_path_lite="/path/to/iconlite.png"
+
+logged_in_user=$(/usr/sbin/scutil <<< "show State:/Users/ConsoleUser" | /usr/bin/awk '/Name :/ && ! /loginwindow/ {print $3}')
+
+os_color_mode=$(/usr/bin/defaults read /Users/$logged_in_user/Library/Preferences/.GlobalPreferences.plist AppleInterfaceStyle)
+
+if [ "$os_color_mode" = "Dark" ]; then
+	icon_path=$icon_path_dark
+else
+	icon_path=$icon_path_lite
+fi
+```
+
+or in python (thanks to [joncrain](https://github.com/joncrain))
+
+```python
+from Foundation import NSBundle
+
+def is_dark_mode():
+    appearanceBundle = NSBundle.bundleWithPath_(
+        "/System/Library/PreferencePanes/Appearance.prefPane"
+    )
+    appearanceShared = appearanceBundle.classNamed_("AppearanceShared")
+    app = appearanceShared.sharedAppearanceAccess()
+    if app.theme() == 1:
+        return False
+    else:
+        return True
+
+if is_dark_mode():
+    content["icon"] = "dark_icon.png"
+else:
+    content["icon"] = "light_icon.png"
+```
