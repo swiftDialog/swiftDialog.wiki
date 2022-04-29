@@ -25,6 +25,8 @@
 
 [Lists](https://github.com/bartreardon/swiftDialog/wiki/Item-Lists)
 
+[Modifying CMD+Q](https://github.com/bartreardon/swiftDialog/wiki/Modifying-command-q-behaviour)
+
 
 ## Operation
 
