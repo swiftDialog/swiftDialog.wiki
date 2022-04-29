@@ -11,11 +11,9 @@ Example:
 
 ## Basic Use
 
-Dialog accepts images in png and jpg formats and displays the specified image in the banner area. The banner image is 150pt high and spans the width of the dialog window. In conjunction with the `-s` or `--small` option the banner image is limited to 100pt high
+Dialog accepts images in png and jpg formats and displays the specified image in the banner area. The banner image is at most 150pt high and spans the width of the dialog window. In conjunction with the `-s` or `--small` option the banner image is limited to 100pt high
 
-The image display area ratio is 17:3. For best results, use an image size of `2125x375` or `2125x250` if displaying a small dialog window.
-
-Any size image can be used, however the image will be re-sized to fit width and height and is anchored on the 0,0 pixel. For example, if using an image 2200x375, the rightmost 75 pixels will be cropped out. Likewise using images with a height greater than 300 will result in the image below the first 300 pixels being cropped. 
+Any size image can be used. The image display area will adjust to the size of the banner image you wish to use, up to a maximum height of 150 points.
 
 ## Examples
 
