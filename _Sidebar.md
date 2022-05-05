@@ -68,6 +68,10 @@
 
 [swiftDialog scripts](https://github.com/joncrain/swiftDialog-scripts)
 
+### [James Smith](https://github.com/smithjw/)
+
+[swiftDialog speedy-prestage](https://github.com/smithjw/speedy-prestage-pkg/tree/feature/swiftDialog)
+
 
 
 
