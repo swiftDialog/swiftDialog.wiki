@@ -64,6 +64,10 @@
 
 [Dialog check and install](https://github.com/acodega/dialog-scripts/blob/main/dialogCheckFunction.sh)
 
+### [Jon Crain](https://github.com/joncrain/)
+
+[swiftDialog scripts](https://github.com/joncrain/swiftDialog-scripts)
+
 
 
 
