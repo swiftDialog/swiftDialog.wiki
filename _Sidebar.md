@@ -67,6 +67,11 @@
 ### [Jon Crain](https://github.com/joncrain/)
 
 [swiftDialog scripts](https://github.com/joncrain/swiftDialog-scripts)
+[DEP/ADE workflow](https://github.com/joncrain/swiftDialog-scripts/tree/main/depnotify-swiftdialog)
+[FileVault Alert](https://github.com/joncrain/swiftDialog-scripts/tree/main/fv_alert-swiftdialog)
+[Migration Assistant Alert](https://github.com/joncrain/swiftDialog-scripts/tree/main/ma_alert-swiftdialog)
+[Software Update](https://github.com/joncrain/swiftDialog-scripts/tree/main/nudge-swiftdialog)
+[MDM enrolment alert](https://github.com/joncrain/swiftDialog-scripts/tree/main/umad-swiftdialog)
 
 ### [James Smith](https://github.com/smithjw/)
 
