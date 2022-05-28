@@ -75,6 +75,16 @@ When Specifying SF Symbols for icon or overlay icon, additional parameters for c
        ** If used with a monochrome SF Symbol **
        ** it will default to black and will not respect dark mode **
 
+e.g. `dialog -s -i SF=airplane.circle.fill,colour=auto`
+
+![image](https://user-images.githubusercontent.com/3598965/126090330-8dc612a9-419c-40f9-99e2-caf41d07903e.png)
+
+Colour gradients can be set by adding the additional `colour2` or `color2` argument e.g. `SF=applelogo,colour=pink,colour2=purple`
+
+![image](https://user-images.githubusercontent.com/3598965/170815055-e943c2a4-e846-44d5-b323-bb8be1333438.png)
+
+SF Symbol Weight can be set with the `weight` argument
+
   `weight=<text>` accepts any of the following values:
    * thin (default)
    * light
@@ -82,10 +92,6 @@ When Specifying SF Symbols for icon or overlay icon, additional parameters for c
    * medium
    * heavy
    * bold
-
-e.g. `dialog -s -i SF=airplane.circle.fill,colour=auto`
-
-![image](https://user-images.githubusercontent.com/3598965/126090330-8dc612a9-419c-40f9-99e2-caf41d07903e.png)
 
 ## Icon Overlays
 
