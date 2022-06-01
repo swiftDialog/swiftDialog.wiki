@@ -1,4 +1,3 @@
-(New in v1.2.0)
 
 Dialog has the ability to take a list of values and display them as a dropdown with optional default selection.
 
@@ -71,13 +70,13 @@ or
 
 ` | grep "SelectedIndex" | awk -F ": " '{print $NF}'`
 
-## Adding multiple select lists (v1.10+)
+## Adding multiple select lists
 
 To add multiple select lists, simply specify multiple instances of `--selectvalues` `--selecttitle` and `--selectdefault`. The title and default will be assigned in the order they are given.
 
-### json format
+### json format ([for use with either `--jsonfile` or `--jsonstring` arguments](https://github.com/bartreardon/swiftDialog/wiki/Using-JSON-to-specify-Dialog-options))
 
-the json format give a more robust way to specify multiple select lists using the `selectitems` key followed by an array, creating the various lists of items and specifying any defaults.
+The json format give a more robust way to specify multiple select lists using the `selectitems` key followed by an array, creating the various lists of items and specifying any defaults.
 
 The format is as follows:
 

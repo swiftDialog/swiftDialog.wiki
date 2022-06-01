@@ -1,4 +1,3 @@
-**(v1.9.0+)**
 
 Checkboxes can be used to offer a number of options that can be selected or not and then processed.
 

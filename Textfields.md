@@ -1,4 +1,3 @@
-**(New from v1.5.0)**
 
 The `--textfield` option let you specify an area where the user can enter in some text before dismissing the dialog
 
@@ -75,13 +74,15 @@ Favourite Colour : Red
 }
 ```
 
-## Textfields Properties (v1.10+)
+## Textfields Properties
 
-Textfields can have one or more of three properties:
+Textfields can have one or more of the following properties:
 
  - `secure`
  - `required`
  - `prompt` (only available in macOS 12+)
+ - `regex`
+ - `regexerror`
 
 #### Secure
 
@@ -108,6 +109,21 @@ _as a note of caution, if using a secure field to accept passwords, be aware tha
 
 ** Prompt text is macOS 12 only and is not supported on secure fields.
 
+#### Regex and Regex Error
+
+`regex=<regular_expression>` will require that the textfeld match the expression.
+
+`regexerror=<text>` is the error message that will be presented if the text entered does not meet the regular expression requirements
+
+Example:
+
+`--textfield "Regex Test",prompt="Enter 5 digit product code",regex="\d{5}",regexerror="Code must be a five digit number"`
+
+![image](https://user-images.githubusercontent.com/3598965/171410790-c05c44d5-daf6-402d-9efc-0f331cb8945b.png)
+
+![image](https://user-images.githubusercontent.com/3598965/171410903-6355bd92-17ea-47ea-be5e-d229d96ae837.png)
+
+**NOTE:** Unless the regex allows it, using `regex` implies that the field cannot be empty and the error prompt will be displayed if and entry is not made.
 
 ### Use
 

@@ -70,10 +70,9 @@ When Specifying SF Symbols for icon or overlay icon, additional parameters for c
      `black`, `blue`, `gray`, `green`, `orange`, `pink`, `purple`, `red`, `white`, `yellow`
      default if option is invalid is system `primary` colour
 
-     Special colour `"auto"`.
-       When used with a multicolor SF Symbol, the symbols default colour scheem will be used
-       ** If used with a monochrome SF Symbol **
-       ** it will default to black and will not respect dark mode **
+Special colour `"auto"`.
+
+When used with a multicolor SF Symbol, the symbols default colour scheme will be used. If used with a monochrome SF Symbol it will default to black and will not respect dark mode.
 
 e.g. `dialog -s -i SF=airplane.circle.fill,colour=auto`
 
@@ -82,6 +81,10 @@ e.g. `dialog -s -i SF=airplane.circle.fill,colour=auto`
 Colour gradients can be set by adding the additional `colour2` or `color2` argument e.g. `SF=applelogo,colour=pink,colour2=purple`
 
 ![image](https://user-images.githubusercontent.com/3598965/170815055-e943c2a4-e846-44d5-b323-bb8be1333438.png)
+
+Multicolor SF Symbols can colourised using the `palette` argument, e.g. `SF=person.3.sequence.fill,palette=red,green,blue`
+
+![image](https://user-images.githubusercontent.com/3598965/171398294-0a74dcad-b5b2-4dd0-b320-c65d5d5e8d22.png)
 
 SF Symbol Weight can be set with the `weight` argument
 
@@ -117,7 +120,7 @@ Example 2:
 
 ![Chrome Icon with warning overlay](https://user-images.githubusercontent.com/3598965/111888622-2e9d7100-8a32-11eb-9693-e53bb2f42692.png)
 
-## Icon Size (new in v1.8.0)
+## Icon Size
 
 `--iconsize <float>` Will re-size the icon to the specified width. The default width is `170`
 
@@ -134,7 +137,7 @@ Example 2:
 
 ![image](https://user-images.githubusercontent.com/3598965/137573587-0e11823b-dc12-4756-ab4c-8442c4d5f050.png)
 
-## Icon Position (1.10+)
+## Icon Position
 
 `--centreicon` or `--centericon`
 
@@ -154,7 +157,7 @@ The icon can be removed entirely with either one of the following commands:
 
 or
 
-`--icon none` (v1.10+)
+`--icon none`
 
 ## Setting dark or light icons depending if the UI is in dark mode or light mode
 

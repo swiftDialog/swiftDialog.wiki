@@ -8,7 +8,7 @@ Example:
 
 `-t "An Important Message"`
 
-The title area is a fixed width bold area at the top of the Dialog window and can accept up to 40 characters of text including spaces. Text longer than 40 characters will be truncated
+The title area is a fixed width bold area at the top of the Dialog window. Text longer than the size of the window can display will be truncated
 
 ![image](https://user-images.githubusercontent.com/3598965/125153474-47739300-e197-11eb-8b46-85b3cb13194a.png)
 
@@ -48,10 +48,10 @@ Example 1: `--titlefont "colour=#00A4C7,weight=light,size=60"`
 
 This example sets the colour to the value `#00A4C7`, weight to `light` and the font size to `60` and will appear like so:
 
-![image](https://user-images.githubusercontent.com/3598965/125153426-ef3c9100-e196-11eb-9f55-a9b31e0b1409.png)
+![image](https://user-images.githubusercontent.com/3598965/171405145-60ba8f2c-1e9b-4c30-8c1a-ea6e75bde6fc.png)
 
 Example 2: `--titlefont "name=Chalkboard-Bold,colour=#D054A0,size=40"`
 
 This example sets the colour to the value `#D054A0 `, size to `40` and use the font name "Chalkboard-Bold":
 
-![image](https://user-images.githubusercontent.com/3598965/137573955-4e09550f-963f-432d-8a6a-968f8af9c4af.png)
+![image](https://user-images.githubusercontent.com/3598965/171405515-79784e11-6de6-4a8e-9314-448617886fa7.png)

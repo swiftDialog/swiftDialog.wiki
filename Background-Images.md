@@ -1,8 +1,8 @@
-`v1.7.2`
+## Background Images
 
 Images can be displayed in the background as part of the main dialog window which can be used to imprint a watermark or other image behind the regular dialog content.
 
-![image](https://user-images.githubusercontent.com/3598965/134165003-5cc40029-1a74-4163-865c-0630bc2ba7bb.png)
+![image](https://user-images.githubusercontent.com/3598965/171406081-8e9e5363-56fc-46f9-baa8-ff881a4a4af3.png)
 
 Backgrounds can be controlled with the following controls:
 
@@ -31,7 +31,7 @@ Sets the alpha or transparency of the background layer. Can be any number betwee
 -bp, --bgposition [topleft | left | bottomleft | top | center/centre | bottom | topright | right | bottomright]            
 ```
 
-Positions the background image in the window. Works best if the image dimensions are smaller than the main dialog window. Default position is `centre`
+Positions the background image in the window. Works best if the image dimensions are smaller than the main dialog window such as a company logo. Default position is `centre`
 
 
 ### --bgfill
