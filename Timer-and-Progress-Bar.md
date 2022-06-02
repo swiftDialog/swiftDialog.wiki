@@ -9,7 +9,6 @@ If used in conjuction with `--button1text` the default button will be displayed 
 
 <img width="727" alt="image" src="https://user-images.githubusercontent.com/3598965/129475759-9ba50127-8366-46a3-8288-780298142f09.png">
 
-## New in 1.8.0
 
 `--hidetimerbar` will hide the progress bar and countdown display. 
 

@@ -1,4 +1,3 @@
-**(v1.9.0+)**
 
 Instead of using numerous command line options for construction complex dialogs, you can use the `--jsonfile` or `--jsonstring` options to define parameters. 
 
