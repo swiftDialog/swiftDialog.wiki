@@ -79,7 +79,25 @@ e.g.
 
 `listitem: index 0, status: complete, statustext: Item 1 on the list has completed`
 
+New items can be appended to the end og an existing list with the `add:` command and items can be removed with the `delete:` command. When adding a row, status and statustext are optional.
 
+Examples:
+
+`echo "listitem: add, title: <title>, statustext: <text>, status: <status>" >> /var/tmp/dialog.log`
+
+delete by index: `echo "listitem: index: 0, delete:" >> /var/tmp/dialog.log`
+
+delete by title reference `echo "listitem: title: Some Row Title, delete:" >> /var/tmp/dialog.log` 
+
+It is possible to add or delete items in a list with no list currently visible.  
+
+## Showing or hiding a list
+
+List can be commanded to hide or show without affecting the contents of the list.
+
+show `echo "list: show`
+
+hide `echo "list: hide`
 
 ## Removing a list
 
