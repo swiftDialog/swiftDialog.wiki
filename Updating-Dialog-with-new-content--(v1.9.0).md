@@ -1,4 +1,3 @@
-**_This is preview content and is subject to change. Requires Dialog 1.9.0 Preview 3 or later_**
 
 Some dialog content can be updated on the fly after it has been launched. This is facilitated by sending commands to a command file which Dialog will read and interpret.
 
@@ -31,6 +30,9 @@ Commands take the same format as they would if used on the command line or via j
 |`list: <text/csv>`           |Create a list from the provided comma separated items|
 |`list: clear`           |Clears the list and removes it from display|
 |`listitem: <item>: [<text>/wait]` |Update the named item with the additional status text `<text>` or display a spinning wait cursor|
+|`listitem: add: title: <text>[, status: <status>, statustext: <text>]` |Add a new item to the end of the current list with the specified title and optionally status and status text|
+|`listitem: title: <text>: delete` |Delete an item by name|
+|`listitem: index: <index>: delete` |Delete an item by index number (starting at 0)|
 |`button1: [disable/enable]`  |Will enable or disable the default button|
 |`button1text: <text>`        |Changes the button 1 label to the value in `<text>`|
 |`button2text: <text>`        |Changes the button 2 label to the value in `<text>`|
