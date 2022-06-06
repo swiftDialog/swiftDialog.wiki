@@ -1,4 +1,3 @@
-## New in v1.7.0
 
 Dialog now has the ability to accept a basic subset jamfHelper format command line options with the new `--jh` flag.
 

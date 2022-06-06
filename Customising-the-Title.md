@@ -34,7 +34,7 @@ You can utilise one or more and the order in which they are specified is not imp
 
 `--titlefont "size=60"`
 
-#### Hiding the title area (v1.10+)
+#### Hiding the title area
 
 Use the keyword `none` to hide the title area. This will remove the title bar and the horizontal separator line
 
