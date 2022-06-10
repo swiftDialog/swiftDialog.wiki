@@ -104,6 +104,7 @@ Overlays are displayed at half the normal resolution and shifted to the bottom r
 
 Overlay icons take all the same image types and locations as the `--icon` parameter including built-ins and SF Symbols
 
+
 Example:
 
 `--icon caution --overlayicon /Applications/Safari.app`
@@ -119,6 +120,16 @@ Example 2:
 `-i /Applications/Google\ Chrome.app -y warning`
 
 ![Chrome Icon with warning overlay](https://user-images.githubusercontent.com/3598965/111888622-2e9d7100-8a32-11eb-9693-e53bb2f42692.png)
+
+### Overlay Background when using SF Symbols
+
+When using SF Symbols, a semi-transparant squircle is added to make the symbol stand out over the main icon as many symbols contain elements that don't work well as an overlay. 
+
+![image](https://user-images.githubusercontent.com/3598965/173157681-0dd05429-35db-4872-89a1-8a8e42bf44a4.png)
+
+The background appearance can be adjusted with a `bgcolor=` modifier and uses the same syntax wherever `color` can be set. You can also specify the special colour `bgcolor=none` if the overlay background is not desired.
+
+![image](https://user-images.githubusercontent.com/3598965/173157715-46fda24b-2cfb-417b-835a-ed452888546d.png)
 
 ## Icon Size
 
