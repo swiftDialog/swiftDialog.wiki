@@ -3,7 +3,9 @@ Instead of using numerous command line options for construction complex dialogs,
 
 The JSON format uses the same options as specified on the command line with a few exceptions and considerations.
 
-**Note: Command line options can be used in conjunction with a JSON file but any options defined in the file will take precedence.**
+**Note:** 
+ - **Command line options can be used in conjunction with JSON but any options defined in JSON will take precedence.**
+ - **To support literal `\n` characters in the message text, `--jsonstring` will expect JSON input to be on one continuous line**
 
 Example:
 
