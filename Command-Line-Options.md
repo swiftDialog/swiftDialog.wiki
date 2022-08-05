@@ -219,7 +219,7 @@ OPTIONS:
 
     --commandfile <file>
                 Sets the path to the command file Dialog will read from to receive updates
-                Default file is /var/log/dialog.log
+                Default file is /var/tmp/dialog.log
 
     -n, --bannerimage <file> | <url>
                 Shows a banner image at the top of the dialog
