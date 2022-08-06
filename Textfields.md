@@ -83,6 +83,9 @@ Textfields can have one or more of the following properties:
  - `prompt` (only available in macOS 12+)
  - `regex`
  - `regexerror`
+ - `editor`
+ - `fileselect`
+ - `filetype`
 
 #### Secure
 
@@ -125,6 +128,25 @@ Example:
 
 **NOTE:** Unless the regex allows it, using `regex` implies that the field cannot be empty and the error prompt will be displayed if and entry is not made.
 
+#### Editor
+
+`editor` will present a text field that is larger and can accept multiple lines of text if detailed responses are required.
+
+`--textfield "Editor Demo:,editor"`
+
+![image](https://user-images.githubusercontent.com/3598965/183249407-fced872d-6ade-4ed0-9598-4cbce7aeef0a.png)
+
+#### Fileselect and Filetype
+
+`fileselect` will add a "Select" button to the textfield to allow selection of a file using the standard file selection sheet. The path of the selected file will be placed into the contents of the textfield. No other action is taken on the file. 
+
+Optionally `filetype=<file_extension>` can limit the selection to only allowable filetypes. e.g. `filetype=png` would only allow files with the `.png` extension to be selected in the file selection sheet.
+
+
+`--textfield "Select a file,fileselect"`
+
+![image](https://user-images.githubusercontent.com/3598965/183249567-164131aa-5473-42b4-8d65-6780ae2513f9.png)
+
 ### Use
 
 The added properties are optional and can be invoked on the command line by separating the properties with a comma (no spaces). For example:
@@ -136,7 +158,9 @@ or in json with:
 ```json
 {
   "textfield" : [
-    {"title" : "<field_label>", "secure" : true, "required" : true, "prompt" : "<prompt_text>" }
+    {"title" : "<field_label>", "secure" : true, "required" : true, "prompt" : "<prompt_text>" },
+    {"title" : "<field_label>", "editor" : true },
+    {"title" : "<field_label>", "fileselect" : true, "filetype" : "<file_extension>" }
   ]
 }
 ```

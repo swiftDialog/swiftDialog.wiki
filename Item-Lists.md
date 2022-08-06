@@ -26,22 +26,25 @@ The basic method is an easy way to initiate a list of items with no status set.
 
 #### Advanced
 
-Advanced lets you initialise a list and optionally set a status and status text 
+Advanced lets you initialise a list and optionally set an icon, status and status text 
 
 ```json
 {
   "listitem" : [
-    {"title" : "Item One", "status" : "pending", "statustext" : "Pending"},
-    {"title" : "Item Two", "status" : "wait", "statustext" : "Waiting"},
-    {"title" : "Item Three", "status" : "success", "statustext" : "Winning"}
+    {"title" : "Item One", "icon" : "/path/to/image", "status" : "pending", "statustext" : "Pending"},
+    {"title" : "Item Two", "icon" : "/path/to/SomeApp.app", "status" : "wait", "statustext" : "Waiting"},
+    {"title" : "Item Three", "icon" : "https://some.url/image", "status" : "success", "statustext" : "Winning"}
   ]
 }
 ```
 
 ##### Status options
 
-The list items status can be one of `wait`, `success`, `fail`, `error` or `pending` and will display an apropriate icon in the status area.
+The list items status can be one of `wait`, `success`, `fail`, `error`, `pending` or `progress` and will display an apropriate icon in the status area.
 
+When using `progress` as a status, a circular progress counter will be displayed as the status icon. Appending a number, e.g.  `progress: 20` will animate the indicator to the appropriate position representing the percentage to be filled. The progress indicator accepts any values between `0` and `100`
+
+<img width="599" alt="image" src="https://user-images.githubusercontent.com/3598965/182604151-3eabe9b5-3f77-4949-9b88-c522676e3314.png">
 
 
 ### 3) As a command sent to the command file
