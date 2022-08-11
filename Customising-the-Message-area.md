@@ -117,10 +117,10 @@ Lets you modify the message text of the dialog. Can accept up to three parameter
 
 `weight=<weight> accepts one of thin, light, regular, medium, heavy or bold. The default is regular
 
-Example1: `"colour=#00A4C7,weight=light,size=40"`
+Example1: `"colour=#00A4C7,weight=medium,size=40"`
 
-![image](https://user-images.githubusercontent.com/3598965/137573341-60d94943-0087-4e28-a65d-2eabdc5a3e0b.png)
+![image](https://user-images.githubusercontent.com/3598965/184132608-43220184-d315-4a69-85c6-4a41adac2cb7.png)
 
 Example2: `"name=Chalkboard,colour=#FF3012,size=25"`
 
-![image](https://user-images.githubusercontent.com/3598965/137573359-1eda56d1-7c18-41e9-981c-d2253661adf7.png)
+![image](https://user-images.githubusercontent.com/3598965/184132857-81bf56db-4ca4-492a-a45e-ada971cd8b68.png)
