@@ -48,7 +48,7 @@ Support can be offered by [creating an issue](https://github.com/bartreardon/Dia
 
 ## Features that will probably not be added or have no plans to add
 
-* Notifications - You should look to either [Yo](https://github.com/sheagcraig/yo) or [Notifier](https://github.com/dataJAR/Notifier), both excellent notification apps.
+* Notifications - You should look to either [Yo](https://github.com/sheagcraig/yo) or [Notifier](https://github.com/dataJAR/Notifier), both excellent notification apps. (ok, I changed my mind on this one - Notifications will be a part of swiftDialog v2.0 coming soon)
 
 # Contact
 
