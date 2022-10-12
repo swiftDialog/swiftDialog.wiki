@@ -87,7 +87,18 @@ Videos can be displayed in place of a message. When specified, the default Dialo
     Video will start playing automatically on launch without requiring the user to press play
 ```
 
-Any video format supported by Quicktime should be viewable. If using a URL, the full path to the video resource must be used. **Youtube links or similar are not supported**.
+Any video format supported by Quicktime should be viewable. If using a URL, the full path to the video resource must be used.
+
+### Youtube support
+
+To embed a youtube video, put the following in your script:
+
+```bash
+youtubeID="OcMB_9w3Q5Q" # replace with the youtube ID of the video you want to play
+youtubeURL="https://www.youtube.com/embed/${youtubeID}?autoplay=1&controls=0&showinfo=0`
+
+dialog --video ${youtubeURL}
+```
 
 Example: `--title "Video Demo" --video /Users/Shared/Videos/day4session3.mp4`
 
