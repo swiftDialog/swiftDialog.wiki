@@ -89,6 +89,10 @@ Videos can be displayed in place of a message. When specified, the default Dialo
 
 Any video format supported by Quicktime should be viewable. If using a URL, the full path to the video resource must be used.
 
+Example: `--title "Video Demo" --video /Users/Shared/Videos/day4session3.mp4`
+
+![image](https://user-images.githubusercontent.com/3598965/138063195-19011cc7-840f-4701-9209-8405ffabcbeb.png)
+
 ### Youtube support
 
 To embed a youtube video, put the following in your script:
@@ -100,9 +104,6 @@ youtubeURL="https://www.youtube.com/embed/${youtubeID}?autoplay=1&controls=0&sho
 dialog --video ${youtubeURL}
 ```
 
-Example: `--title "Video Demo" --video /Users/Shared/Videos/day4session3.mp4`
-
-![image](https://user-images.githubusercontent.com/3598965/138063195-19011cc7-840f-4701-9209-8405ffabcbeb.png)
 
 ## Modifying message font, colour, size and alignment
 
