@@ -4,6 +4,9 @@
 [Title](https://github.com/bartreardon/swiftDialog/wiki/Customising-the-Title)
 
 [Message Display](https://github.com/bartreardon/swiftDialog/wiki/Customising-the-Message-area)
+ - [Markdown](https://github.com/bartreardon/swiftDialog/wiki/Customising-the-Message-area#markdown-support)
+ - [Images](https://github.com/bartreardon/swiftDialog/wiki/Customising-the-Message-area#displaying-images)
+ - [Video](https://github.com/bartreardon/swiftDialog/wiki/Customising-the-Message-area#displaying-videos)
 
 [Icon](https://github.com/bartreardon/swiftDialog/wiki/Customising-the-Icon)
 
