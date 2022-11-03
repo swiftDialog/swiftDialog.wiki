@@ -85,6 +85,10 @@
 
 [swiftDialog speedy-prestage](https://github.com/smithjw/speedy-prestage-pkg/tree/feature/swiftDialog)
 
+### [Thijs Xhaflaire](https://github.com/txhaflaire/)
+
+[Encrypt unencrypted removable storage devices](https://github.com/txhaflaire/DiskEncrypter)
+
 
 
 
