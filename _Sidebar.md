@@ -51,7 +51,7 @@
 
 [swiftDialog Scripts GitHub page](https://github.com/bartreardon/swiftDialog-scripts)
 
-## Examples from other admins
+## Links to third party examples
 
 ### [Dan Snelson](https://github.com/dan-snelson/dialog-scripts)
 
@@ -88,6 +88,10 @@
 ### [Thijs Xhaflaire](https://github.com/txhaflaire/)
 
 [Encrypt unencrypted removable storage devices](https://github.com/txhaflaire/DiskEncrypter)
+
+### [Second Son Consulting](https://www.secondsonconsulting.com/)
+
+[swiftDialog Examples](https://github.com/SecondSonConsulting/swiftDialogExamples)
 
 
 
