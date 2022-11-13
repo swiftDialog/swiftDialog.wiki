@@ -85,7 +85,7 @@ Install the standard swiftDialog app locally. This will install two files:
 
  4. Right click and select "Get Info" or select and press cmd+i
 
- 5. Select the Dialog icon representation in the infor window
+ 5. Select the Dialog icon representation in the info window
 
 ![Screenshot 2022-11-14 at 9 46 37 am](https://user-images.githubusercontent.com/3598965/201548612-0c68173c-f441-4fbe-bddf-5440b0d197f3.png)
 
