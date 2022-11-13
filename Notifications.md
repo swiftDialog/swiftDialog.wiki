@@ -60,7 +60,7 @@ _NOTE: At this time swiftDialog __does not support__ multiple notification types
 
 By default, notifications will use the default dwiftDialog icon. If you would like to re-brand then you can use the following steps:
 
-_NOTE: You will need to re-pack the application for deployment and possibly re-sign the package. Consult your MDM vendor or otherwise use your preferred method for single app deployment.
+_NOTE: You will need to re-pack the application for deployment and possibly re-sign the package. Consult your MDM vendor or otherwise use your preferred method for single app deployment._
 
 ### Prerequisites
 
