@@ -86,7 +86,7 @@ In addition to displaying the images statically, you can use `--autoplay <sec>` 
 
 New `--webcontent <url>` argument lets you display a web page within a dialog. 
 
-![image](https://user-images.githubusercontent.com/3598965/193171326-52cb519e-03d3-47dd-9c61-2881605d28e7.png)
+![image](https://user-images.githubusercontent.com/3598965/201512322-5e1a2b92-d1de-4786-bd42-40830bb49dd3.png)
 
 
 ## Displaying Videos
