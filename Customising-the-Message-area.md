@@ -93,16 +93,21 @@ Example: `--title "Video Demo" --video /Users/Shared/Videos/day4session3.mp4`
 
 ![image](https://user-images.githubusercontent.com/3598965/138063195-19011cc7-840f-4701-9209-8405ffabcbeb.png)
 
-### Youtube support
+### YouTube and Vimeo support (requires swiftDialog v2.0 or newer)
 
-To embed a youtube video, put the following in your script:
+To embed a YouTube or Vimeo video, you can pass in the video ID as a parameter to the `--video` command using the `youtubeid=` or `vimeoid=` prefix
 
-```bash
-youtubeID="OcMB_9w3Q5Q" # replace with the youtube ID of the video you want to play
-youtubeURL="https://www.youtube.com/embed/${youtubeID}?autoplay=1&controls=0&showinfo=0`
+The ID can usually be found in the URL on either YouTube or Vimeo
 
-dialog --video ${youtubeURL}
-```
+YouTube Example:
+
+`dialog --video youtubeid=XXXXXXXXXX` 
+
+Vimeo example:
+
+`dialog --video vimeoid=XXXXXXXXXX`
+
+_Note: for ID's of private Vimeo videos, you may also need to capture the additional information in the embed URL. This will be represented as additional `h=YYYYYYYY` - the full embed command for swiftDialog would therefore be `dialog --video "vimeoid=XXXXXXXXXX?h=YYYYYYYY"`._
 
 
 ## Modifying message font, colour, size and alignment
