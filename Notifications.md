@@ -55,3 +55,46 @@ When deploying swiftDialog via MDM it is preferred to deploy a mobileconfig that
 [swiftDialog.Alerts.mobileconfig.zip](https://github.com/bartreardon/swiftDialog/files/9996709/swiftDialog.Alerts.mobileconfig.zip)
 
 _NOTE: At this time swiftDialog __does not support__ multiple notification types nor does it support notification actions. These features may be available in a future release_
+
+## Updating the default notification icon
+
+By default, notifications will use the default dwiftDialog icon. If you would like to re-brand then you can use the following steps:
+
+_NOTE: You will need to re-pack the application for deployment and possibly re-sign the package. Consult your MDM vendor or otherwise use your preferred method for single app deployment.
+
+### Prerequisites
+
+ - Latest swiftDialog pkg 
+ - An appropriate replacement image
+
+Install the standard swiftDialog app locally. This will install two files:
+ - `/usr/local/bin/dialog`
+ - `/Library/Application Support/Dialog/Dialog.app`
+
+ ### Replacing the icon
+
+ 1. Open your replacement image in Preview
+
+<img src="https://user-images.githubusercontent.com/3598965/201548460-042b057f-3174-407e-ae42-0916c0a57cee.png" width="500" />
+
+ 2. Select Edit -> Copy or press cmd+c to copy the image into the clipboard
+
+ 3. Browse to `/Library/Application Support/Dialog/` in the Finder
+ 
+<img src="https://user-images.githubusercontent.com/3598965/201548259-99582cf5-e7e4-4d9e-abbb-5c46eada692d.png" width="500" />
+
+ 4. Right click and select "Get Info" or select and press cmd+i
+
+ 5. Select the Dialog icon representation in the infor window
+
+![Screenshot 2022-11-14 at 9 46 37 am](https://user-images.githubusercontent.com/3598965/201548612-0c68173c-f441-4fbe-bddf-5440b0d197f3.png)
+
+ 6. Select Edit -> Paste or press cmd+v to paste the image from the clipboard
+
+![Screenshot 2022-11-14 at 9 50 00 am](https://user-images.githubusercontent.com/3598965/201548685-72ac3b98-cc0b-4386-96c8-1bcde104979f.png)
+
+ 7. Verify the notification has updated to the correct icon
+
+ ![Screenshot 2022-11-14 at 9 55 20 am](https://user-images.githubusercontent.com/3598965/201548926-669bc9e0-8257-4bb1-ac1f-0e23ff82f378.png)
+
+ 8. Re-package and deploy swiftDialog using your preferred method, e.g. https://derflounder.wordpress.com/2013/11/03/re-packaging-installer-packages-with-packages/ 
