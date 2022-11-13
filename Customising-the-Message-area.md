@@ -44,6 +44,12 @@ In Markdown due to the [definition](https://daringfireball.net/projects/markdown
 
 Suffice to say, things can get a bit crazy so use markdown with caution
 
+## Message positioning 
+
+`--messagealignment` and `--messageposition` let you position where in the dialog the message appears. Useful for creating dialogs with the message centred vertically and horizontally.
+
+![image](https://user-images.githubusercontent.com/3598965/192680013-da9e86cb-c3a0-4257-9a0c-f9f137eb487e.png)
+
 ## Displaying Images
 
 Images can be displayed in place of a message
@@ -63,6 +69,11 @@ Example:
 
 <img width="932" alt="image" src="https://user-images.githubusercontent.com/3598965/129476046-5b0cdef0-346b-4af6-a0eb-e8e72c72715d.png">
 
+### Images in base64 format
+
+Wherever an image can be used, they can now be specified in base64. using the `base64=` prefix
+e.g. `--icon base64=<base64_text>`
+
 ### Multiple Images
 
 Specifying more than one `--image` will display the images in a carousel with next/previous chevrons and indication of which image in the sequence is being displayed.
@@ -70,6 +81,13 @@ Specifying more than one `--image` will display the images in a carousel with ne
 <img width="932" alt="image" src="https://user-images.githubusercontent.com/3598965/148642555-96247bff-8d95-414d-bf96-1fe28e27ed9c.png">
 
 In addition to displaying the images statically, you can use `--autoplay <sec>` to have the next image display after the specified number of seconds (default is 10). A progress indicator will show beneath the image display to indicate when the next transition will occur. After the last image is shown the display will reset and start from the first image.
+
+## Displaying Web Content
+
+New `--webcontent <url>` argument lets you display a web page within a dialog. 
+
+![image](https://user-images.githubusercontent.com/3598965/193171326-52cb519e-03d3-47dd-9c61-2881605d28e7.png)
+
 
 ## Displaying Videos
 

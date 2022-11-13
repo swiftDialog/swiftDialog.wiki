@@ -7,6 +7,7 @@
  - [Markdown](https://github.com/bartreardon/swiftDialog/wiki/Customising-the-Message-area#markdown-support)
  - [Images](https://github.com/bartreardon/swiftDialog/wiki/Customising-the-Message-area#displaying-images)
  - [Video](https://github.com/bartreardon/swiftDialog/wiki/Customising-the-Message-area#displaying-videos)
+ - [Web Content](https://github.com/bartreardon/swiftDialog/wiki/Customising-the-Message-area#displaying-web-content)
 
 [Icon](https://github.com/bartreardon/swiftDialog/wiki/Customising-the-Icon)
 
