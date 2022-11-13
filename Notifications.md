@@ -1,10 +1,10 @@
 ## Notifications
 
-swiftDialog 2.0 allows you to send basic system notifications using to new `--notification` argument in indicate that swiftDialog should send a susyem notification instead of showing a window.
+swiftDialog 2.0 allows you to send basic system notifications using the new `--notification` argument. This will indicate that swiftDialog should send a system notification instead of showing a dialog window.
 
-Notifications use the same `--title`, `--message` and `--icon` arguments to present text and media.
+Notifications use the same `--title`, `--message` and `--icon` arguments to present text and media. Any other arguments are ignored.
 
-There is an additional argument `--subtitle` which is also available.
+There is an additional argument `--subtitle` which is also available which will add a subtitle to the notification.
 
 ### Use
 
@@ -38,3 +38,20 @@ When displaying an image, the content of the notification can be expanded by the
 
 _Note: You __cannot__ replace the default icon that is displayed with the notification. Images added using `--icon` will appear within the notification_
 
+## Approving and Setting Notification type via MDM
+
+When you first use notifications you may not receive any feedback or be prompted to allow notifications.
+
+To manyally allow notifications you will need to go to System Settings -> Notifications -> Dialog and enable notifications. You can also select between None, Banner or Alert style
+
+When deploying swiftDialog via MDM it is preferred to deploy a mobileconfig that will pre-approve notifications and set the notification type. Select __one__ of the mobileconfigs to deploy. 
+
+#### Banner mobileconfig
+
+[swiftDialog.Banners.mobileconfig.zip](https://github.com/bartreardon/swiftDialog/files/9996706/swiftDialog.Banners.mobileconfig.zip)
+
+#### Alert mobileconfig
+
+[swiftDialog.Alerts.mobileconfig.zip](https://github.com/bartreardon/swiftDialog/files/9996709/swiftDialog.Alerts.mobileconfig.zip)
+
+_NOTE: At this time swiftDialog __does not support__ multiple notification types nor does it support notification actions. These features may be available in a future release_
