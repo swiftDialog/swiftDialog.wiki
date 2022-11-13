@@ -94,7 +94,9 @@ Install the standard swiftDialog app locally. This will install two files:
 ![Screenshot 2022-11-14 at 9 50 00 am](https://user-images.githubusercontent.com/3598965/201548685-72ac3b98-cc0b-4386-96c8-1bcde104979f.png)
 
  7. Verify the notification has updated to the correct icon
+    * _NOTE: You may have to open System Setting -> Notifications, and right-click reset notification settings for "Dialog" for the updated icon to take effect_ 
 
  ![Screenshot 2022-11-14 at 9 55 20 am](https://user-images.githubusercontent.com/3598965/201548926-669bc9e0-8257-4bb1-ac1f-0e23ff82f378.png)
+
 
  8. Re-package and deploy swiftDialog using your preferred method, e.g. https://derflounder.wordpress.com/2013/11/03/re-packaging-installer-packages-with-packages/ 
