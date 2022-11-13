@@ -58,7 +58,7 @@ _NOTE: At this time swiftDialog __does not support__ multiple notification types
 
 ## Updating the default notification icon
 
-Notifications will use the default swiftDialog icon. If you would like to re-brand to use a different icon, e.g. a corporate identity, then you can use the following steps to update the app bundle icon to something more appropriate for our use:
+Notifications will use the default swiftDialog icon. If you would like to re-brand to use a different icon, e.g. a corporate identity, then you can use the following steps to update the app bundle icon to something more appropriate for your use.
 
 _NOTE: You will need to re-pack the application for deployment and possibly re-sign the package. Consult your MDM vendor or otherwise use your preferred method for single app deployment._
 
