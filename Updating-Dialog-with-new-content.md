@@ -9,6 +9,9 @@ Dialog will need to be launched in the background in order for you to be able to
 
 This will launch dialog, background it and sleep for 100 milliseconds which should be enough time to avoid any race conditions.
 
+The default command file is `/var/tmp/dialog.log` but a custom command file can be set using the `--commandfile` argument followed by a path where the command file will be written to and read from.
+
+e.g. `dialog --commandfile /var/tmp/custom_command_file.log`
 
 Commands can be sent in the following manner:
 
@@ -41,6 +44,8 @@ Commands take the same format as they would if used on the command line or via j
 |`icon: <centre/center/left/default>`           |Moves the icon being shown to the centre or to the default location|
 |`icon: none`           |Hide the icon|
 |`icon: size: <num>`           |Changes the size of the displayed icon to the requested size.|
+|`width: <num>`           |Changes the width of the window maintaining the current position.|
+|`height: <num>`           |Changes the height of the window maintaining the current position.|
 |`quit:`                      |Quits dialog with exit code 5|
 
 ## Additional Command line options
