@@ -29,7 +29,10 @@
 
 [Lists](https://github.com/bartreardon/swiftDialog/wiki/Item-Lists)
 
+[System Notifications](https://github.com/bartreardon/swiftDialog/wiki/Notifications)
+
 [Modifying CMD+Q](https://github.com/bartreardon/swiftDialog/wiki/Modifying-command-q-behaviour)
+
 
 
 ## Operation
