@@ -42,9 +42,9 @@ _Note: You __cannot__ replace the default icon that is displayed with the notifi
 
 When you first use notifications you may not receive any feedback or be prompted to allow notifications.
 
-To manyally allow notifications you will need to go to System Settings -> Notifications -> Dialog and enable notifications. You can also select between None, Banner or Alert style
+To manually allow notifications you will need to go to System Settings -> Notifications -> Dialog and enable notifications. You can also select between None, Banner or Alert style
 
-When deploying swiftDialog via MDM it is preferred to deploy a mobileconfig that will pre-approve notifications and set the notification type. Select __one__ of the mobileconfigs to deploy. 
+When deploying swiftDialog via MDM it is preferred to deploy a mobileconfig that will pre-approve notifications and set the notification type. Select __one__ of the mobileconfigs to deploy.
 
 #### Banner mobileconfig
 
@@ -54,7 +54,16 @@ When deploying swiftDialog via MDM it is preferred to deploy a mobileconfig that
 
 [swiftDialog.Alerts.mobileconfig.zip](https://github.com/bartreardon/swiftDialog/files/9996709/swiftDialog.Alerts.mobileconfig.zip)
 
+ > #### A note about notification Errors
+ > 
+ > If you receive the following:
+ > 
+ > ```Notifications are not available: Couldn't communicate with a helper application```
+ > 
+ > verify that Dialog has notifications enabled in System Settings, either by applying one of the above mobileconfig files via MDM or manually in System Settings.
+
 _NOTE: At this time swiftDialog __does not support__ multiple notification types nor does it support notification actions. These features may be available in a future release_
+
 
 ## Updating the default notification icon
 
