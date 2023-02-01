@@ -11,9 +11,13 @@
 
 [Icon](https://github.com/bartreardon/swiftDialog/wiki/Customising-the-Icon)
 
+[Info Box](https://github.com/bartreardon/swiftDialog/wiki/Info-Box)
+
 [Displaying Banner Images](https://github.com/bartreardon/swiftDialog/wiki/Displaying-Banner-Images)
 
 [Buttons and Button Behaviour](https://github.com/bartreardon/swiftDialog/wiki/Buttons-and-button-behaviour)
+
+[Help Messge](https://github.com/bartreardon/swiftDialog/wiki/Help-Message)
 
 [Provide list of selectable items](https://github.com/bartreardon/swiftDialog/wiki/Selectable-Lists)
 
