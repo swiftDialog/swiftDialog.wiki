@@ -63,3 +63,11 @@ The following return codes are sent after each action. These can be ignored or u
 | button1     | No       | Enter  | 0           |
 | button2     | Yes      | Esc    | 2           |
 | infobutton  | Yes      |        | 3           |
+
+## Disabling buttons
+
+Button1 and Button2 can be disabled on launch using one of the following commands:
+
+`--button1disabled`
+
+`--button2disabled`

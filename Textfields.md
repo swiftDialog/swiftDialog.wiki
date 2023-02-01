@@ -112,6 +112,16 @@ _as a note of caution, if using a secure field to accept passwords, be aware tha
 
 ** Prompt text is macOS 12 only and is not supported on secure fields.
 
+#### Value
+
+`value="<default text>"` will pre-populate the textfield with the specified value.
+
+This differs from `prompt` in that the text can be edited
+
+`--textfield "Default Value Test",value="Some default value"`
+
+![image](https://user-images.githubusercontent.com/3598965/216030817-c90259b5-e8c1-4042-9a8f-721260e420dd.png)
+
 #### Regex and Regex Error
 
 `regex=<regular_expression>` will require that the textfeld match the expression.

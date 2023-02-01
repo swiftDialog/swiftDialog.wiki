@@ -15,16 +15,19 @@ Dialog accepts images in png and jpg formats and displays the specified image in
 
 Any size image can be used. The image display area will adjust to the size of the banner image you wish to use, up to a maximum height of 150 points.
 
-## Examples
-
-Small
-
 <img width="727" alt="Banner Image Small" src="https://user-images.githubusercontent.com/3598965/112744135-fcb77c00-8fe8-11eb-8fac-437c86872eae.png">
 
-Regular
+## Title text within the banner area
 
-<img width="932" alt="Banner Image Regular" src="https://user-images.githubusercontent.com/3598965/112744143-0e991f00-8fe9-11eb-8817-020480f6374d.png">
+`--bannertitle`
 
-Big
+Using this command you can opt to display title text within the banner using the . Doing so forces the text colour to white by default, however this can be changed with [`--titlefont`](https://github.com/bartreardon/swiftDialog/wiki/Customising-the-Title#customising-title-font-properties) modifiers.
 
-<img width="1137" alt="Banner Image Big" src="https://user-images.githubusercontent.com/3598965/112744146-1bb60e00-8fe9-11eb-816d-123c608ecda5.png">
+You can use it as an option to `--title` or you can pass in a string to display as the title. If both `--title` and `--bannertitle` have string arguments, `--bannertitle` will take precedence.
+
+An additional `--titlefont` modifier is available with text over a banner image.
+
+`--titlefont shadow=1` will place a drop shadow underneath the text and can be used in combination with other title font arguments either as a command line argument or as json.
+
+![image](https://user-images.githubusercontent.com/3598965/216027666-5e4433d5-9e1e-4590-b34d-8d7943cbe5a5.png)
+
