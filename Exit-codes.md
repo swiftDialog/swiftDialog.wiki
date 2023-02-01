@@ -1,0 +1,1 @@
+When swiftDialog closes it will return an exit code which can be used to determine what, if any, action was taken 
