@@ -40,6 +40,7 @@ Commands take the same format as they would if used on the command line or via j
 |`button1text: <text>`        |Changes the button 1 label to the value in `<text>`|
 |`button2text: <text>`        |Changes the button 2 label to the value in `<text>`|
 |`infobuttontext: <text>`     |Changes the info button label to the value in `<text>`|
+|`infobox: <text>`            |Update the content in the info box|
 |`icon: <path/url/SF Symbol>`           |Changes the displayed icon|
 |`icon: <centre/center/left/default>`           |Moves the icon being shown to the centre or to the default location|
 |`icon: none`           |Hide the icon|
