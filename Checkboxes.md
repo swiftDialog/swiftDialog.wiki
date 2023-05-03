@@ -34,7 +34,7 @@ The json takes the form:
 ```json
 {
   "checkbox" : [
-	  {"label" : "<label>", "checked" : false, "disabled" : false }
+	  {"label" : "<label>", "checked" : false, "disabled" : false, "icon" : "<file|url>" }
 	],
  "checkboxstyle" : {
     "style" : "switch",
@@ -45,6 +45,10 @@ The json takes the form:
 `"checked" : [true|false]` - will initialise the checkbox in the checked state if set to `true`. The default is unchecked.
 
 `"disabled" : [true|false]` - will disable the checkbox if set to `true` regardless of checked state
+
+`"icon" : "<file|url>"` - is available as json paramater when `checkboxstyle` is set to `switch`, otherwise it will be ignored
+
+![image](https://user-images.githubusercontent.com/3598965/234565903-dad6db14-60c3-46aa-9a11-041aeeca8ffc.png)
 
 ### example
 
