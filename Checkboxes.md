@@ -48,7 +48,7 @@ The json takes the form:
 
 `"icon" : "<file|url>"` - is available as json paramater when `checkboxstyle` is set to `switch`, otherwise it will be ignored
 
-![image](https://user-images.githubusercontent.com/3598965/234565903-dad6db14-60c3-46aa-9a11-041aeeca8ffc.png)
+<img src="https://user-images.githubusercontent.com/3598965/234565903-dad6db14-60c3-46aa-9a11-041aeeca8ffc.png" width=400>
 
 ### example
 
