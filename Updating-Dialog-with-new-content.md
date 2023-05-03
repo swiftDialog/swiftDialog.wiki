@@ -47,6 +47,7 @@ Commands take the same format as they would if used on the command line or via j
 |`icon: size: <num>`           |Changes the size of the displayed icon to the requested size.|
 |`width: <num>`           |Changes the width of the window maintaining the current position.|
 |`height: <num>`           |Changes the height of the window maintaining the current position.|
+|`activate:`                |Activates the dialog window and brings it to the forground.|
 |`quit:`                      |Quits dialog with exit code 5|
 
 ## Additional Command line options

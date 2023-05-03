@@ -23,11 +23,11 @@ If using the following dialog:
 
 Will display the following dialog:
 
-<img width="932" alt="image" src="https://user-images.githubusercontent.com/3598965/127644463-bbfc677b-82ee-46b0-9505-57ce42e65c17.png">
+![image](https://user-images.githubusercontent.com/3598965/235908715-5f24a167-5ad1-4f81-aa7e-30faf5590b1c.png)
 
 The user enters in a response:
 
-<img width="932" alt="image" src="https://user-images.githubusercontent.com/3598965/127645381-d84de1a7-8bf5-4448-b717-efbbc99b7f9e.png">
+![image](https://user-images.githubusercontent.com/3598965/235908865-40b37eac-874b-4ceb-a4e7-e8701ebdf790.png)
 
 which will result in the following output:
 
@@ -47,9 +47,11 @@ Multiple textfields can be specified by adding additional `--textfield` options 
 
 e.g. `dialog --textfield "Textfield 1" --textfield "Textfield 2"`
 
-<img width="932" alt="image" src="https://user-images.githubusercontent.com/3598965/127644534-8295a49c-0bd0-47d6-a4c2-4c1515143272.png">
+![image](https://user-images.githubusercontent.com/3598965/235909015-2c4f187b-a86d-4281-84ff-09afa6b87857.png)
 
-You can specify up to 8 textfields. Each textfield will output as a seperate field in the output.
+You can specify as many textfialds as you need. Each textfield will output as a seperate field in the output.
+
+**You may need to adjust the `--height` of your dialog window if you are adding multiple textfirlds so they fit**
 
 Example:
 
@@ -144,7 +146,7 @@ Example:
 
 `--textfield "Editor Demo:,editor"`
 
-![image](https://user-images.githubusercontent.com/3598965/183249407-fced872d-6ade-4ed0-9598-4cbce7aeef0a.png)
+![image](https://user-images.githubusercontent.com/3598965/235909625-af60af64-200e-4b66-8274-90f7ab1d9251.png)
 
 #### Fileselect and Filetype
 
@@ -155,7 +157,7 @@ Optionally `filetype=<file_extension>` can limit the selection to only allowable
 
 `--textfield "Select a file,fileselect"`
 
-![image](https://user-images.githubusercontent.com/3598965/183249567-164131aa-5473-42b4-8d65-6780ae2513f9.png)
+![image](https://user-images.githubusercontent.com/3598965/235909743-17cbbc69-65f4-48ea-a143-0594201e44e0.png)
 
 ### Use
 

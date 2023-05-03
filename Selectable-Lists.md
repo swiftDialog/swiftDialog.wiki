@@ -1,12 +1,12 @@
 
 Dialog has the ability to take a list of values and display them as a dropdown with optional default selection.
 
-![image](https://user-images.githubusercontent.com/3598965/122634936-5df07680-d124-11eb-863d-1ce7cebd3399.png)
+![image](https://user-images.githubusercontent.com/3598965/235899756-95fc6f85-1357-40c8-bf05-aa550c0d4d7d.png)
 
 ## How to Use
 
 ```
---selecttitle <text>
+--selecttitle <text>[,required|radio]
             Title for dropdown selection
 
 --selectvalues <text><csv>
@@ -43,6 +43,32 @@ e.g. `--selectdefault "Option 4"`
 ![image](https://user-images.githubusercontent.com/3598965/122635358-c2143a00-d126-11eb-80b2-475a62b6ed9a.png)
 
 If a default value is _not_ specified, and the user does not select an item from the list, no output is given.
+
+## Modifiers
+
+The `radio` modifier will change the select list to display a group with radio buttons. When using `radio` with no default item specified, the first entry in the list will become the default selected item.
+
+`--selecttitle "Radio buttons",radio --selectvalues "Option One, Option Two, Option Three"`
+
+![image](https://user-images.githubusercontent.com/3598965/235897669-c08fdd79-aa14-4fec-8c6d-a930861a122f.png)
+
+The `required` modifier will make that particular list a required item that must have a value before swiftDialog will exit
+
+`--selecttitle "Required item",required --selectvalues "Option One, Option Two, Option Three"`
+
+![image](https://user-images.githubusercontent.com/3598965/235898090-5f7e9fac-2913-413f-ae85-c850ae86ee6b.png)
+
+![image](https://user-images.githubusercontent.com/3598965/235898473-6fb9749f-3406-4f8d-b112-b214e95dccd4.png)
+
+## Adding sections to the list
+
+Add three or more hyphens `---` into your list wherever you need a divider in your list
+
+`--selectvalues "Option One, Option Two, ---, Option Three, Option Four, ---, Option Five"`
+
+![image](https://user-images.githubusercontent.com/3598965/235900591-96ace495-5205-459c-9b2e-4bcd3ede00ee.png)
+
+**NOTE: each `---` will count in the index even though the divider itself is not selectable. In the above example there will be 7 items in the list array even though only 5 are displayed in the menu. Please take this into account when constructing your select lists**
 
 ## Output
 
@@ -87,7 +113,7 @@ The format is as follows:
 ]
 ```
 
-![image](https://user-images.githubusercontent.com/3598965/159696316-72484fd8-b7a5-45c1-b27c-0bf30fb14ede.png)
+![image](https://user-images.githubusercontent.com/3598965/235899756-95fc6f85-1357-40c8-bf05-aa550c0d4d7d.png)
 
 ### multi select output
 

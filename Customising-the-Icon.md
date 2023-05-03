@@ -41,6 +41,12 @@ swiftDialog will also accept a URL to an image resource.
 e.g. `--icon "https://user-images.githubusercontent.com/3598965/111854068-84f6ab00-8971-11eb-935b-487f1a15b91f.png"`
 ![swiftDialog displaying image from URL resource](https://user-images.githubusercontent.com/3598965/111854089-a5bf0080-8971-11eb-95fe-a720206bb10a.png)
 
+## Setting icon transparancy
+
+Use `--iconalpha` to set a transparancy value.
+
+The range is from `0.0` (fully transparant) to `1.0` (fully opaque) 
+
 ## Built in icons
 
 swiftDialog has several built in icons that can be used with the `--icon` option

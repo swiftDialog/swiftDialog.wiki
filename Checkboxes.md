@@ -5,8 +5,25 @@ Checkboxes can be used to offer a number of options that can be selected or not 
 
 Specify one or more `--checkbox <text>` parameters and dialog will display a checkbox with `<text>` as the label.
 
-e.g.
+### Style
 
+Checkboxes can also be displayed as a switch instead of a checkbox.
+
+The default is as a checkbox next to the label:
+
+![image](https://user-images.githubusercontent.com/3598965/235893894-1d4c26ba-1afc-4e9f-a58d-16a36c27787f.png)
+
+Use the `--checkboxstyle switch` option to change to the switch style:
+
+![image](https://user-images.githubusercontent.com/3598965/235894156-c8cf82e7-d627-43a4-b11e-3acfc296a3e2.png)
+
+If you prefer a larger switch style, you can specify this as a property on the switch style:
+
+The options are `mini`, `small`, `regular` or `large`
+
+`--checkboxstyle switch,large`
+
+![image](https://user-images.githubusercontent.com/3598965/235894351-71200445-5871-4e27-b792-2a983a34514c.png)
 
 ## Advanced use
 
@@ -18,7 +35,11 @@ The json takes the form:
 {
   "checkbox" : [
 	  {"label" : "<label>", "checked" : false, "disabled" : false }
-	]
+	],
+ "checkboxstyle" : {
+    "style" : "switch",
+    "size"  : "regular"
+	}  
 }
 ```
 `"checked" : [true|false]` - will initialise the checkbox in the checked state if set to `true`. The default is unchecked.
