@@ -154,8 +154,7 @@ Example:
 
 Optionally `filetype=<file_extension>` can limit the selection to only allowable filetypes. e.g. `filetype=png` would only allow files with the `.png` extension to be selected in the file selection sheet.
 
-Multiple filetypes can be specified as space separates list, e.g. `filetype="jpeg jpg png"`
-
+Multiple filetypes can be specified as space separated list, e.g. `filetype="jpeg jpg png"`
 
 `--textfield "Select a file,fileselect"`
 
