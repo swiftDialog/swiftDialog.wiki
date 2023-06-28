@@ -46,7 +46,7 @@ If a default value is _not_ specified, and the user does not select an item from
 
 ## Modifiers
 
-The `radio` modifier will change the select list to display a group with radio buttons. When using `radio` with no default item specified, the first entry in the list will become the default selected item.
+The `radio` modifier will change the select list to display a group with radio buttons. When using `radio` with no default item specified, the first entry in the list will become the default selected item. As such, using radio buttons _always_ forces one of the values to be selected and modifiers like `required` are ignored.
 
 `--selecttitle "Radio buttons",radio --selectvalues "Option One, Option Two, Option Three"`
 
@@ -114,6 +114,17 @@ The format is as follows:
 ```
 
 ![image](https://user-images.githubusercontent.com/3598965/235899756-95fc6f85-1357-40c8-bf05-aa550c0d4d7d.png)
+
+For generating a list of radio buttons using the following:
+
+```json
+"selectitems" : [
+    {"title" : "Pick One", "values" : ["One","Two","Three"], "style" : "radio"}
+]
+```
+
+![image](https://github.com/bartreardon/swiftDialog/assets/3598965/1d2659c6-9048-440b-9246-2756ec097a24)
+
 
 ### multi select output
 
