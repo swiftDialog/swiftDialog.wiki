@@ -19,7 +19,7 @@
 
 [Help Messge](https://github.com/bartreardon/swiftDialog/wiki/Help-Message)
 
-[Provide list of selectable items](https://github.com/bartreardon/swiftDialog/wiki/Selectable-Lists)
+[Dropdowns and Radio buttons](https://github.com/bartreardon/swiftDialog/wiki/Select-Lists-and-Radio-Buttons)
 
 [Text Entry](https://github.com/bartreardon/swiftDialog/wiki/Textfields)
 
