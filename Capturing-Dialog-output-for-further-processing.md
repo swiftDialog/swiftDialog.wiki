@@ -7,13 +7,18 @@ The most basic dialog will always have at least one button which when clicked, w
 The optional buttons, initiated via `--button2`, `--infobutton` (or [derivatives](https://github.com/bartreardon/Dialog-public/wiki/Buttons-and-button-behaviour)), when clicked will give return code `2` or `3` depending on which one was clicked.
 
 The following return codes are sent after each action. These can be ignored or used in a calling script for further action
-| Button Name | Optional | Hotkey | Return Code |
+
+| Action      | Optional | Hotkey | Return Code |
 | ----------- | -------- | ------ | ----------- |
 | button1     | No       | Enter  | 0           |
 | button2     | Yes      | Esc    | 2           |
 | infobutton  | Yes      |        | 3           |
 | \<timer\>   | Yes      |        | 4           |
-
+| command file `quit:` | Yes |    | 5           |
+| `--quitkey` | Yes      | cmd+q  | 10          |
+| Key Auth Failed | Yes  |        | 30          |
+| Image Resource Not Found | |    | 201         |
+| File Not Found |       |        | 202         | 
 
 
 To process the return code on your script simply capture the result from `$?` in bash or via your chosen scripting language.
@@ -40,9 +45,17 @@ case $? in
   echo "Timer Expired"
   # Timer ran out code here
   ;;
-  20)
-  echo "Do Not Disturb is enabled"
-  # Do Not Disturb Processing here
+  5)
+  echo "quit: command used"
+  # post quit: command code here
+  ;;
+  10)
+  echo "User quit with cmd+q"
+  # User quit code here
+  ;;
+  30)
+  echo "Key Authorisation Failed"
+  # Key auth failure code here
   ;;
   201)
   echo "Image resource not found"
