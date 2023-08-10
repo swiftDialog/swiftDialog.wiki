@@ -45,7 +45,7 @@
 
 [Setting options with JSON](https://github.com/bartreardon/Dialog/wiki/Using-JSON-to-specify-Dialog-options)
 
-[Capturing Dialog output](https://github.com/bartreardon/swiftDialog/wiki/Capturing-Dialog-output-for-further-processing)
+[Return Codes and Capturing Dialog output](https://github.com/bartreardon/swiftDialog/wiki/Capturing-Dialog-output-for-further-processing)
 
 [Use with Jamf Pro](https://github.com/bartreardon/swiftDialog/wiki/Example-Jamf-Scripts)
 
