@@ -44,15 +44,73 @@ When you first use notifications you may not receive any feedback or be prompted
 
 To manually allow notifications you will need to go to System Settings -> Notifications -> Dialog and enable notifications. You can also select between None, Banner or Alert style
 
-When deploying swiftDialog via MDM it is preferred to deploy a mobileconfig that will pre-approve notifications and set the notification type. Select __one__ of the mobileconfigs to deploy.
+When deploying swiftDialog via MDM it is preferred to deploy a mobileconfig that will pre-approve notifications and set the notification type. 
 
-#### Banner mobileconfig
+ * v2.2.1 and earlier use the `au.bartreardon.dialog` bundle ID
+ * v2.3 and newer use `au.csiro.dialog`
 
-[swiftDialog.Banners.mobileconfig.zip](https://github.com/bartreardon/swiftDialog/files/9996706/swiftDialog.Banners.mobileconfig.zip)
+If you have a mixed installation you can include both in the same profile. An example payload for banner style notifications might look like this:
 
-#### Alert mobileconfig
+```xml
+<key>PayloadContent</key>
+<array>
+    <dict>
+        <key>PayloadDisplayName</key>
+        <string>Notifications Payload</string>
+        <key>PayloadIdentifier</key>
+        <string>449B1259-E631-4051-ADCE-9532B813ADDC</string>
+        <key>PayloadOrganization</key>
+        <string>Org Name</string>
+        <key>PayloadType</key>
+        <string>com.apple.notificationsettings</string>
+        <key>PayloadUUID</key>
+        <string>12EA8FDA-B204-4AD0-802C-C980615F0BA5</string>
+        <key>PayloadVersion</key>
+        <integer>1</integer>
+        <key>NotificationSettings</key>
+        <array>
+            <dict>
+                <key>AlertType</key>
+                <integer>1</integer>
+                <key>BadgesEnabled</key>
+                <true/>
+                <key>BundleIdentifier</key>
+                <string>au.bartreardon.dialog</string>
+                <key>CriticalAlertEnabled</key>
+                <false/>
+                <key>NotificationsEnabled</key>
+                <true/>
+                <key>ShowInLockScreen</key>
+                <true/>
+                <key>ShowInNotificationCenter</key>
+                <true/>
+                <key>SoundsEnabled</key>
+                <true/>
+            </dict>
+            <dict>
+                <key>AlertType</key>
+                <integer>1</integer>
+                <key>BadgesEnabled</key>
+                <true/>
+                <key>BundleIdentifier</key>
+                <string>au.csiro.dialog</string>
+                <key>CriticalAlertEnabled</key>
+                <false/>
+                <key>NotificationsEnabled</key>
+                <true/>
+                <key>ShowInLockScreen</key>
+                <true/>
+                <key>ShowInNotificationCenter</key>
+                <true/>
+                <key>SoundsEnabled</key>
+                <true/>
+            </dict>
+        </array>
+    </dict>
+</array>
+```
 
-[swiftDialog.Alerts.mobileconfig.zip](https://github.com/bartreardon/swiftDialog/files/9996709/swiftDialog.Alerts.mobileconfig.zip)
+
 
  > #### A note about notification Errors
  > 
