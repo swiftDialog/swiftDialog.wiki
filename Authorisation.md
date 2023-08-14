@@ -55,7 +55,14 @@ There are multiple ways to acheive passing in your secret to your scripts. This 
 
 Generate a random secret and checksum
 ```bash
-secret=$(uuidgen); checksum=$(echo -n "$secret" | shasum -a 256 | awk '{print $1}'); echo "UUID = ${secret}"  && echo "checksum = ${checksum}"
+secret=$(uuidgen); checksum=$(echo -n "$secret" | shasum -a 256 | awk '{print $1}'); echo "secret = ${secret}"  && echo "checksum = ${checksum}"
+```
+
+The output should look something like...
+
+```bash
+secret = 85F1C8B0-406E-4F8C-8B76-0C9C4AC6A42D
+checksum = 557fce8c82dcf62cf04b233a2534912c083900b7ba84364b5991ff6111181cb8
 ```
 
 Validate the checksum against swiftdialog
@@ -64,7 +71,7 @@ Validate the checksum against swiftdialog
 if [[ "${checksum}" == "$(dialog --checksum ${secret})" ]]; then echo "Success"; else echo "checksum failed"; fi
 ```
 
-If all is well, create a config profile for `au.csiro.dialog` with AuthorisationKey = ${checksum}
+This verifies the checksum generated will be validated by swiftDialog. If all is well, create a config profile for `au.csiro.dialog` with `AuthorisationKey = ${checksum}`` and deploy.
 
 For your script logic, create a variable from a passed in argument (courtesy of [Installomator](https://github.com/Installomator/Installomator/blob/471f8b44170ef32699c6bffe587a29b89c5f7e8c/fragments/main.sh#L9))
 
@@ -86,3 +93,4 @@ When calling the script, create the environment variable as an argument rather t
 dialog_script.sh DIALOG_AUTH_KEY="<secret-here>"
 ```
 
+You can then call swiftDialog as many times as needed within your script and it will validate against `DIALOG_AUTH_KEY`
