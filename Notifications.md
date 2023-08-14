@@ -127,14 +127,29 @@ _NOTE: At this time swiftDialog __does not support__ multiple notification types
 
 Notifications will use the default swiftDialog icon. If you would like to re-brand to use a different icon, e.g. a corporate identity, then you can use the following steps to update the app bundle icon to something more appropriate for your use.
 
-_NOTE: You will need to re-pack the application for deployment and possibly re-sign the package. Consult your MDM vendor or otherwise use your preferred method for single app deployment._
-
 ### Prerequisites
 
  - Latest swiftDialog pkg 
- - An appropriate replacement image
+ - An appropriate replacement image atlleast 512x512 (1024x1024 preferred)
 
  <img src="https://user-images.githubusercontent.com/3598965/201548460-042b057f-3174-407e-ae42-0916c0a57cee.png" width="500" />
+
+ - #### Generating an image
+
+   You can generate an image from your MDM vendors self service application using the `sips` command. For example:
+
+    ##### Kandji
+      ```bash
+      sips -s format png /Applications/Kandji\ Self\ Service.app/Contents/Resources/AppIcon.icns --out /Library/Application\ Support/Dialog/Dialog.png
+      ```
+
+    ##### Jamf
+      ```bash
+      tmpicon="/var/tmp/tmpicon.icns"
+      xxd -p -s 260 "$(defaults read /Library/Preferences/com.jamfsoftware.jamf self_service_app_path)"/Icon$'\r'/..namedfork/rsrc | xxd -r -p > "$tmpicon"
+      sips -s format png "$tmpicon" --out /Library/Application\ Support/Dialog/Dialog.png
+      rm "$tmpicon"
+      ```
 
 ### Steps
 
