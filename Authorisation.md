@@ -71,7 +71,7 @@ Validate the checksum against swiftdialog
 if [[ "${checksum}" == "$(dialog --checksum ${secret})" ]]; then echo "Success"; else echo "checksum failed"; fi
 ```
 
-This verifies the checksum generated will be validated by swiftDialog. If all is well, create a config profile for `au.csiro.dialog` with `AuthorisationKey = ${checksum}`` and deploy.
+This verifies the checksum generated will be validated by swiftDialog. If all is well, create a config profile for `au.csiro.dialog` with `AuthorisationKey = ${checksum}` and deploy.
 
 For your script logic, create a variable from a passed in argument (courtesy of [Installomator](https://github.com/Installomator/Installomator/blob/471f8b44170ef32699c6bffe587a29b89c5f7e8c/fragments/main.sh#L9))
 
