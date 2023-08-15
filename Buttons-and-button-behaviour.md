@@ -54,6 +54,15 @@ At this stage actions are limited to opening a URL in the users default browser:
 
 e.g. `--infobuttonaction "https://github.com/"`
 
+## Button Position
+
+By default Button1 and Button2 are on the left and Infobutton is on the right.
+
+Using `--buttonstyle center` will place buttons 1 (and 2 if present) at the bottom center of the dialog window
+
+<img width="412" alt="buttoncenter" src="https://github.com/bartreardon/swiftDialog/assets/3598965/4081016a-7c70-41a9-95e8-4f1afb08a635">
+
+
 ## Return Codes
 
 The following return codes are sent after each action. These can be ignored or used in a calling script for further action
@@ -71,3 +80,7 @@ Button1 and Button2 can be disabled on launch using one of the following command
 `--button1disabled`
 
 `--button2disabled`
+
+Button1 can be hidden completly by setting the buttontext to `none`
+
+_Note that this also disables the use of [return] to close a dialog so be sure to have a way for the dialog to exit._

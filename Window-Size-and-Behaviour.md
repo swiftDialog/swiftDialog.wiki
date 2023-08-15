@@ -49,13 +49,44 @@ If the `--progress` argument is used, the button area is removed and replaced wi
 
 ![image](https://user-images.githubusercontent.com/3598965/184131293-efe2e2a3-2a33-42cf-b397-941d053b2693.png)
 
+## `--style` - Configure a pre-set window style
+
+Changes the default values to alter how a dialog is displayed.
+
+Styles other than `--mini` have no special attributes and the visual appearance can be acheived by using the various arguments to set window properties.
+
+`centered`, `alert` and `caution` will use the value from `--title` and add it as a heading to the message area and then disable the title. This places the title underneath the centre displayed icon.
+
+    "mini" is functionally equavelent to --mini
+    "centered" will set all the options for centered content
+    "alert" sets a pre-configured dialog window 300x300 and centered content
+    "caution" and "warning" are the same as "alert" with the icon configured
+
+Example of `dialog --style alert`:
+
+<img width="412" alt="image" src="https://github.com/bartreardon/swiftDialog/assets/3598965/53add8af-3407-4152-b374-486db664b8e9">
+
+This is the equavelent of typing:
+
+```bash
+dialog --title none --iconsize 80 --message "### An Important Message  \n\nThis contains important message content\n\nPlease read" --messagealignment centre --buttonstyle centre --centreicon --width 300 --height 300
+```
+
 ## Custom Window Sizes
 
-Dialog can now be any size you want instead of the default, `--small` or `--big` options.
+Dialog can be any size you want instead of the default, `--small` or `--big` options.
 
 `--width` and `--height` can be used to define the dialog size of choice. Content will resize to fit.
 
 swiftDialog supports the use of `%` as a function of the current screen size, e.g. `--width 50%` will set the dialog width to 50% of the current screen resolution.
 
 ![image](https://user-images.githubusercontent.com/3598965/129476080-a708fe71-c566-4caf-8323-899e5dbdcc2b.png)
+
+## `--blurscreen`
+
+`--blurscreen` will overlay all displays with a blurred background and place the dialog window above all other windows. This allows for either more fovused messaging or for workflows where you don't want a user interacting with other applications or the desktop (e.g. during onboarding)
+
+### Behaviour of `--ontop` with `--blurscreen` and existing dialog windows
+
+If an existing dialog is present with `--blurscreen` active, using `--ontop` will cause subsequent dialogs to appear above the blur layer. This allows for running a background dialog and launch additional dialogs and have them visible. It should be noted that if you plan to interact with these dialogs programatically, ensure you use unique command files for each.
 

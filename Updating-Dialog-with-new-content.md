@@ -25,7 +25,7 @@ Commands take the same format as they would if used on the command line or via j
 |---|-|
 |`title: <text>`             |Updates the dialog title with the specified `<text>`|
 |`title: none`.            |Hides the title area|
-|`message: <text>`            |Updates the dialog title with the specified `<text>` (care must be taken sending newlines which should be escaped e.g. `\\n`.<br />Be cautious as `echo` in zsh will interpret the newlines. this can be avoided by using `/bin/echo` instead|
+|`message: <text>`            |Updates the dialog title with the specified `<text>`  <br>For inserting newlines into the message you can use a `<br>` tag.  <br>You can also append to an existing message by prepending message content with a `+`, e.g. `message: + Additional Content` and the contents will be added to the end of an existing message.|
 |`image: <path/url>`          |Displays the selected image|
 |`imagecaption: <text>`       |Displays the specified text underneath any displayed image|
 |`progress: <int>/<text>`     |When Dialog is initiated with the `--progress` command line option, this will update the progress value<br />If an integer value is sent, this will move the progress bar to that value of steps<br />Other options are: <br /> * `increment` - increments the progress by one<br /> * `reset` - resets the progress bar to 0<br /> * `complete` - maxes out the progress bar|
@@ -40,13 +40,16 @@ Commands take the same format as they would if used on the command line or via j
 |`button1text: <text>`        |Changes the button 1 label to the value in `<text>`|
 |`button2text: <text>`        |Changes the button 2 label to the value in `<text>`|
 |`infobuttontext: <text>`     |Changes the info button label to the value in `<text>`|
-|`infobox: <text>`            |Update the content in the info box|
+|`infobox: <text>`            |Update the content in the info box  <br>For inserting newlines into the content you can use a `<br>` tag.  <br>You can also append to existing content by prepending the text with a `+`, e.g. `infobox: + Additional Content` and the text will be added to the end of any existing infobox content.|
 |`icon: <path/url/SF Symbol>`           |Changes the displayed icon|
 |`icon: <centre/center/left/default>`           |Moves the icon being shown to the centre or to the default location|
 |`icon: none`           |Hide the icon|
 |`icon: size: <num>`           |Changes the size of the displayed icon to the requested size.|
 |`width: <num>`           |Changes the width of the window maintaining the current position.|
 |`height: <num>`           |Changes the height of the window maintaining the current position.|
+|`position: <position>`           |Changes the window position. One of `top`, `bottom`, `left`, `right`, `centre` or a combination (e.g. `topright`)|
+|`webcontent: <url>`           |Display content from the specified URL. send `webcontent: none` to reset|
+|`video: <<path/url>`           |Display a video from the specified path or URL. send `video: none` to reset|
 |`activate:`                |Activates the dialog window and brings it to the forground.|
 |`quit:`                      |Quits dialog with exit code 5|
 

@@ -158,6 +158,8 @@ Multiple filetypes can be specified as space separated list, e.g. `filetype="jpe
 
 `--textfield "Select a file,fileselect"`
 
+`filetype=folder` will allow selection of a folder
+
 ![image](https://user-images.githubusercontent.com/3598965/235909743-17cbbc69-65f4-48ea-a143-0594201e44e0.png)
 
 ### Use
