@@ -141,6 +141,26 @@ Vimeo example:
 _Note: for ID's of private Vimeo videos, you may also need to capture the additional information in the embed URL. This will be represented as additional `h=YYYYYYYY` - the full embed command for swiftDialog would therefore be `dialog --video "vimeoid=XXXXXXXXXX?h=YYYYYYYY"`._
 
 
+## Updating a running dialog with new web or video content
+
+Send the following commands to update a dialog with new web or video content
+
+```bash
+echo "webcontent: https://some.website.com" >> /var/tmp/dialog.log
+echo "video: https://some.website.com/video.mov" >> /var/tmp/dialog.log
+echo "video: /path/to/file.mov" >> /var/tmp/dialog.log
+```
+
+Some caveats though:
+Currently you can't update web or video content in place. To switch to another website you will need to clear the contents and then send the new content.
+
+```bash
+echo "webcontent: none" >> /var/tmp/dialog.log
+echo "webcontent: https://some.new.website.com" >> /var/tmp/dialog.log
+```
+
+you can string those together though so `echo "webcontent: none" >> /var/tmp/dialog.log && echo "webcontent: https://some.new.website.com" >> /var/tmp/dialog.log` also works.
+
 ## Modifying message font, colour, size and alignment
 
 `--alignment [left | centre | center | right]`
