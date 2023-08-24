@@ -84,7 +84,11 @@ swiftDialog supports the use of `%` as a function of the current screen size, e.
 
 ## `--blurscreen`
 
-`--blurscreen` will overlay all displays with a blurred background and place the dialog window above all other windows. This allows for either more fovused messaging or for workflows where you don't want a user interacting with other applications or the desktop (e.g. during onboarding)
+`--blurscreen` will overlay all displays with a blurred background and place the dialog window above all other windows. This allows for either more focused messaging or for workflows where you don't want a user interacting with other applications or the desktop (e.g. during onboarding)
+
+
+<img src="https://user-images.githubusercontent.com/8291873/229149297-ab060e52-120a-42bc-8a4c-1150b7d80ca2.png" width="500">
+
 
 ### Behaviour of `--ontop` with `--blurscreen` and existing dialog windows
 
