@@ -62,6 +62,15 @@ Using `--buttonstyle center` will place buttons 1 (and 2 if present) at the bott
 
 <img width="412" alt="buttoncenter" src="https://github.com/bartreardon/swiftDialog/assets/3598965/4081016a-7c70-41a9-95e8-4f1afb08a635">
 
+## Behaviour of `[return]` and `[enter]` keys
+
+With no input fields the focused input control on the dialog is `button1` and both `[enter]` and `[return]` will activate the button as it's the only interactive element on the window and thus has the default focus of the keyboard. The effect is that this closes the dialog (presuming the button is active and not disabled).
+
+The `[return]` key always activates button1 unless an editor field has focus. The `[enter]` key only activates on the focused element (which is why it works to close the dialog on windows with no input elements)
+
+In a single line text field, `[return]` cannot add a newline and so the default action takes over and closes the dialog (activates the default responder). In contrast, `[enter]` has no effect since it also cannot add a new line but since it has no control over the default responder action, nothing happens.
+
+In a multi line text field (i.e. `--textfield` with `editor` enabled), the `[return]` key _can_ insert a newline and this action takes precedence over whatever default assignment it has (i.e. actioning button1 to close the window). The `[return]` key also acts as it should and inserts a new line.
 
 ## Return Codes
 
