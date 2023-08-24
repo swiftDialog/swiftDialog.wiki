@@ -25,7 +25,10 @@ Dialog can perform much more than that though and you should  read the [Command 
 ## Requirements:
 
 ### macOS
-Dialog is a universal binary app written using SwiftUI. From version 2.3, swiftDialog requires macOS 12. The latest version that supports macOS 11 is v2.2.1.
+
+Dialog is a universal binary app written using SwiftUI. From version 2.3, swiftDialog requires macOS 12.
+
+The last version that supports macOS 11 is [v2.2.1](https://github.com/swiftDialog/swiftDialog/releases/tag/v2.2.1).
 
 ### Read more about:
 
