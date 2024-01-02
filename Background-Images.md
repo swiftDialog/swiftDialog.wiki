@@ -9,10 +9,16 @@ Backgrounds can be controlled with the following controls:
 ### `--background`
 
 ```
--bg, --background <file | url>  
+-bg, --background <file | url | colour= >  
 ```
 
 Displays the selected file as a background image. If the image is larger than the default dialog size (820x380) and no window size options are given (specifically window height), the dialog window height will be adjusted so the image fills the entire window width, 820 by default or if specified using `--width`
+
+Alternatly a solid colour can be specified using the `colour=` prefix. The colour can be specified as a hex value or a named colour.
+
+e.g. `--background colour=red` or `--background colour=#ff0000`
+
+```
 
 
 ### `--bgalpha`

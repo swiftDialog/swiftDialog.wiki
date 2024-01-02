@@ -72,6 +72,10 @@ In a single line text field, `[return]` cannot add a newline and so the default 
 
 In a multi line text field (i.e. `--textfield` with `editor` enabled), the `[return]` key _can_ insert a newline and this action takes precedence over whatever default assignment it has (i.e. actioning button1 to close the window). The `[return]` key also acts as it should and inserts a new line.
 
+### Altering the default behaviour of `[return]`, `[enter]` or `[esc]`
+
+If you don't want the default behaviour of `[return]`, `[enter]` or `[esc]` to close the dialog, you can use the `--hidedefaultkeyboardaction` option to change the behaviour. This option will change the default `[return]` or `[escape]` keys to also require `cmd`+`shift` to activate. This helps mitigate against non-intentional dismissal of dialogs.
+
 ## Return Codes
 
 The following return codes are sent after each action. These can be ignored or used in a calling script for further action

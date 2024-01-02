@@ -69,6 +69,29 @@ The following JSON and resulting dialog screenshot illustrate how these settings
 
 ![image](https://user-images.githubusercontent.com/3598965/150663608-6ee03207-0558-4769-a016-44fe5822fccb.png)
 
+## Using a checkbox to control button1 state
+
+You can use a checkbox to control the state of the default button. This is useful if you want to ensure that the user has selected a required option before proceeding.
+
+Example:
+
+`dialog --checkbox "I Agree",enableButton1 --button1disabled`
+    
+<img width="450" alt="image" src="https://github.com/swiftDialog/swiftDialog/assets/3598965/5a4d2ce4-ea37-447d-86d1-a12ca9d4807e"> <img width="450" alt="image" src="https://github.com/swiftDialog/swiftDialog/assets/3598965/ec12eb71-b6f9-466e-ad32-cb8812bc759c">
+
+This can also be set using json:
+
+```json
+{
+  "checkbox" : [
+    {"label" : "I Agree", "enableButton1" : true }
+  ],
+  "button1disabled" : true
+}
+```
+
+ > **It's important to set button1 to disabled initially, otherwise the user can click the button before the checkbox is checked. This is not set by default. It should also be stated that setting the `disabled` property as well as `enablebutton1` on a checkbox is not advised as it will make the checkbox not accessible.**
+
 ## Output
 
 Results are sent to sdtout and by default look as follows:

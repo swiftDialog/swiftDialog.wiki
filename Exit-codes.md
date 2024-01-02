@@ -11,3 +11,5 @@ When swiftDialog closes it will return an exit code which can be used to determi
 |201|an image resource was not found|
 |202|a file resource was not found|
 |203|an invalid colour value was used|
+
+More details on this page: [Capturing Dialog output for further processing](Capturing-Dialog-output-for-further-processing.md)

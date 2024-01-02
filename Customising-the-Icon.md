@@ -13,13 +13,13 @@
 
 Use the `-i` or `--icon` command line option to specify what icon or image you would like in the Icon title area.
 
-Example:
+### Use:
 
-`--icon /path/to/some/image.png`
+`--icon <file | url | text= >`
 
-`-i /path/to/some/image.png`
 
 ## Basic Use
+
 swiftDialog accepts images in `png` and `jpg` formats and displays the specified image in the icon display area.
 
 ![swiftDialog showing image display area](https://user-images.githubusercontent.com/3598965/111853717-4e6c6080-8970-11eb-94cf-d1ca3b2805b4.png)
@@ -63,6 +63,19 @@ swiftDialog has several built in icons that can be used with the `--icon` option
 
 ![Warning Icon](https://user-images.githubusercontent.com/3598965/111854248-52997d80-8972-11eb-9f11-52a0b8a8d650.png)
 
+`--icon computer`
+
+<img width="570" alt="image" src="https://github.com/swiftDialog/swiftDialog/assets/3598965/2ee4c788-bc9a-4328-ac1b-1537bf30dcb7">
+
+## Using `text=`
+
+You can also use the `text=` prefix to display text in the icon area. This is useful for displaying a single character or emoji.
+
+e.g. `--icon text=👍`
+
+<img width="570" alt="image" src="https://github.com/swiftDialog/swiftDialog/assets/3598965/931fa9f5-0f96-4b32-bf6e-cffa28c26e31">
+
+
 ## Using SF Symbols
 
 swiftDialog can also display any SF Symbol iconography https://developer.apple.com/sf-symbols/
@@ -101,6 +114,25 @@ SF Symbol Weight can be set with the `weight` argument
    * medium
    * heavy
    * bold
+
+### Animated SF Symbols
+
+Support for animated SF symbols is availabe on macOS 14 or newer.
+
+Example usage:
+
+`--icon sf=rainbow,colour=auto,animation=variable`
+
+Limited support at this time using the following animation types:
+ - "variable":
+ - "variable.reversing"
+ - "variable.iterative"
+ - "variable.iterative.reversing"
+ - "variable.cumulative"
+ - "pulse"
+ - "pulse.bylayer"
+
+
 
 ## Icon Overlays
 
