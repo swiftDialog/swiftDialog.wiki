@@ -157,17 +157,20 @@ Notifications will use the default swiftDialog icon. If you would like to re-bra
    You can generate an image from your MDM vendors self service application using the `sips` command. For example:
 
     ##### Kandji
-      ```bash
-      sips -s format png /Applications/Kandji\ Self\ Service.app/Contents/Resources/AppIcon.icns --out /Library/Application\ Support/Dialog/Dialog.png
-      ```
+    
+    ```bash
+    sudo /bin/mkdir -p /Library/Application\ Support/Dialog
+    sips -s format png /Applications/Kandji\ Self\ Service.app/Contents/Resources/AppIcon.icns --out /Library/Application\ Support/Dialog/Dialog.png
+    ```
 
     ##### Jamf
-      ```bash
-      tmpicon="/var/tmp/tmpicon.icns"
-      xxd -p -s 260 "$(defaults read /Library/Preferences/com.jamfsoftware.jamf self_service_app_path)"/Icon$'\r'/..namedfork/rsrc | xxd -r -p > "$tmpicon"
-      sips -s format png "$tmpicon" --out /Library/Application\ Support/Dialog/Dialog.png
-      rm "$tmpicon"
-      ```
+
+    ```bash
+    temp_file=$(/usr/bin/mktemp)
+    /usr/bin/xxd -p -s 260 "$(defaults read /Library/Preferences/com.jamfsoftware.jamf self_service_app_path)"/Icon$'\r'/..namedfork/rsrc | /usr/bin/xxd -r -p > "$temp_file"
+    sudo /bin/mkdir -p /Library/Application\ Support/Dialog
+    sudo /usr/bin/sips -s format png "$temp_file" --out /Library/Application\ Support/Dialog/Dialog.png
+    ```
 
 ### Steps
 
