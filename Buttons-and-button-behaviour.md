@@ -56,7 +56,7 @@ e.g. `--infobuttonaction "https://github.com/"`
 
 ## Button Position
 
-By default Button1 and Button2 are on the left and Infobutton is on the right.
+By default Button1 and Button2 are on the right and Infobutton is on the left.
 
 Using `--buttonstyle center` will place buttons 1 (and 2 if present) at the bottom center of the dialog window
 
