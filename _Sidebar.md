@@ -57,7 +57,7 @@
 
 ## Examples
 
-[Examples](Showcase.md)
+[Examples](Showcase)
 
 
 
