@@ -55,55 +55,6 @@
 
 [Sending updates to a running dialog](https://github.com/bartreardon/swiftDialog/wiki/Updating-Dialog-with-new-content)
 
-## Examples
-
-[swiftDialog Scripts GitHub page](https://github.com/bartreardon/swiftDialog-scripts)
-
-## Links to third party examples
-
-### [Dan Snelson](https://github.com/dan-snelson/dialog-scripts)
-
-[Display Message](https://github.com/dan-snelson/dialog-scripts/tree/main/Display%20Message)
-
-[Setup You Mac](https://github.com/dan-snelson/dialog-scripts/tree/main/Setup%20Your%20Mac)
-
-### [Adam Codega](https://github.com/acodega/dialog-scripts)
-
-[MDM Apps Deploy](https://github.com/acodega/dialog-scripts/blob/main/MDMAppsDeploy.sh)
-
-[Computer NAme from Input](https://github.com/acodega/dialog-scripts/blob/main/computerNameFromInput.sh)
-
-[Dialog check and install](https://github.com/acodega/dialog-scripts/blob/main/dialogCheckFunction.sh)
-
-### [Jon Crain](https://github.com/joncrain/)
-
-[swiftDialog scripts](https://github.com/joncrain/swiftDialog-scripts)
-
-[DEP/ADE workflow](https://github.com/joncrain/swiftDialog-scripts/tree/main/depnotify-swiftdialog)
-
-[FileVault Alert](https://github.com/joncrain/swiftDialog-scripts/tree/main/fv_alert-swiftdialog)
-
-[Migration Assistant Alert](https://github.com/joncrain/swiftDialog-scripts/tree/main/ma_alert-swiftdialog)
-
-[Software Update](https://github.com/joncrain/swiftDialog-scripts/tree/main/nudge-swiftdialog)
-
-[MDM enrolment alert](https://github.com/joncrain/swiftDialog-scripts/tree/main/umad-swiftdialog)
-
-### [James Smith](https://github.com/smithjw/)
-
-[swiftDialog speedy-prestage](https://github.com/smithjw/speedy-prestage-pkg/tree/feature/swiftDialog)
-
-### [Thijs Xhaflaire](https://github.com/txhaflaire/)
-
-[Encrypt unencrypted removable storage devices](https://github.com/txhaflaire/DiskEncrypter)
-
-### [Second Son Consulting](https://www.secondsonconsulting.com/)
-
-[swiftDialog Examples](https://github.com/SecondSonConsulting/swiftDialogExamples)
-
-### [Martin Piron](https://github.com/ooftee)
-
-[dialog Starter Kit](https://github.com/ooftee/dialog-starterkit)
 
 
 
