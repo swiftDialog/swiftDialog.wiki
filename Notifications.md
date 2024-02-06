@@ -44,15 +44,14 @@ In v2.4.0 or newer, you can set an action to be performed when the user clicks o
 
 The mode basic use for this feature is:
 
-    `--notification --title "<text>" --message "<text>" --button1action "open -a Safari.app"`
+  `--notification --title "<text>" --message "<text>" --button1action "open -a Safari.app"`
 
-    `--notification --title "<text>" --message "<text>" --button1action "https://swiftdialog.app/"`
-
+  `--notification --title "<text>" --message "<text>" --button1action "https://swiftdialog.app/"`
 
 
 You can specify an additional action and define the button labels :
 
-    `--notification --title "<text>" --message "<text>" --button1text "Do Something" --button1action "/do/something" --button2text "Do Something Else" --button2action "/do/something/else/"`
+  `--notification --title "<text>" --message "<text>" --button1text "Do Something" --button1action "/do/something" --button2text "Do Something Else" --button2action "/do/something/else/"`
 
 `--button1action` will remain the default action if either the notification or button1 is actioned. button2action will only trigger if button2 is actioned.
 
