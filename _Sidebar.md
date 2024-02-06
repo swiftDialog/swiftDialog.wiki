@@ -23,7 +23,7 @@
 
 [Text Entry](wiki/Textfields)
 
-[Checkboxes](https://github.com/bartreardon/Dialogwiki/Checkboxes)
+[Checkboxes](wiki/Checkboxes)
 
 [Timer with Progress Bar](wiki/Timer-and-Progress-Bar)
 
@@ -43,7 +43,7 @@
 
 [Command Line Options](wiki/Command-Line-Options)
 
-[Setting options with JSON](https://github.com/bartreardon/Dialogwiki/Using-JSON-to-specify-Dialog-options)
+[Setting options with JSON](wiki/Using-JSON-to-specify-Dialog-options)
 
 [Return Codes and Capturing Dialog output](wiki/Capturing-Dialog-output-for-further-processing)
 
