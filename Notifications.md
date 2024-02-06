@@ -42,6 +42,8 @@ _Note: You __cannot__ replace the default icon that is displayed with the notifi
 
 In v2.4.0 or newer, you can set an action to be performed when the user clicks on the notification. This can be a URL or a script.
 
+_NOTE: Notifications in this context are user driven, and consequently the actions taken by the notification are in the user context._
+
 The mode basic use for this feature is:
 
   `--notification --title "<text>" --message "<text>" --button1action "open -a Safari.app"`
