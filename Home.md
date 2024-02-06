@@ -1,14 +1,14 @@
-# Getting Started with Dialog
+# Getting Started with swiftDialog
 
-Dialog's purpose is intended as a helper utility for macadmins to use via script to display a dialog to present information to a user and report the action the user took which can be later used for more script processing or simply used to display some piece of information.
+swiftDialog's purpose is intended as a helper utility for macadmins to use via script to display a dialog to present information to a user and report the action the user took which can be later used for more script processing or simply used to display some piece of information.
 
-Dialog accepts input from the command line with one or more [command line options](https://github.com/bartreardon/Dialog-public/wiki/Command-Line-Options) to tell Dialog what to display and how to display it.
+swiftDialog accepts input from the command line with one or more [command line options](https://github.com/swiftDialog/swiftDialog/wiki/Command-Line-Options) to tell swiftDialog what to display and how to display it.
 
 There are a number of options available that can be used to customise what you want to show that can range from the very simplistic informational display to more complex processing with text entry, dropdown list, image display and more.
 
-## Running Dialog
+## Running swiftDialog
 
-The **.pkg** installer from the [releases](https://github.com/bartreardon/Dialog-public/releases) page will install Dialog to `/usr/local/bin/dialog` which should also be in the default `$PATH` on macOS
+The **.pkg** installer from the [releases](https://github.com/swiftDialog/swiftDialog/releases) page will install swiftDialog to `/usr/local/bin/dialog` which should also be in the default `$PATH` on macOS
 
 To call dialog from your script, you can use the full path or rely on `$PATH`
 
@@ -20,34 +20,34 @@ or
 
 At the most basic level, dialog can simply use the `--title` and `--message` command line options to present a dialog with the desired message.
 
-Dialog can perform much more than that though and you should  read the [Command Line Options](https://github.com/bartreardon/Dialog-public/wiki/Command-Line-Options) page for a full list of options available or call dialog with the `--help` option.
+swiftDialog can perform much more than that though and you should  read the [Command Line Options](https://github.com/swiftDialog/swiftDialog/wiki/Command-Line-Options) page for a full list of options available or call dialog with the `--help` option.
 
 ## Requirements:
 
 ### macOS
 
-Dialog is a universal binary app written using SwiftUI. From version 2.3, swiftDialog requires macOS 12.
+swiftDialog is a universal binary app written using SwiftUI. From version 2.3, swiftDialog requires macOS 12.
 
 The last version that supports macOS 11 is [v2.2.1](https://github.com/swiftDialog/swiftDialog/releases/tag/v2.2.1).
 
 ### Read more about:
 
-[Customising Dialog's Title](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Title)
+[Customising swiftDialog's Title](https://github.com/swiftDialog/swiftDialog/wiki/Customising-the-Title)
 
-[Customising Dialog's Message Display](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Message-area)
+[Customising swiftDialog's Message Display](https://github.com/swiftDialog/swiftDialog/wiki/Customising-the-Message-area)
 
-[Customising the image displayed in Dialog's Icon area](https://github.com/bartreardon/Dialog-public/wiki/Customising-the-Icon)
+[Customising the image displayed in swiftDialog's Icon area](https://github.com/swiftDialog/swiftDialog/wiki/Customising-the-Icon)
 
-[Adding a Banner Image](https://github.com/bartreardon/Dialog-public/wiki/Displaying-Banner-Images)
+[Adding a Banner Image](https://github.com/swiftDialog/swiftDialog/wiki/Displaying-Banner-Images)
 
-[Customising the Buttons and Button Behaviour](https://github.com/bartreardon/Dialog-public/wiki/Buttons-and-button-behaviour)
+[Customising the Buttons and Button Behaviour](https://github.com/swiftDialog/swiftDialog/wiki/Buttons-and-button-behaviour)
 
 
 # Support
 
-Dialog was started in part as a learning exercise in how to write applications using SwiftUI and partly to satisfy a need for a way to communicate information to mac users in a style that I liked.
+swiftDialog was started in part as a learning exercise in how to write applications using SwiftUI and partly to satisfy a need for a way to communicate information to mac users in a style that I liked.
 
-Support can be offered by [creating an issue](https://github.com/bartreardon/Dialog-public/issues). Feature requests are also welcome.
+Support can be offered by [creating an issue](https://github.com/swiftDialog/swiftDialog/issues). Feature requests are also welcome.
 
 # Contact
 
