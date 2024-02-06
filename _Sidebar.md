@@ -1,63 +1,63 @@
 ## Customisations
 
 
-[Title](../Customising-the-Title)
+[Title](wiki/Customising-the-Title)
 
-[Message Display](../Customising-the-Message-area)
- - [Markdown](../Customising-the-Message-area#markdown-support)
- - [Images](../Customising-the-Message-area#displaying-images)
- - [Video](../Customising-the-Message-area#displaying-videos)
- - [Web Content](../Customising-the-Message-area#displaying-web-content)
+[Message Display](wiki/Customising-the-Message-area)
+ - [Markdown](wiki/Customising-the-Message-area#markdown-support)
+ - [Images](wiki/Customising-the-Message-area#displaying-images)
+ - [Video](wiki/Customising-the-Message-area#displaying-videos)
+ - [Web Content](wiki/Customising-the-Message-area#displaying-web-content)
 
-[Icon](../Customising-the-Icon)
+[Icon](wiki/Customising-the-Icon)
 
-[Info Box](../Info-Box)
+[Info Box](wiki/Info-Box)
 
-[Displaying Banner Images](../Displaying-Banner-Images)
+[Displaying Banner Images](wiki/Displaying-Banner-Images)
 
-[Buttons and Button Behaviour](../Buttons-and-button-behaviour)
+[Buttons and Button Behaviour](wiki/Buttons-and-button-behaviour)
 
-[Help Messge](../Help-Message)
+[Help Messge](wiki/Help-Message)
 
-[Dropdowns and Radio buttons](../Select-Lists-and-Radio-Buttons)
+[Dropdowns and Radio buttons](wiki/Select-Lists-and-Radio-Buttons)
 
-[Text Entry](../Textfields)
+[Text Entry](wiki/Textfields)
 
-[Checkboxes](https://github.com/bartreardon/Dialog../Checkboxes)
+[Checkboxes](https://github.com/bartreardon/Dialogwiki/Checkboxes)
 
-[Timer with Progress Bar](../Timer-and-Progress-Bar)
+[Timer with Progress Bar](wiki/Timer-and-Progress-Bar)
 
-[Window Size and Behaviour](../Window-Size-and-Behaviour)
+[Window Size and Behaviour](wiki/Window-Size-and-Behaviour)
 
-[Full Screen](../Full-Screen)
+[Full Screen](wiki/Full-Screen)
 
-[Lists](../Item-Lists)
+[Lists](wiki/Item-Lists)
 
-[System Notifications](../Notifications)
+[System Notifications](wiki/Notifications)
 
-[Modifying CMD+Q](../Modifying-command-q-behaviour)
+[Modifying CMD+Q](wiki/Modifying-command-q-behaviour)
 
 
 
 ## Operation
 
-[Command Line Options](../Command-Line-Options)
+[Command Line Options](wiki/Command-Line-Options)
 
-[Setting options with JSON](https://github.com/bartreardon/Dialog../Using-JSON-to-specify-Dialog-options)
+[Setting options with JSON](https://github.com/bartreardon/Dialogwiki/Using-JSON-to-specify-Dialog-options)
 
-[Return Codes and Capturing Dialog output](../Capturing-Dialog-output-for-further-processing)
+[Return Codes and Capturing Dialog output](wiki/Capturing-Dialog-output-for-further-processing)
 
-[Use with Jamf Pro](../Example-Jamf-Scripts)
+[Use with Jamf Pro](wiki/Example-Jamf-Scripts)
 
-[jamfHelper Support](../jamfHelper-support)
+[jamfHelper Support](wiki/jamfHelper-support)
 
-[Experimental - Run a Shell Command](../Experimental---Run-a-shell-command)
+[Experimental - Run a Shell Command](wiki/Experimental---Run-a-shell-command)
 
-[Sending updates to a running dialog](../Updating-Dialog-with-new-content)
+[Sending updates to a running dialog](wiki/Updating-Dialog-with-new-content)
 
 ## Examples
 
-[Examples](../Showcase.md)
+[Examples](wiki/Showcase.md)
 
 
 
