@@ -17,7 +17,7 @@
 
 [Buttons and Button Behaviour](Buttons-and-button-behaviour)
 
-[Help Messge](Help-Message)
+[Help Message](Help-Message)
 
 [Dropdowns and Radio buttons](Select-Lists-and-Radio-Buttons)
 
