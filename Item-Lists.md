@@ -8,11 +8,13 @@ There are three ways to create an Item list:
 
 ### 1) Command line
 
-Specify one or more `--listitem <text>` entries as a command line argument. The list will be constructed in the order given
+Specify one or more `--listitem <text>` entries as a command line argument. The list will be constructed in the order given.
+
+List item icons can be set using command line arguments `--listitem "<text>,icon=<image>"` however, if you require more advanced options you must use JSON.
 
 ### 2) JSON
 
-When using JSON as a configuration source, specify items as a one dimensional array
+When using JSON as a configuration source, specify items as a one dimensional array.
 
 #### Basic
 
