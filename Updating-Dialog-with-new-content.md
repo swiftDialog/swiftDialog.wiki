@@ -29,6 +29,7 @@ Commands take the same format as they would if used on the command line or via j
 |`image: <path/url>`          |Displays the selected image|
 |`imagecaption: <text>`       |Displays the specified text underneath any displayed image|
 |`progress: <int>/<text>`     |When Dialog is initiated with the `--progress` command line option, this will update the progress value<br />If an integer value is sent, this will move the progress bar to that value of steps<br />Other options are: <br /> * `increment` - increments the progress by one<br /> * `reset` - resets the progress bar to 0<br /> * `complete` - maxes out the progress bar|
+|`progress: hide/show`    |Hides or shows the progress bar |
 |`progresstext: <text>`       |Will update the label associated with the progress bar|
 |`list: <text/csv>`           |Create a list from the provided comma separated items|
 |`list: clear`           |Clears the list and removes it from display|
