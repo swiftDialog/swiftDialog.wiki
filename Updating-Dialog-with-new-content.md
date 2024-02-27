@@ -38,6 +38,7 @@ Commands take the same format as they would if used on the command line or via j
 |`listitem: delete, title: <text>` |Delete an item by name|
 |`listitem: delete, index: <index>` |Delete an item by index number (starting at 0)|
 |`button1: [disable/enable]`  |Will enable or disable the default button|
+|`button2: [disable/enable]`  |Will enable or disable button 2|
 |`button1text: <text>`        |Changes the button 1 label to the value in `<text>`|
 |`button2text: <text>`        |Changes the button 2 label to the value in `<text>`|
 |`infobuttontext: <text>`     |Changes the info button label to the value in `<text>`|
