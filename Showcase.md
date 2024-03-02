@@ -4,6 +4,10 @@
 
 ## Additional projects that use swiftDialog
 
+### [Graham Pugh](https://github.com/grahampugh/)
+
+ - [Erase Install](https://github.com/grahampugh/erase-install)
+
 ### [Dan Snelson](https://github.com/dan-snelson/dialog-scripts)
 
  - [Display Message](https://github.com/dan-snelson/dialog-scripts/tree/main/Display%20Message)
