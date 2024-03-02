@@ -55,9 +55,9 @@
 
 [Sending updates to a running dialog](Updating-Dialog-with-new-content)
 
-## Examples
+## Tools and scripts that use swiftDialog
 
-[Examples](Showcase)
+[Showcase](Showcase)
 
 
 
