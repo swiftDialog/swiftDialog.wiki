@@ -4,6 +4,10 @@
 
 ## Additional projects that use swiftDialog
 
+### [Richard Purves](https://github.com/franton/)
+
+ - [Swift Deploy](https://github.com/franton/SwiftDeploy) Zero touch deployment method for Jamf Pro and SwiftDialog
+
 ### [Graham Pugh](https://github.com/grahampugh/)
 
  - [Erase Install](https://github.com/grahampugh/erase-install)
