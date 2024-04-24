@@ -69,3 +69,7 @@
  - [JAMF-LAPS-Configurator](https://github.com/PezzaD84/JAMF-LAPS-Configurator) - A bash script to help configure JAMF LAPS
 
  - [Device-Information](https://github.com/PezzaD84/Device-Information) - A bash script to show device information in a user friendly prompt
+
+### [Microsoft](https://github.com/microsoft)
+
+ - [Deploying an Onboarding Splash Screen with Swift Dialog and Intune](https://github.com/microsoft/shell-intune-samples/tree/03b181ca16c8a8f677a19a3a45f5943fb36e69b9/macOS/Config/Swift%20Dialog)
