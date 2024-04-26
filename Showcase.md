@@ -5,7 +5,28 @@
   ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/bartreardon/swiftDialog-scripts/main)
 
 
-## Additional projects that use swiftDialog
+## Project that integrate with swiftDialog
+
+These projects don't require swiftDialog to work, but optional integrations are available
+
+### [Scripting OS X](https://scriptingosx.com) - Installomator
+
+![GitHub last commit (branch)](https://img.shields.io/github/last-commit/Installomator/Installomator/main)
+
+The one installer script to rule them all. https://github.com/Installomator/Installomator
+
+ - [Display Installomator Progress with SwiftDialog in Jamf](https://github.com/Installomator/Installomator/tree/main/MDM/Jamf)
+
+### [Mac Nerd](https://github.com/Mac-Nerd/) - Patchomator
+
+![GitHub last commit (branch)](https://img.shields.io/github/last-commit/Mac-Nerd/patchomator/1.1)
+
+A management script for Installomator. https://github.com/Mac-Nerd/patchomator
+
+ - [Display progress and other messages via swiftDialog if installed.](https://github.com/Mac-Nerd/patchomator#swift-dialog)
+
+
+## Additional projects that are based on or otherwise use swiftDialog
 
 ### [Richard Purves](https://github.com/franton/)
 
