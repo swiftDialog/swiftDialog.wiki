@@ -15,56 +15,58 @@
 
 ### [Graham Pugh](https://github.com/grahampugh/)
 
- - [Erase Install](https://github.com/grahampugh/erase-install)
+ - [Erase Install](https://github.com/grahampugh/erase-install) - Reinstall macOS directly from the system volume using `startosinstall`
 
    ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/grahampugh/erase-install/main)
 
 ### [Dan Snelson](https://github.com/dan-snelson/dialog-scripts)
 
+ - [Display Message](https://github.com/dan-snelson/dialog-scripts/tree/main/Display%20Message) - Leverage switftDialog and Jamf Pro Policy Script Parameters to easily display engaging end-user messages.
+
    ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/dan-snelson/dialog-scripts/main)
 
- - [Display Message](https://github.com/dan-snelson/dialog-scripts/tree/main/Display%20Message)
+ - [Setup Your Mac](https://github.com/setup-your-mac/Setup-Your-Mac) - simplify initial device configuration by leveraging swiftDialog and Jamf Pro Policy Custom Events
 
- - [Setup Your Mac](https://github.com/dan-snelson/dialog-scripts/tree/main/Setup%20Your%20Mac)
+   ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/setup-your-mac/Setup-Your-Mac/main)
 
 
 ### [Adam Codega](https://github.com/acodega/dialog-scripts)
 
    ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/acodega/dialog-scripts/main)
 
- - [MDM Apps Deploy](https://github.com/acodega/dialog-scripts/blob/main/MDMAppsDeploy.sh)
+ - [MDM Apps Deploy](https://github.com/acodega/dialog-scripts/blob/main/MDMAppsDeploy.sh) - Display a Dialog with a list of applications and indicate when they've been installed
 
- - [Computer NAme from Input](https://github.com/acodega/dialog-scripts/blob/main/computerNameFromInput.sh)
+ - [Computer Name from Input](https://github.com/acodega/dialog-scripts/blob/main/computerNameFromInput.sh)
 
- - [Dialog check and install](https://github.com/acodega/dialog-scripts/blob/main/dialogCheckFunction.sh)
+ - [Dialog check and install](https://github.com/acodega/dialog-scripts/blob/main/dialogCheckFunction.sh) - Check the current installed version of swiftDialog and install required
 
 ### [Jon Crain](https://github.com/joncrain/)
 
    ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/joncrain/swiftDialog-scripts/main)
 
- - [swiftDialog scripts](https://github.com/joncrain/swiftDialog-scripts)
+ - [swiftDialog scripts](https://github.com/joncrain/swiftDialog-scripts) - Scripts that utilize [swiftDialog](https://github.com/bartreardon/swiftDialog) for various tasks.
 
- - [DEP/ADE workflow](https://github.com/joncrain/swiftDialog-scripts/tree/main/depnotify-swiftdialog)
+ - [DEP/ADE workflow](https://github.com/joncrain/swiftDialog-scripts/tree/main/depnotify-swiftdialog) - DEPnotify type workflow with optional software selection.
 
- - [FileVault Alert](https://github.com/joncrain/swiftDialog-scripts/tree/main/fv_alert-swiftdialog)
+ - [FileVault Alert](https://github.com/joncrain/swiftDialog-scripts/tree/main/fv_alert-swiftdialog) - Alert that will trigger when Crypt detects an issue with key escrow.
 
- - [Migration Assistant Alert](https://github.com/joncrain/swiftDialog-scripts/tree/main/ma_alert-swiftdialog)
+ - [Migration Assistant Alert](https://github.com/joncrain/swiftDialog-scripts/tree/main/ma_alert-swiftdialog) - open a notification for the end user when Migration Assistant is launched
 
- - [Software Update](https://github.com/joncrain/swiftDialog-scripts/tree/main/nudge-swiftdialog)
+ - [Software Update](https://github.com/joncrain/swiftDialog-scripts/tree/main/nudge-swiftdialog) - Nudge SwiftDialog. Loosely based off of [Nudge](https://github.com/macadmins/nudge)
 
- - [MDM enrolment alert](https://github.com/joncrain/swiftDialog-scripts/tree/main/umad-swiftdialog)
+ - [MDM enrolment alert](https://github.com/joncrain/swiftDialog-scripts/tree/main/umad-swiftdialog) - Conceptually built off of [umad](https://github.com/macadmins/umad) from Erik Gomez.
 
 ### [James Smith](https://github.com/smithjw/)
 
    ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/smithjw/speedy-prestage-pkg/main)
 
- - [swiftDialog speedy-prestage](https://github.com/smithjw/speedy-prestage-pkg/tree/feature/swiftDialog)
+ - [swiftDialog speedy-prestage](https://github.com/smithjw/speedy-prestage-pkg/tree/feature/swiftDialog) - Jamf Enrolment Script
 
 ### [Thijs Xhaflaire](https://github.com/txhaflaire/)
 
    ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/txhaflaire/DiskEncrypter/main)
 
- - [Encrypt unencrypted removable storage devices](https://github.com/txhaflaire/DiskEncrypter)
+ - [Encrypt unencrypted removable storage devices](https://github.com/txhaflaire/DiskEncrypter) - Encrypt unencrypted removable storage devices
 
 ### [Second Son Consulting](https://www.secondsonconsulting.com/)
 
@@ -78,13 +80,13 @@
 
  - [swiftDialog Examples](https://github.com/SecondSonConsulting/swiftDialogExamples)
 
-   ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/SecondSonConsulting/swiftDialogExamples/main)
+   ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/SecondSonConsulting/swiftDialogExamples/main) - example scripts to show off the various features of [SwiftDialog](https://github.com/bartreardon/swiftDialog)
 
 ### [Martin Piron](https://github.com/ooftee)
 
    ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/ooftee/dialog-starterkit/main)
 
- - [dialog Starter Kit](https://github.com/ooftee/dialog-starterkit)
+ - [dialog Starter Kit](https://github.com/ooftee/dialog-starterkit) - simple and intuitive way to select and install a group of Apps 
 
 ### [PezzaD84](https://github.com/PezzaD84)
 
@@ -108,4 +110,4 @@
 
  - [Deploying an Onboarding Splash Screen with Swift Dialog and Intune](https://github.com/microsoft/shell-intune-samples/tree/03b181ca16c8a8f677a19a3a45f5943fb36e69b9/macOS/Config/Swift%20Dialog)
  
-   ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/microsoft/shell-intune-samples/master)
+   ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/microsoft/shell-intune-samples/master) - Onboarding splash screen for Intune
