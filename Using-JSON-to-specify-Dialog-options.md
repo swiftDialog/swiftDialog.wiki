@@ -14,9 +14,9 @@ Example:
   "title" : "An Important Message",
   "titlefont" : "colour=red",
   "icon" : "/Applications/Remote Desktop.app",
-  "hideicon" : 1,
-  "infobutton" : 1,
-  "quitoninfo" : 1,
+  "hideicon" : true,
+  "infobutton" : true,
+  "quitoninfo" : true,
   "image" : "/Users/Shared/Pictures/Image 1.jpg",
   "imagecaption" : "Test image 1"
 }
@@ -63,22 +63,22 @@ For multiple `textfield` options, specify a single textfield with the names of t
 
 ### Strings and boolean values
 
-Most options will be passed through as string values requiring quotes for the specified values. Some values can be specified as a boolean value though (0 or 1, without quotes). Options that take a boolean value are:
+Most options will be passed through as string values requiring quotes for the specified values. Some values can be specified as a boolean value though (`true` or `false`, without quotes). Options that take a boolean value are:
 
 ```json
 {
-  "button2" : 0
-  "infobutton" : 0
-  "hideicon" : 0
-  "moveable" : 0
-  "ontop" : 0
-  "small" : 0
-  "big" : 0
-  "fullscreen" : 0
-  "json" : 0
-  "ignorednd" : 0
-  "hidetimerbar" : 0
-  "quitoninfo" : 0
+  "button2" : false
+  "infobutton" : false
+  "hideicon" : false
+  "moveable" : false
+  "ontop" : false
+  "small" : false
+  "big" : false
+  "fullscreen" : false
+  "json" : false
+  "ignorednd" : false
+  "hidetimerbar" : false
+  "quitoninfo" : false
 }
 ```
 
@@ -112,9 +112,9 @@ contentDict = {"title" : "An Important Message",
             "titlefont" : "name=Chalkboard,colour=#3FD0a2,size=40",
             "message" : "This is a **very important** messsage and you _should_ read it carefully\n\nThis is on a new line",
             "icon" : "/Applications/Safari.app",
-            "hideicon" : 0,
-            "infobutton" : 1,
-            "quitoninfo" : 1
+            "hideicon" : false,
+            "infobutton" : true,
+            "quitoninfo" : true
             }
 
 jsonString = json.dumps(contentDict)
