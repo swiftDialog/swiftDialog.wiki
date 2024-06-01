@@ -1,4 +1,4 @@
-## Login Window Support
+## Login Window Support (from v2.5.0)
 
 `--loginwindow`
 
