@@ -62,6 +62,14 @@ Using `--buttonstyle center` will place buttons 1 (and 2 if present) at the bott
 
 <img width="412" alt="buttoncenter" src="https://github.com/bartreardon/swiftDialog/assets/3598965/4081016a-7c70-41a9-95e8-4f1afb08a635">
 
+## "Stack" style for buttons
+
+`--buttonstyle stack`
+
+Displays button 1 and button 2 in a full width stack.
+
+<img width="250" alt="image" src="https://github.com/swiftDialog/swiftDialog/assets/3598965/f6003ee0-a2ac-4305-8073-c8b1504ed295">
+
 ## Behaviour of `[return]` and `[enter]` keys
 
 With no input fields the focused input control on the dialog is `button1` and both `[enter]` and `[return]` will activate the button as it's the only interactive element on the window and thus has the default focus of the keyboard. The effect is that this closes the dialog (presuming the button is active and not disabled).

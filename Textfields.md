@@ -80,6 +80,7 @@ Favourite Colour : Red
 
 Textfields can have one or more of the following properties:
 
+ - `name`
  - `secure`
  - `required`
  - `prompt` (only available in macOS 12+)
@@ -88,6 +89,11 @@ Textfields can have one or more of the following properties:
  - `editor`
  - `fileselect`
  - `filetype`
+ - `confirm`
+
+#### Name
+
+`name=<text>` will use the name value in output as the key instead of the title.
 
 #### Secure
 
@@ -161,6 +167,14 @@ Multiple filetypes can be specified as space separated list, e.g. `filetype="jpe
 `filetype=folder` will allow selection of a folder
 
 ![image](https://user-images.githubusercontent.com/3598965/235909743-17cbbc69-65f4-48ea-a143-0594201e44e0.png)
+
+#### Confirm
+
+`confirm` will add a secondary textfield whose contents need to match the primary one for validation to succeed.
+
+This can be combined with one or more other modifiers like `secure`, `required` and `regex`
+
+<img width="500" alt="Screenshot 2024-05-19 at 5 03 46 PM" src="https://github.com/swiftDialog/swiftDialog/assets/3598965/db3873ed-24a3-4722-a2c2-cacb98ddbcf9">
 
 ### Use
 
