@@ -55,6 +55,8 @@
 
 [Sending updates to a running dialog](Updating-Dialog-with-new-content)
 
+[Authorisation](https://github.com/swiftDialog/swiftDialog/wiki/Authorisation)
+
 ## Tools and scripts that use swiftDialog
 
 [Showcase](Showcase)
