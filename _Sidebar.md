@@ -33,6 +33,8 @@
 
 [Lists](Item-Lists)
 
+[Presentation Mode](Presentation)
+
 [System Notifications](Notifications)
 
 [Modifying CMD+Q](Modifying-command-q-behaviour)
