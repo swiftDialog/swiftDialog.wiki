@@ -39,7 +39,7 @@
 
 [Modifying CMD+Q](Modifying-command-q-behaviour)
 
-
+[Builtin Variables](Builtin-Variables)
 
 ## Operation
 
