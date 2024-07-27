@@ -49,6 +49,8 @@
 
 [Return Codes and Capturing Dialog output](Capturing-Dialog-output-for-further-processing)
 
+[Running Dialog at the Login Window](Login-Window)
+
 [Use with Jamf Pro](Example-Jamf-Scripts)
 
 [jamfHelper Support](jamfHelper-support)
