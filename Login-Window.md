@@ -27,7 +27,7 @@ The following is an example of a basic LaunchAgent:
 	<false/>
 	<key>LaunchOnlyOnce</key>
 	<true/>
-	<key>Program</key>
+	<key>ProgramArguments</key>
 	<array>
 		<string>/path/to/script.sh</string>
 	</array>
