@@ -1,6 +1,6 @@
-## Introducrtion
+## Introduction
 
-[Getting Started](Getting-started)
+[Getting Started](Home)
 
 <details>
 
