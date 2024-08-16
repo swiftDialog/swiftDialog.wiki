@@ -37,6 +37,12 @@ This makes the window appear ~25% smaller than normal
 
 ![image](https://user-images.githubusercontent.com/3598965/184131853-94255fc7-b040-4b64-812b-bbe7e9bf412b.png)
 
+## Window Appearance
+
+You can force either dark or light mode and it will use that appearance regardless of the users current preference
+
+`--appearance dark` or `--appearance light`
+
 ## Mini mode
 
 Mini mode is set passing the `--mini` argument.

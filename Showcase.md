@@ -4,6 +4,24 @@
 
   ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/bartreardon/swiftDialog-scripts/main)
 
+## Workshops and Videos
+
+These are videos taken at various conferences.
+
+Bart Reardon
+
+ - [JNUC 2022](https://www.youtube.com/watch?v=HXwUeBWh20I)
+ 
+ - swiftDialog Workshop [MacDevOpsYVR 2024](https://www.youtube.com/watch?v=dZgmmQbTTdg)
+
+Jon Crain
+
+ - PSU MacAdmins 2023 [Customizable Dialogs for macOS: Using SwiftDialog for Better UX](https://www.youtube.com/watch?v=QtWNBn76LQM)
+
+Trevor Sysock
+
+ - PSU MacAdmins 2024 [You Got Your Installomator in my swiftDialog!](https://www.youtube.com/watch?v=WU6o3iJNQM4)
+
 
 ## Project that integrate with swiftDialog
 

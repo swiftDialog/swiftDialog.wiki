@@ -22,30 +22,36 @@ Use the `-i` or `--icon` command line option to specify what icon or image you w
 
 swiftDialog accepts images in `png` and `jpg` formats and displays the specified image in the icon display area.
 
-![swiftDialog showing image display area](https://user-images.githubusercontent.com/3598965/111853717-4e6c6080-8970-11eb-94cf-d1ca3b2805b4.png)
-
 Images will be resized to fit the image display area which is 170pt wide by 260pt high. 
 
 `png` is preferred however if `jpg` is specified the images will be presented with slightly rounded corners for a less harsh look.
 
-![swiftDialog showing image display area with rounded corners](https://user-images.githubusercontent.com/3598965/111853793-912e3880-8970-11eb-852f-3d5f7e5d2119.png)
+<img src="https://user-images.githubusercontent.com/3598965/111853793-912e3880-8970-11eb-852f-3d5f7e5d2119.png" width=450>
 
 ## Slightly more advanced use
 swiftDialog will accept an Application path and will use the applications icon as the image.
 
 e.g. `--icon /Applications/Safari.app`
-![swiftDialog showing image display area using Application icon](https://user-images.githubusercontent.com/3598965/111853901-e36f5980-8970-11eb-80e2-c3fca298627d.png)
+
+<img src="https://user-images.githubusercontent.com/3598965/111853901-e36f5980-8970-11eb-80e2-c3fca298627d.png" width=450>
 
 swiftDialog will also accept a URL to an image resource.
 
 e.g. `--icon "https://user-images.githubusercontent.com/3598965/111854068-84f6ab00-8971-11eb-935b-487f1a15b91f.png"`
-![swiftDialog displaying image from URL resource](https://user-images.githubusercontent.com/3598965/111854089-a5bf0080-8971-11eb-95fe-a720206bb10a.png)
+
+<img src="https://user-images.githubusercontent.com/3598965/111854089-a5bf0080-8971-11eb-95fe-a720206bb10a.png" width=450>
 
 ## Setting icon transparancy
 
 Use `--iconalpha` to set a transparancy value.
 
 The range is from `0.0` (fully transparant) to `1.0` (fully opaque) 
+
+## Alternate icon (dark mode)
+
+Use `:dark=` and specify an alternate icon or path to be used if the user's appearance is in dark mode
+
+e.g. `--icon /path/to/light.png:dark=/path/to/dark.png`
 
 ## Built in icons
 

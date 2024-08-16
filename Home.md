@@ -1,5 +1,9 @@
 # Getting Started with swiftDialog
 
+`dialog -s --title "Welcome to swiftDialog" --message "Hi There.  <br>It's really nice to see you 🙂"`
+
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/1a06df20-860f-4c0c-bd14-cdb572604048">
+
 swiftDialog's purpose is intended as a helper utility for macadmins to use via script to display a dialog to present information to a user and report the action the user took which can be later used for more script processing or simply used to display some piece of information.
 
 swiftDialog accepts input from the command line with one or more [command line options](https://github.com/swiftDialog/swiftDialog/wiki/Command-Line-Options) to tell swiftDialog what to display and how to display it.
@@ -42,6 +46,39 @@ The last version that supports macOS 11 is [v2.2.1](https://github.com/swiftDial
 
 [Customising the Buttons and Button Behaviour](https://github.com/swiftDialog/swiftDialog/wiki/Buttons-and-button-behaviour)
 
+<details>
+
+<summary>Additional Features</summary>
+
+ - [Info Box](Info-Box)
+
+ - [Banner Images](Displaying-Banner-Images)
+
+ - [Help Message](Help-Message)
+
+ - [Dropdowns and Radio buttons](Select-Lists-and-Radio-Buttons)
+
+ - [Text Entry](Textfields)
+
+ - [Checkboxes](Checkboxes)
+
+ - [Timer with Progress Bar](Timer-and-Progress-Bar)
+
+ - [Window Size and Behaviour](Window-Size-and-Behaviour)
+
+ - [Full Screen Mode](Full-Screen)
+
+ - [Presentation Mode](Presentation)
+
+ - [Lists of items](Item-Lists)
+
+ - [System Notifications](Notifications)
+
+ - [Modifying CMD+Q](Modifying-command-q-behaviour)
+
+ - [Builtin Variables](Builtin-Variables)
+
+</details>
 
 # Support
 

@@ -5,8 +5,8 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
    
 ## Arguments 
 
-    swiftDialog v2.4.0.4743
-    ©2023 Bart Reardon
+    swiftDialog v2.5.1.4775
+    ©2024 Bart Reardon
 
 
     use --help <option> for more details
@@ -23,7 +23,7 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
 
         Set the dialog message
 
-    --style mini | centered | alert | caution | warning
+    --style presentation | mini | centered | alert | caution | warning
 
         Configure a pre-set window style
 
@@ -37,7 +37,7 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
 
     --helpmessage <text>
 
-        Enable help button with contect <text>
+        Enable help button with content <text>
 
     -i,  --icon <file> | <url>
 
@@ -91,11 +91,11 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
 
         Set the info button action
 
-    --buttonstyle center|centre
+    --buttonstyle center|centre|stack
 
         Configure how the button area is displayed
 
-    --selecttitle <text>(,radio|required)
+    --selecttitle <text>(,radio|required,name="<text>")
 
         Select list name
 
@@ -115,7 +115,7 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
 
         Set the message font of the dialog
 
-    --textfield <text>[,required,secure,prompt="<text>"]
+    --textfield <text>[,required,secure,prompt="<text>",name="<text>"]
 
         Enable a textfield with the specified label
 
@@ -191,6 +191,10 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
 
         Display a caption underneath a video
 
+    --debug (<colour>)
+
+        Enable debug mode
+
     --jsonfile <file>
 
         Read dialog settings from JSON formatted <file>
@@ -238,6 +242,14 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
     --displaylog <file>
 
         Open a file and display the contents as it is being written
+
+    --vieworder <csv>
+
+        Change the order in which some items are displayed
+
+    --appearance [dark|light]
+
+        Set the preferred window appearance
 
     --button1disabled <text>
 
@@ -327,9 +339,25 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
 
         Enable mini mode
 
-    --windowbuttons 
+    --presentation 
+
+        Enable presentation mode
+
+    --windowbuttons [close,min,max]
 
         Enables window buttons
+
+    --resizable 
+
+        Enable the dialog window to be resizable
+
+    --showonallscreens 
+
+        Enable the dialog window to appear on all screens
+
+    --loginwindow 
+
+        Enable the dialog window to be shown at login
 
     --hidedefaultkeyboardaction 
 

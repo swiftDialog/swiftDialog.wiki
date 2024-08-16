@@ -51,7 +51,8 @@ Commands take the same format as they would if used on the command line or via j
 |`height: <num>`           |Changes the height of the window maintaining the current position.|
 |`position: <position>`           |Changes the window position. One of `top`, `bottom`, `left`, `right`, `centre` or a combination (e.g. `topright`)|
 |`webcontent: <url>`           |Display content from the specified URL. send `webcontent: none` to reset|
-|`video: <<path/url>`           |Display a video from the specified path or URL. send `video: none` to reset|
+|`video: <path/url>`           |Display a video from the specified path or URL. send `video: none` to reset|
+|`blurscreen: [disable/enable]`                 |Activates the blur window layer|
 |`activate:`                |Activates the dialog window and brings it to the forground.|
 |`quit:`                      |Quits dialog with exit code 5|
 
