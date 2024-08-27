@@ -22,6 +22,12 @@ Trevor Sysock
 
  - PSU MacAdmins 2024 [You Got Your Installomator in my swiftDialog!](https://www.youtube.com/watch?v=WU6o3iJNQM4)
 
+## Blogs
+
+[How to display custom notifications with swiftDialog and SimpleMDM](https://simplemdm.com/blog/how-to-display-custom-notifications-with-swiftdialog-and-simplemdm/)
+
+[Meet Bart - Jamf](https://www.jamf.com/blog/bart-reardon-swiftdialog/)
+
 
 ## Project that integrate with swiftDialog
 
