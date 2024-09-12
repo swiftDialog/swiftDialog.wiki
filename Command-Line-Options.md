@@ -153,7 +153,7 @@ you can also optionally configure dialog using [JSON](https://github.com/bartrea
 
     --height <number>
 
-        Set dialog window width
+        Set dialog window height
 
     -bg,  --background <file>
 
