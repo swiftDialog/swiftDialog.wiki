@@ -151,6 +151,12 @@ A management script for Installomator. https://github.com/Mac-Nerd/patchomator
 
    ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/PezzaD84/Device-Information/main)
 
+### [Andrew Barnett](https://github.com/AndrewMBarnett)
+
+ - [ReEnroll](https://github.com/AndrewMBarnett/ReEnroll) - Automate the re-enrollment process of devices into Jamf Pro
+
+   ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/AndrewMBarnett/ReEnroll/main)
+
 ### [Microsoft](https://github.com/microsoft)
 
  - [Deploying an Onboarding Splash Screen with Swift Dialog and Intune](https://github.com/microsoft/shell-intune-samples/tree/03b181ca16c8a8f677a19a3a45f5943fb36e69b9/macOS/Config/Swift%20Dialog)
