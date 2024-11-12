@@ -49,6 +49,13 @@ A management script for Installomator. https://github.com/Mac-Nerd/patchomator
 
  - [Display progress and other messages via swiftDialog if installed.](https://github.com/Mac-Nerd/patchomator#swift-dialog)
 
+### [App Auto Patch](https://github.com/App-Auto-Patch/App-Auto-Patch)
+
+![GitHub last commit (branch)](https://img.shields.io/github/last-commit/App-Auto-Patch/App-Auto-Patch)
+
+App Auto-Patch combines local application discovery, an Installomator integration, and user-friendly swiftDialog prompts to automate application patch management across Mac computers.
+
+App Auto-Patch was developed based on a similar concept as the Patchomator project, with a significant portion of its code borrowed from there.
 
 ## Additional projects that are based on or otherwise use swiftDialog
 
