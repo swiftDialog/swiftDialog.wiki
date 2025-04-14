@@ -16,3 +16,16 @@ Clicking it will present the help message in a popover sheet
 ![image](https://user-images.githubusercontent.com/3598965/216032203-35960f72-24f5-491e-8d75-b6b43e4a123c.png)
 
 The height of the sheet displayed will adjust to the size of the message.
+
+### `--helpimage`
+
+Add an image with `--helpimage /path/to/image.png`. 
+
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/d4c4504f-2e6f-4e83-882f-be0e799c9ffc" />
+
+Supports standard icon arguments, including qr code:
+
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/1c4c99bc-8548-4547-b16b-0dd02cc2c02d" />
+
+
+
