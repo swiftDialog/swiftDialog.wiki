@@ -65,11 +65,11 @@ Entries in an already displayed list can be updated with a status by sending com
 
 The basic syntax required is:
 
-`echo list: <list name>: <status text> >> /var/tmp/dialog.log`
+`echo listitem: <list item title>: <status text> >> /var/tmp/dialog.log`
 
- - `<list name>` must match the list item name and is case sensitive
+ - `<list item title>` must match the list item name/title and is case sensitive
  - `<status text>` can be any unicode text string
-   - If sent one of the supported status keywords then a wait indicator will be shown instead of text
+   - If sent one of the supported status keywords then a matching indicator will be shown instead of text
   
 #### Advanced
 
