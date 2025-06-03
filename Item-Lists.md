@@ -81,7 +81,7 @@ The advanced syntax lets you update the status text and status indicator as well
 
 e.g.
 
-`listitem: index 0, status: complete, statustext: Item 1 on the list has completed`
+`listitem: index: 0, status: complete, statustext: Item 1 on the list has completed`
 
 New items can be appended to the end og an existing list with the `add:` command and items can be removed with the `delete:` command. When adding a row, status and statustext are optional.
 
