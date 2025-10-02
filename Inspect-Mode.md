@@ -5,9 +5,9 @@ If you have a suggestion or feedback, please file a request**_
 
 Inspect mode is a v3.0 feature that takes a json configuration file, connect predefined set of apps with filesystem detection and display the UI progress.
 
-When launched in inspect mode, swiftDialog starts monitoring the predefined paths. For example if a define path represents an app, when the app appears the UI will update automatically.
+When launched in inspect mode, swiftDialog starts monitoring the predefined paths. For example if a defined path represents an app, when the app appears the UI will update automatically.
 
-The UX is pre defined and organised in a “preset” with a bit more limited design options than you're used to.
+The UX is pre defined and organised as “presets” with a bit more limited design options than you're used to.
 
 ## Quick Example
 
