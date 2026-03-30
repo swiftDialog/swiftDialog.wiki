@@ -64,6 +64,12 @@ App Auto-Patch was developed based on a similar concept as the Patchomator proje
 
 ## Additional projects that are based on or otherwise use swiftDialog
 
+### [Scott Kendall](https://github.com/ScottEKendall/)
+
+ - [Jamf Pro Scripts](https://github.com/ScottEKendall/JAMF-Pro-Scripts) Scripts developed over the years working with JAMF Pro
+
+   ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/ScottEKendall/JAMF-Pro-Scripts/main)
+
 ### [Richard Purves](https://github.com/franton/)
 
  - [Swift Deploy](https://github.com/franton/SwiftDeploy) Zero touch deployment method for Jamf Pro and SwiftDialog
