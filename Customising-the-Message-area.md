@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/basic-use/message/](https://swiftdialog.app/basic-use/message/)
+
 Use the `-m` or `--message` command line option to specify what you would like in the Dialog title area.
 
 Example:

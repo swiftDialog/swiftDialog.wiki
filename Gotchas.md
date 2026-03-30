@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/operation/gotchas/](https://swiftdialog.app/operation/gotchas/)
+
 # Command file issues
 
 ## Insufficient permissions

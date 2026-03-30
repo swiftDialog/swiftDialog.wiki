@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/examples/nudge-update/](https://swiftdialog.app/examples/nudge-update/)
+
 If you want a comprehensive way to nudge people to update their version of macOS 11+ then you should use [Nudge](https://github.com/macadmins/nudge).
 
 If your needs are less stringent though this is a basic script that will issue a prompt to get the user to run software update. 

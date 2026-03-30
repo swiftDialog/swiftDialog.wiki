@@ -1,3 +1,7 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/advanced/select-lists/](https://swiftdialog.app/advanced/select-lists/)
 
 Dialog has the ability to take a list of values and display them as a dropdown with optional default selection.
 

@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/operation/command-q/](https://swiftdialog.app/operation/command-q/)
+
 In swiftDialog 1.10.2 and newer, the command `--quitkey <char>` which will re-map `command+q` to `command +<char>`
 
 e.g. `--quitkey x` will disable command+q from quitting the dialog, but allow `command+x`.

@@ -1,3 +1,7 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/examples/jamfhelper/](https://swiftdialog.app/examples/jamfhelper/)
 
 Dialog now has the ability to accept a basic subset jamfHelper format command line options with the new `--jh` flag.
 

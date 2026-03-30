@@ -1,3 +1,7 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/advanced/command-file/](https://swiftdialog.app/advanced/command-file/)
 
 Some dialog content can be updated on the fly after it has been launched. This is facilitated by sending commands to a command file which Dialog will read and interpret.
 

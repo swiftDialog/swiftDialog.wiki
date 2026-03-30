@@ -1,3 +1,11 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/examples/shell-commands/](https://swiftdialog.app/examples/shell-commands/)
+
+> ### 🛑 This feature is no longer supported 🛑
+> This feature is no longer supported and may be removed in a future release.
+
 v1.1.2 introduces an experimental feature via the `button1shellaction` command
 
 

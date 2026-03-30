@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/examples/jamf-scripts/](https://swiftdialog.app/examples/jamf-scripts/)
+
 ## Basic script
 
 This script can be added to your jamf pro instance and used as a generic script to call basic dialogs

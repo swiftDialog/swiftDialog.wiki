@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/basic-use/title/](https://swiftdialog.app/basic-use/title/)
+
 ## Setting Title Text
 
 use the `-t` or `--title` command line option to specify what you would like in the Dialog title area.

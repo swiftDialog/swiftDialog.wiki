@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/advanced/layout/](https://swiftdialog.app/advanced/layout/)
+
 ## Custom View Ordering
 
 `--vieworder <csv>`

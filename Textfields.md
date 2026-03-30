@@ -1,3 +1,7 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/advanced/textfields/](https://swiftdialog.app/advanced/textfields/)
 
 The `--textfield` option let you specify an area where the user can enter in some text before dismissing the dialog
 

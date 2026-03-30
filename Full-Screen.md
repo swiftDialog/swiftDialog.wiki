@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/advanced/full-screen/](https://swiftdialog.app/advanced/full-screen/)
+
 Taking over the entire screen is supported with the `--fullscreen` or `-f` command line options.
 
 In this view, only banner, title, icon and message are visible. Other options can still be specified but will not be displayed, however dialog will still respond to keyboard input (escape and enter) and will exit with the appropriate exit code.

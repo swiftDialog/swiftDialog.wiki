@@ -1,3 +1,7 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/advanced/checkboxes/](https://swiftdialog.app/advanced/checkboxes/)
 
 Checkboxes can be used to offer a number of options that can be selected or not and then processed.
 

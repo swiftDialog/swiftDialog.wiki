@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/advanced/notifications/](https://swiftdialog.app/advanced/notifications/)
+
 ## Notifications
 
 swiftDialog 2.0 allows you to send basic system notifications using the new `--notification` argument. This will indicate that swiftDialog should send a system notification instead of showing a dialog window.

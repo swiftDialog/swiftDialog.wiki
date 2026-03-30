@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/operation/login-window/](https://swiftdialog.app/operation/login-window/)
+
 ## Login Window Support (from v2.5.0)
 
 `--loginwindow`

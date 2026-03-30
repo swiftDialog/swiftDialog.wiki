@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/operation/capturing-output/](https://swiftdialog.app/operation/capturing-output/)
+
 There are several ways you can get output from Dialog or know what action a user took or any data that was entered.
 
 ## Return Codes

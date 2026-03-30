@@ -1,5 +1,10 @@
 ## Authoris(z)ation 🔐
 
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/operation/authorization/](https://swiftdialog.app/operation/authorization/)
+
 In v2.3 and newer, swiftDialog can look for a authorisation key and if present will require it to run
 
 The authorisation key is a way to prevent unauthorised use of swiftDialog. The string value will be hashed with SHA256 and compared against the stored value

@@ -1,5 +1,10 @@
 ## Built in variables
 
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/operation/builtin-variables/](https://swiftdialog.app/operation/builtin-variables/)
+
 swiftDialog now contains built in variables that will populate with host specific info. Include into your text strings as `{variablename}`
 
 The included variables are:

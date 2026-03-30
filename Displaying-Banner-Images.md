@@ -1,3 +1,7 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/advanced/banner-images/](https://swiftdialog.app/advanced/banner-images/)
 
 Use the `-n` or `--bannerimage` command line option to specify an image to use at the top of the dialog.
 

@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/advanced/timer-progress/](https://swiftdialog.app/advanced/timer-progress/)
+
 Dialog can be initiated with a timer that will close when the number of seconds has expired
 
 `--timer (<seconds>)`

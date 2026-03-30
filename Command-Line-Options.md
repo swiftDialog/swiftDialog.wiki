@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/advanced/command-line-options/](https://swiftdialog.app/advanced/command-line-options/)
+
 Dialog is pretty boring by itself. Use the following commandline options to spruce it up a bit.
 
 you can also optionally configure dialog using [JSON](https://github.com/bartreardon/Dialog/wiki/Using-JSON-to-specify-Dialog-options) 

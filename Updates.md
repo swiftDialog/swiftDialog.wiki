@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/reference/updates/](https://swiftdialog.app/reference/updates/)
+
 Dialog does not have a built in update function.
 
 To keep dialog up to date there are a number of options though

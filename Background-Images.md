@@ -1,5 +1,10 @@
 ## Background Images
 
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/operation/background-images/](https://swiftdialog.app/operation/background-images/)
+
 Images can be displayed in the background as part of the main dialog window which can be used to imprint a watermark or other image behind the regular dialog content.
 
 ![image](https://user-images.githubusercontent.com/3598965/171406081-8e9e5363-56fc-46f9-baa8-ff881a4a4af3.png)

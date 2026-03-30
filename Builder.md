@@ -1,5 +1,10 @@
 ## swiftDialog Construction Kit (Alpha state)
 
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/operation/builder/](https://swiftdialog.app/operation/builder/)
+
 swiftDialog includes a new `--builder` command. When called, an additional window is shown allowing you to update content and dialog properties and see the results in real time.
 
 You can then generate JSON that can be used to re-create the dialog as you designed it

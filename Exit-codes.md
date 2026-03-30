@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/operation/exit-codes/](https://swiftdialog.app/operation/exit-codes/)
+
 When swiftDialog closes it will return an exit code which can be used to determine what, if any, action was taken 
 
 |Exit Code|Cause|

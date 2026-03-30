@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/examples/showcase/](https://swiftdialog.app/examples/showcase/)
+
 ## The following is a showcase of the different ways swiftDialog can be used.
 
 [swiftDialog Scripts GitHub page](https://github.com/bartreardon/swiftDialog-scripts) 

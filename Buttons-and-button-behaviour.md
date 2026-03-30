@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/basic-use/buttons/](https://swiftdialog.app/basic-use/buttons/)
+
 Dialog can display up to three buttons.
 
 The buttons are displayed in the lower portion of the Dialog window

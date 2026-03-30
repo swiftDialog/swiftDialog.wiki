@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/basic-use/icon/](https://swiftdialog.app/basic-use/icon/)
+
 ##### Table of Contents 
  - [Basic Use](#basic-use)
  - [Slightly More Advanced Use](#slightly-more-advanced-use)

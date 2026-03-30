@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/advanced/info-box/](https://swiftdialog.app/advanced/info-box/)
+
 ## Info Box - `--infobox`
 
 The info box is the area underneath where [--icon]() is displayed.

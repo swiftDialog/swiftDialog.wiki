@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/examples/demo-scripts/](https://swiftdialog.app/examples/demo-scripts/)
+
 This is a demonstration script written in python that that highlights a number of Dialogs abilities:
 
  - Using SF Symbols as an icon with custom colours

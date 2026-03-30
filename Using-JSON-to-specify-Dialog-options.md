@@ -1,3 +1,7 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/advanced/json-configuration/](https://swiftdialog.app/advanced/json-configuration/)
 
 Instead of using numerous command line options for construction complex dialogs, you can use the `--jsonfile` or `--jsonstring` options to define parameters. 
 

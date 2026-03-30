@@ -1,3 +1,8 @@
+> ### ⚠️ New Documentation ⚠️
+> 
+> This page is no longer being updated. 
+> This page is now hosted at [https://swiftdialog.app/operation/help-message/](https://swiftdialog.app/operation/help-message/)
+
 ## Help Messages
 
 Help messages can be a way to provide extra detail if needed without taking up additional dialog space
