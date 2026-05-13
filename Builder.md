@@ -3,7 +3,7 @@
 > ### ⚠️ New Documentation ⚠️
 > 
 > This page is no longer being updated. 
-> This page is now hosted at [https://swiftdialog.app/operation/builder/](https://swiftdialog.app/operation/builder/)
+> This page is now hosted at [https://swiftdialog.app/operation/builder/](https://swiftdialog.app/builder/builder/)
 
 swiftDialog includes a new `--builder` command. When called, an additional window is shown allowing you to update content and dialog properties and see the results in real time.
 
